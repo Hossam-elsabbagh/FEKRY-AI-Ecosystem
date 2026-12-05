@@ -5,8 +5,26 @@
     "target": "6,000 commands",
     "schema": "data/custom/commands/schema.json",
     "samples": "data/custom/commands/samples.jsonl",
-    "collection_status": "NOT STARTED",
-    "illustrative_samples": 1
+    "collection_status": "SYNTHETIC DATA PREPARED; HUMAN REVIEW PENDING",
+    "illustrative_samples": 1,
+    "generated_files": [
+      {
+        "path": "data/custom/commands/synthetic-ar.jsonl",
+        "records": 1800
+      },
+      {
+        "path": "data/custom/commands/synthetic-en.jsonl",
+        "records": 1200
+      },
+      {
+        "path": "data/custom/commands/synthetic-mix.jsonl",
+        "records": 1500
+      },
+      {
+        "path": "data/custom/commands/synthetic-az.jsonl",
+        "records": 1500
+      }
+    ]
   },
   {
     "id": "FEKRY-Arabizi",
@@ -14,8 +32,14 @@
     "target": "2,500 pairs",
     "schema": "data/custom/arabizi/schema.json",
     "samples": "data/custom/arabizi/samples.jsonl",
-    "collection_status": "NOT STARTED",
-    "illustrative_samples": 3
+    "collection_status": "SYNTHETIC DATA PREPARED; HUMAN REVIEW PENDING",
+    "illustrative_samples": 3,
+    "generated_files": [
+      {
+        "path": "data/custom/arabizi/synthetic.jsonl",
+        "records": 2500
+      }
+    ]
   },
   {
     "id": "FEKRY-Dialogue",
@@ -23,8 +47,14 @@
     "target": "500 conversations",
     "schema": "data/custom/dialogue/schema.json",
     "samples": "data/custom/dialogue/samples.jsonl",
-    "collection_status": "NOT STARTED",
-    "illustrative_samples": 1
+    "collection_status": "SYNTHETIC DATA PREPARED; HUMAN REVIEW PENDING",
+    "illustrative_samples": 1,
+    "generated_files": [
+      {
+        "path": "data/custom/dialogue/synthetic.jsonl",
+        "records": 500
+      }
+    ]
   },
   {
     "id": "FEKRY-Speech",
@@ -32,8 +62,15 @@
     "target": "3–6 hours",
     "schema": "data/custom/speech/schema.json",
     "samples": "data/custom/speech/samples.jsonl",
-    "collection_status": "NOT STARTED",
-    "illustrative_samples": 0
+    "collection_status": "PROMPTS READY; RECORDINGS NOT STARTED",
+    "illustrative_samples": 0,
+    "recording_prompts": {
+      "path": "data/custom/speech/recording_prompts.jsonl",
+      "schema": "data/custom/speech/recording_prompt.schema.json",
+      "records": 1800,
+      "speaker_slots": 30,
+      "prompts_per_speaker": 60
+    }
   },
   {
     "id": "FEKRY-WakeWord",

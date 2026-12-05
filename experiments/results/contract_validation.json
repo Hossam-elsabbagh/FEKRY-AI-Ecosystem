@@ -4,7 +4,8 @@
   "contract_examples": 6,
   "custom": {
     "datasets": 10,
-    "examples": 9,
+    "examples": 9009,
+    "recording_prompts": 1800,
     "errors": []
   },
   "errors": []

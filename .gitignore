@@ -34,6 +34,11 @@ __pycache__/
 !/data/custom/*/collection_plan.md
 !/data/custom/*/schema.json
 !/data/custom/*/samples.jsonl
+!/data/custom/commands/synthetic-*.jsonl
+!/data/custom/arabizi/synthetic.jsonl
+!/data/custom/dialogue/synthetic.jsonl
+!/data/custom/speech/recording_prompts.jsonl
+!/data/custom/speech/recording_prompt.schema.json
 /models/pretrained/**
 !/models/pretrained/*/
 !/models/pretrained/*/.gitkeep
