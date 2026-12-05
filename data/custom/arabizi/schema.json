@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FEKRY-Arabizi",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "group_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "enum": [
+        "illustrative_synthetic",
+        "human_authored",
+        "consented_collection",
+        "authorized_public"
+      ]
+    },
+    "review_status": {
+      "enum": [
+        "pending_human_review",
+        "approved",
+        "rejected"
+      ]
+    },
+    "split": {
+      "enum": [
+        "unassigned",
+        "train",
+        "validation",
+        "test",
+        "bench"
+      ]
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "normalized_text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "protected_english_terms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "numeric_values": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "minimum": 0
+      }
+    },
+    "linked_command_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "group_id",
+    "source",
+    "review_status",
+    "split",
+    "text",
+    "normalized_text",
+    "protected_english_terms",
+    "numeric_values",
+    "linked_command_id"
+  ],
+  "additionalProperties": false
+}

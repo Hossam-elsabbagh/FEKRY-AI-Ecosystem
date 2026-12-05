@@ -1,0 +1,16 @@
+{
+  "id": "E03",
+  "name": "Arabizi normalization",
+  "candidates": [
+    "raw input",
+    "context-aware rules",
+    "learned char-level"
+  ],
+  "metrics": [
+    "cer",
+    "exact_match",
+    "protected_value_accuracy"
+  ],
+  "dataset": "FEKRY-Bench",
+  "status": "NOT RUN"
+}

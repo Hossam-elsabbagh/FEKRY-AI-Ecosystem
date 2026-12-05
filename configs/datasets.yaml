@@ -1,0 +1,303 @@
+{
+  "datasets": [
+    {
+      "key": "massive",
+      "id": "DS-01",
+      "name": "MASSIVE",
+      "source": "https://github.com/alexa/massive",
+      "revision": "1.0",
+      "license": "CC BY 4.0",
+      "priority": "essential",
+      "languages": [
+        "ar-SA",
+        "en-US"
+      ],
+      "purpose": "NLU intent/slot and unsupported-request baseline",
+      "access": "public",
+      "local_path": "data/raw/massive",
+      "redistribution": "Keep publisher files local. Review the applicable license before sharing.",
+      "files": [
+        {
+          "url": "https://amazon-massive-nlu-dataset.s3.amazonaws.com/amazon-massive-dataset-1.0.tar.gz",
+          "name": "amazon-massive-dataset-1.0.tar.gz",
+          "bytes": 39500415
+        }
+      ],
+      "archive": "amazon-massive-dataset-1.0.tar.gz",
+      "extract_only": [
+        "ar-SA.jsonl",
+        "en-US.jsonl",
+        "LICENSE"
+      ]
+    },
+    {
+      "key": "arzen",
+      "id": "DS-02",
+      "name": "ArzEn / ArzEn-ST",
+      "source": "https://sites.google.com/view/arzen-corpus/resources",
+      "revision": "ArzEn Speech (2020) / ArzEn-ST (2022)",
+      "license": "CC BY-SA 4.0",
+      "priority": "high",
+      "languages": [
+        "arz",
+        "en"
+      ],
+      "purpose": "Code-switched ASR and speech translation",
+      "access": "Publisher registration forms require personal details and license acceptance",
+      "local_path": "data/raw/arzen",
+      "redistribution": "Keep publisher files local. Review the applicable license before sharing.",
+      "manual_only": true
+    },
+    {
+      "key": "arzen_multigenre",
+      "id": "DS-03",
+      "name": "ArzEn-MultiGenre",
+      "source": "https://data.mendeley.com/datasets/6k97jty9xg/4",
+      "revision": "4",
+      "license": "CC BY 4.0",
+      "priority": "high",
+      "languages": [
+        "arz",
+        "en"
+      ],
+      "purpose": "Aligned parallel text",
+      "access": "Public Mendeley download",
+      "local_path": "data/raw/arzen_multigenre",
+      "redistribution": "Keep publisher files local. Review the applicable license before sharing.",
+      "files": [
+        {
+          "name": "Novels/the-little-prince.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/c4d77e06-5fc9-44f3-ba5e-f30aa76b0a04/file_downloaded",
+          "bytes": 275884,
+          "sha256": "8f1d3db64c6b59493025c718d0525386c785540b8f41a32fdb6ecd7cb88e2137"
+        },
+        {
+          "name": "Novels/the-old-man-and-the-sea.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/c235dcda-336d-422f-826e-8ec54a7543c6/file_downloaded",
+          "bytes": 179522,
+          "sha256": "afe7011528bb43bccdceafeb1a9019683e8e7a00086e1752f919593273dc73dc"
+        },
+        {
+          "name": "Novels/the-stranger.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/fd410db2-a3f4-4b26-970d-b3e03e20e361/file_downloaded",
+          "bytes": 237914,
+          "sha256": "c5f57cda13ab39953f7eae76641a2f414898bb0f0a277e67b7b40fdfcff4da78"
+        },
+        {
+          "name": "Songs/Song-Lyrics.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/37332974-76b3-47fe-9d7c-a8625b1f0f22/file_downloaded",
+          "bytes": 336687,
+          "sha256": "31e346a462bcb0afec0786c0a2cbe061205ad818767adb24cf224eff32867441"
+        },
+        {
+          "name": "Subtitles/finding-ola-ep-1-v1.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/42c78201-f976-4ab9-97ab-70dcf0221b0d/file_downloaded",
+          "bytes": 57726,
+          "sha256": "39cc030cc6f0b8bc423dcb905e4d910a40ccf074402e156be8da31975bbd6985"
+        },
+        {
+          "name": "Subtitles/finding-ola-ep-1-v2.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/88b35069-1ab7-48e8-818a-2d802e1576f5/file_downloaded",
+          "bytes": 62450,
+          "sha256": "80ea4bb1fa7dbb8fd1a74752528db1673e3f7b022e1dd83283a85d92b2a50300"
+        },
+        {
+          "name": "Subtitles/finding-ola-ep-2-v1.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/ec6d8f50-d38a-47b7-ab7a-0391b8fc134b/file_downloaded",
+          "bytes": 78267,
+          "sha256": "8c08a353168600c7a5a76e7d0fabc16ac47b7b85930c9b91ef08ce26f6250408"
+        },
+        {
+          "name": "Subtitles/finding-ola-ep-2-v2.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/b9b8e125-3795-4a14-8fc9-f3d5791374b5/file_downloaded",
+          "bytes": 68767,
+          "sha256": "f4e05eb84683b597e58e112084c4acb4c3c91fdeaa49288fdfc8555501f1f7ad"
+        },
+        {
+          "name": "Subtitles/finding-ola-ep-3-v1.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/74c496c2-e2ab-4eb5-bf81-019db56d1a0f/file_downloaded",
+          "bytes": 68414,
+          "sha256": "3acc5b2cb10c9d62972e8e545068d29dc1c92bffd94945cbf51b67d1990b6036"
+        },
+        {
+          "name": "Subtitles/finding-ola-ep-3-v2.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/96699529-c7a2-4be2-beec-8df0e8654c99/file_downloaded",
+          "bytes": 71308,
+          "sha256": "804c4df73029b24be3e6dd2f636c8317f54e32f5df2a13a746d31901c4b37643"
+        },
+        {
+          "name": "Subtitles/finding-ola-ep-4-v1.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/e857f19f-4719-4c50-8e72-30e35dc2aef7/file_downloaded",
+          "bytes": 62238,
+          "sha256": "d3a473f47d7affb75925f8a0b4699b134b824b1e44f45b872430554c9431a07c"
+        },
+        {
+          "name": "Subtitles/finding-ola-ep-4-v2.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/82aed0ab-bc60-43f0-a30d-99ea8f584856/file_downloaded",
+          "bytes": 64273,
+          "sha256": "09cbf78f3e48bb68bca6c89f3cb56a17b11049b9b638f53a510ad60b196d5e7c"
+        },
+        {
+          "name": "Subtitles/finding-ola-ep-5-v1.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/302858f7-7599-4af6-a514-68537cb3031c/file_downloaded",
+          "bytes": 51693,
+          "sha256": "556a23312b79b5db1280b412231118d7a351c31f74b0f957d8ea7b3ed4562760"
+        },
+        {
+          "name": "Subtitles/finding-ola-ep-5-v2.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/36889e78-e6fe-4fe1-a66e-cc79ef54c9c8/file_downloaded",
+          "bytes": 53765,
+          "sha256": "a37efd738144d24fee61fb306792a3713409ca5541097878b904f59f92cf8765"
+        },
+        {
+          "name": "Subtitles/finding-ola-ep-6-v1.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/1f56e285-74b4-4a8c-a98b-497752faa3bc/file_downloaded",
+          "bytes": 62820,
+          "sha256": "b5ebd23e6afb57cfea281157371d0eb93b9d599e974c009969818dccd11c4cd8"
+        },
+        {
+          "name": "Subtitles/finding-ola-ep-6-v2.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/eb96c1f7-3097-4bb5-b1b3-384db8c1c780/file_downloaded",
+          "bytes": 55171,
+          "sha256": "f8feb47fcce95d4b516a0ccf45e218d5621253793d17bfaec76a99c883458d0a"
+        },
+        {
+          "name": "Subtitles/paranormal-episode-1-v1.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/0023059c-46ca-46a6-bcee-b7346190dc3b/file_downloaded",
+          "bytes": 38270,
+          "sha256": "1255e816516aa1267f3c79d60545e5d9843563235ce296a22df8fd81ab52875e"
+        },
+        {
+          "name": "Subtitles/paranormal-episode-1-v2.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/3092915d-c9bf-4da3-8d4e-8e8ca08b4642/file_downloaded",
+          "bytes": 37289,
+          "sha256": "7bda5cccd259c6892de6f3f12cc0b4f1477620a33fb89b8340e134b652731262"
+        },
+        {
+          "name": "Subtitles/paranormal-episode-2-v1.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/44afbc76-ed58-4596-afeb-c9800c1ffd5f/file_downloaded",
+          "bytes": 36555,
+          "sha256": "0491987b6d3d0d23041053bbdeafe129a0eebf1b81db1957214d0d0c81fb91ae"
+        },
+        {
+          "name": "Subtitles/paranormal-episode-2-v2.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/bb852371-91e5-4d63-8383-2d4faf6f3965/file_downloaded",
+          "bytes": 35414,
+          "sha256": "424ea1c1fc80efc1c643e0f3f85cf2e997068c917a4b7b6283bdf51ae5e565c6"
+        },
+        {
+          "name": "Subtitles/paranormal-episode-3-v1.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/0932f49f-d9a7-4082-972e-3ba813d92faa/file_downloaded",
+          "bytes": 28360,
+          "sha256": "e611eeff8a295f7f9cd9a623056a0c97e2ab1ce556056fd2d96f70829dc416f2"
+        },
+        {
+          "name": "Subtitles/paranormal-episode-3-v-2.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/45121e14-5fc4-487b-9218-39b77e679f71/file_downloaded",
+          "bytes": 27619,
+          "sha256": "a9a3f8060150f5a82ab2b6460e9b89f3ee3eb6bf6fc6dad5ff5e8d7234dd54bd"
+        },
+        {
+          "name": "Subtitles/paranormal-episode-4-v1.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/0cc41443-8964-45cb-b829-555da6b891d0/file_downloaded",
+          "bytes": 37793,
+          "sha256": "4bb090af1286e624af96b3af5e7d7e62d85a0b36f9a785bbfae565eefe1baf34"
+        },
+        {
+          "name": "Subtitles/paranormal-episode-4-v2.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/eb99dba0-50de-4f7e-860d-9797943586aa/file_downloaded",
+          "bytes": 36405,
+          "sha256": "dc17840f9dc6e1d56aec6a479da3524f8f8f5835b7f82220ecb46c0a4f843768"
+        },
+        {
+          "name": "Subtitles/paranormal-episode-5-v1.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/b1725ea6-e560-4ddd-be58-eeac7afc937b/file_downloaded",
+          "bytes": 28282,
+          "sha256": "8a63889945c3a02d7bf9f6dcbea003dd8bcdc5bbe2257f5580a348159158294d"
+        },
+        {
+          "name": "Subtitles/paranormal-episode-5-v2.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/5940a2a4-aa7e-4992-b94c-5299972d6035/file_downloaded",
+          "bytes": 28087,
+          "sha256": "2d5bbfc60af922a1e62d5fc369ad28dd53548a2daf58e617a413eb4b5513e29b"
+        },
+        {
+          "name": "Subtitles/paranormal-episode-6-v1.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/e2e7f004-4c16-4336-9c14-3b4a704a2711/file_downloaded",
+          "bytes": 28757,
+          "sha256": "1ab63ba756785321b6f8954129889d35931fe4a5812259dfaeb35f7a7da29927"
+        },
+        {
+          "name": "Subtitles/paranormal-episode-6-v2.xlsx",
+          "url": "https://data.mendeley.com/public-files/datasets/6k97jty9xg/files/5a1e4921-51e0-477a-bdeb-4682fd73164e/file_downloaded",
+          "bytes": 28806,
+          "sha256": "9316002682ef7ad1f4e672a332a9c29ef7a12f5d278c6602b4670b1cd323efb8"
+        }
+      ]
+    },
+    {
+      "key": "nilechat",
+      "id": "DS-04",
+      "name": "NileChat Arabizi-Egypt",
+      "source": "https://huggingface.co/datasets/UBC-NLP/nilechat-arabizi-egy",
+      "revision": "6d32974953e55eacc3f010b19533f01b9aa0ce50",
+      "license": "CC BY-NC 4.0",
+      "priority": "high",
+      "languages": [
+        "arz-Latn"
+      ],
+      "purpose": "Arabizi vocabulary and language adaptation",
+      "access": "Hugging Face gated, requires personally authorized access",
+      "local_path": "data/raw/nilechat",
+      "redistribution": "Keep publisher files local. Review the applicable license before sharing.",
+      "hf_dataset": "UBC-NLP/nilechat-arabizi-egy",
+      "files": [
+        {
+          "name": "data/train-00000-of-00003.parquet"
+        },
+        {
+          "name": "data/train-00001-of-00003.parquet"
+        },
+        {
+          "name": "data/train-00002-of-00003.parquet"
+        }
+      ]
+    },
+    {
+      "key": "zaebuc",
+      "id": "DS-05",
+      "name": "ZAEBUC-Spoken",
+      "source": "https://www.zaebuc.org/",
+      "revision": "ZAEBUC-Spoken (2024)",
+      "license": "CC BY-NC-SA 4.0",
+      "priority": "optional",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "purpose": "Multidialect ASR",
+      "access": "Publisher registration and agreement",
+      "local_path": "data/raw/zaebuc",
+      "redistribution": "Keep publisher files local. Review the applicable license before sharing.",
+      "manual_only": true
+    },
+    {
+      "key": "bolt",
+      "id": "DS-06",
+      "name": "BOLT Egyptian Arabic SMS/Chat and Transliteration",
+      "source": "https://catalog.ldc.upenn.edu/LDC2017T07",
+      "revision": "LDC2017T07",
+      "license": "LDC User Agreement",
+      "priority": "optional",
+      "languages": [
+        "arz",
+        "arz-Latn"
+      ],
+      "purpose": "Arabizi transliteration comparison",
+      "access": "Authorized institutional LDC access required",
+      "local_path": "data/raw/bolt",
+      "redistribution": "Keep publisher files local. Review the applicable license before sharing.",
+      "manual_only": true
+    }
+  ]
+}

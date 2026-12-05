@@ -1,0 +1,50 @@
+[
+  {
+    "id": "DS-01",
+    "key": "massive",
+    "download_status": "DOWNLOADED",
+    "detail": null,
+    "bytes": 39500415,
+    "downloaded_at": "2026-12-05T12:29:32.347962+00:00"
+  },
+  {
+    "id": "DS-02",
+    "key": "arzen",
+    "download_status": "BLOCKED",
+    "detail": "Publisher registration forms require personal details and license acceptance",
+    "bytes": 0,
+    "downloaded_at": null
+  },
+  {
+    "id": "DS-03",
+    "key": "arzen_multigenre",
+    "download_status": "DOWNLOADED",
+    "detail": null,
+    "bytes": 2178536,
+    "downloaded_at": "2026-12-05T12:30:11.998419+00:00"
+  },
+  {
+    "id": "DS-04",
+    "key": "nilechat",
+    "download_status": "BLOCKED",
+    "detail": "Hugging Face gated, requires personally authorized access",
+    "bytes": 0,
+    "downloaded_at": null
+  },
+  {
+    "id": "DS-05",
+    "key": "zaebuc",
+    "download_status": "BLOCKED",
+    "detail": "Publisher registration and agreement",
+    "bytes": 0,
+    "downloaded_at": null
+  },
+  {
+    "id": "DS-06",
+    "key": "bolt",
+    "download_status": "BLOCKED",
+    "detail": "Authorized institutional LDC access required",
+    "bytes": 0,
+    "downloaded_at": null
+  }
+]

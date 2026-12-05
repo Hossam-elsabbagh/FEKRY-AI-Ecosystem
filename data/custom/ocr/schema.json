@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FEKRY-OCR",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "group_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "enum": [
+        "illustrative_synthetic",
+        "human_authored",
+        "consented_collection",
+        "authorized_public"
+      ]
+    },
+    "review_status": {
+      "enum": [
+        "pending_human_review",
+        "approved",
+        "rejected"
+      ]
+    },
+    "split": {
+      "enum": [
+        "unassigned",
+        "train",
+        "validation",
+        "test",
+        "bench"
+      ]
+    },
+    "image_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "enum": [
+        "exam_timetable",
+        "announcement",
+        "assignment",
+        "meeting",
+        "task_list",
+        "email",
+        "low_quality",
+        "irrelevant"
+      ]
+    },
+    "reference_text": {
+      "type": "string"
+    },
+    "language_form": {
+      "enum": [
+        "egyptian_arabic",
+        "english",
+        "arabic_english_mixed",
+        "arabizi",
+        "arabizi_mixed"
+      ]
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "type",
+          "start",
+          "end",
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "user_review_required": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "id",
+    "group_id",
+    "source",
+    "review_status",
+    "split",
+    "image_path",
+    "category",
+    "reference_text",
+    "language_form",
+    "entities",
+    "user_review_required"
+  ],
+  "additionalProperties": false
+}

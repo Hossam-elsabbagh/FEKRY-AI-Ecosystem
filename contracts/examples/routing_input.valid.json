@@ -1,0 +1,17 @@
+{
+  "modality": "text",
+  "text": "List my tasks",
+  "normalized_text": null,
+  "language_form": "english",
+  "available_models": [],
+  "loaded_models": [],
+  "free_memory_mib": 128,
+  "requires_generation": false,
+  "requires_context": false,
+  "compound": false,
+  "pending_action": false,
+  "unsupported": false,
+  "missing_fields": [],
+  "ambiguous_fields": [],
+  "dialogue_act": "new_request"
+}

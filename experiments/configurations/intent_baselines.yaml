@@ -1,0 +1,6 @@
+status: NOT RUN
+feature_extraction: character_tfidf
+ngram_range: [2, 5]
+candidates: [rules, logistic_regression, decision_tree, linear_svm, random_forest, multinomial_naive_bayes, distilbert_multilingual, marbertv2]
+calibration: grouped_validation
+out_of_scope: threshold_tuned_on_validation

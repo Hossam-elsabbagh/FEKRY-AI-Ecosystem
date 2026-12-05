@@ -1,0 +1,11 @@
+{
+  "status": "PASSED",
+  "contracts": 14,
+  "contract_examples": 6,
+  "custom": {
+    "datasets": 10,
+    "examples": 9,
+    "errors": []
+  },
+  "errors": []
+}

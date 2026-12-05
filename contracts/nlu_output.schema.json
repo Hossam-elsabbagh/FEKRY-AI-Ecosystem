@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "nlu_output",
+  "type": "object",
+  "properties": {
+    "intents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "enum": [
+              "create_task",
+              "list_tasks",
+              "update_task",
+              "complete_task",
+              "set_reminder",
+              "update_reminder",
+              "check_availability",
+              "create_event",
+              "reschedule_event",
+              "generate_study_plan",
+              "modify_study_plan",
+              "draft_email",
+              "edit_email",
+              "request_send_email",
+              "save_preference",
+              "get_preferences",
+              "update_preference",
+              "delete_preference",
+              "disable_memory",
+              "disconnect_account",
+              "unsupported_request"
+            ]
+          },
+          "confidence": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "required": [
+          "name",
+          "confidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "entities": {
+      "type": "object",
+      "propertyNames": {
+        "enum": [
+          "task_title",
+          "event_title",
+          "date_expression",
+          "time_expression",
+          "deadline",
+          "duration",
+          "session_count",
+          "subject",
+          "topic",
+          "priority",
+          "reminder_offset",
+          "recipient_name",
+          "recipient_email",
+          "email_subject",
+          "email_body",
+          "email_tone",
+          "reference",
+          "preference_key",
+          "preference_value",
+          "availability_period",
+          "account_type"
+        ]
+      }
+    },
+    "spans": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "type",
+          "start",
+          "end",
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "dialogue_act": {
+      "enum": [
+        "new_request",
+        "provide_information",
+        "correct_information",
+        "confirm",
+        "cancel"
+      ]
+    },
+    "missing_information": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "field": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "field",
+          "reason",
+          "question"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "ambiguous_references": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "spans",
+    "missing_information",
+    "ambiguous_references"
+  ],
+  "additionalProperties": false
+}

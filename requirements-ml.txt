@@ -1,0 +1,11 @@
+# Install torch separately from the official CPU/CUDA index.
+transformers>=4.53,<5
+accelerate
+safetensors
+sentencepiece
+tokenizers
+onnx
+onnxruntime
+pillow
+opencv-python-headless
+pytesseract

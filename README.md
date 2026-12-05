@@ -32,3 +32,33 @@ stay tuned.
  
 
 © 2026 FEKRY.
+## Phase 01 AI infrastructure
+
+FEKRY targets local Android inference and orchestration for Egyptian Arabic, English, code-switching and typed Arabizi. The deterministic routing prototype chooses eligible rules, lightweight classifiers, specialized models and local LLM routes. External actions require trusted permission and confirmation after deterministic validation.
+
+- `ml/` contains the decision policies, orchestration and validation code.
+- `contracts/` contains language-independent schemas and examples.
+- `data/` contains dataset manifests and ten FEKRY-Data collection definitions. FEKRY-Bench is the future independent benchmark.
+- `models/` records pinned pretrained artifacts, checksums and smoke validation.
+- `experiments/` defines future comparisons and stores Phase 01 verification results.
+
+From `D:\Fekery`, run the following in PowerShell.
+
+```powershell
+& ./scripts/setup_environment.ps1
+$python = '.\.venv\Scripts\python.exe'
+& $python scripts/check_environment.py
+& $python scripts/download_datasets.py --list
+& $python scripts/download_datasets.py
+& $python scripts/validate_datasets.py
+& $python scripts/download_models.py
+& $python scripts/setup_native_smoke.py
+& $python scripts/setup_native_smoke.py tesseract  # Optional on Windows with 7-Zip
+& $python scripts/validate_models.py
+& $python scripts/validate_contracts.py
+& $python -m pytest -v
+& $python scripts/verify_setup.py
+& $python scripts/generate_setup_report.py
+```
+
+See the [setup report](docs/phase01/FINAL_SETUP_REPORT.md), [offline dashboard](docs/phase01/dashboard.html), [dataset access instructions](docs/phase01/04_external_datasets.md) and [architecture](docs/architecture/local_first_ai_architecture.md) for current results. Custom collection, production training, mobile model selection, Android integration and provider execution are future work.

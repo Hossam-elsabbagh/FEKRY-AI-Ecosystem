@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "model_metadata",
+  "type": "object",
+  "required": [
+    "id",
+    "key",
+    "name",
+    "source",
+    "revision",
+    "license",
+    "format",
+    "download_status",
+    "local_path",
+    "bytes",
+    "files",
+    "validation_status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^M[0-9]{2}$"
+    },
+    "key": {
+      "enum": [
+        "tessdata_fast",
+        "whisper_cpp_q5",
+        "whisper_tiny",
+        "whisper_base",
+        "qwen3_0_6b_gguf",
+        "distilbert_multilingual",
+        "marbertv2",
+        "qwen3_0_6b",
+        "qwen3_1_7b",
+        "nilechat_3b",
+        "whisper_small",
+        "intent_tfidf"
+      ]
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "string",
+      "format": "uri"
+    },
+    "revision": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "license": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "format": {
+      "enum": [
+        "safetensors",
+        "pytorch",
+        "GGUF",
+        "GGML",
+        "traineddata"
+      ]
+    },
+    "download_status": {
+      "enum": [
+        "NOT STARTED",
+        "DOWNLOADED",
+        "BLOCKED",
+        "FAILED"
+      ]
+    },
+    "validation_status": {
+      "enum": [
+        "NOT RUN",
+        "PASSED",
+        "FAILED",
+        "PARTIAL"
+      ]
+    },
+    "local_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "bytes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "integrity": {
+            "enum": [
+              "local_sha256",
+              "publisher_sha256"
+            ]
+          },
+          "publisher_sha256": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "path",
+          "bytes",
+          "sha256",
+          "integrity",
+          "publisher_sha256"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

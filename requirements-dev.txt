@@ -1,0 +1,9 @@
+pytest
+pytest-cov
+ruff
+jsonschema
+PyYAML
+requests
+jupyterlab
+matplotlib
+seaborn

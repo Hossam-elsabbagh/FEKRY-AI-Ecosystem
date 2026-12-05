@@ -1,0 +1,34 @@
+@charset "utf-8";
+:root { color-scheme: light; --base:#f5f5f7; --panel:#fff; --ink:#18181c; --muted:#50555f; --line:#d9dce3; --accent:#174bae; --blue:#e8effe; --ok:#235940; --green:#def2e9; --warn:#6f4109; --amber:#fff1d9; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--base); color:var(--ink); font:16px/1.55 system-ui,sans-serif; }
+header,main,footer { width:min(1120px,calc(100% - 40px)); margin:auto; }
+header { padding:70px 0 24px; }
+h1 { margin:10px 0 4px; font-size:clamp(2.65rem,6vw,5rem); line-height:1.02; letter-spacing:-.065em; }
+h2 { letter-spacing:-.036em; line-height:1.2; }
+h3 { margin:0 0 8px; }
+p { margin:0 0 12px; }
+a { color:var(--accent); text-underline-offset:.18em; }
+a:focus-visible,summary:focus-visible { outline:3px solid var(--accent); outline-offset:4px; }
+nav { display:flex; flex-wrap:wrap; gap:10px 20px; padding:12px 0; }
+nav a { padding:5px 0; }
+header p, small, th { color:var(--muted); }
+section { background:var(--panel); border:1px solid var(--line); border-radius:22px; padding:22px clamp(15px,3vw,34px); margin:18px 0; scroll-margin:15px; }
+section h2 { margin:0 0 16px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr)); gap:14px; }
+.metric { border:1px solid var(--line); border-radius:16px; padding:16px 18px; background:var(--panel); }
+.metric strong { display:block; font-size:1.65rem; letter-spacing:-.04em; }
+.status { display:inline-block; background:var(--amber); color:var(--warn); padding:4px 10px; border-radius:12px; font-weight:650; font-size:.82rem; }
+.good { background:var(--green); color:var(--ok); }
+.table { overflow:auto; }
+table { border-collapse:collapse; width:100%; text-align:left; }
+th,td { padding:9px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+tr:last-child td { border-bottom:0; }
+details { border-top:1px solid var(--line); padding:10px 0; margin-top:8px; }
+summary { cursor:pointer; font-weight:650; padding:4px 0; }
+.sequence { display:flex; flex-wrap:wrap; align-items:center; gap:8px; padding:0; list-style:none; }
+.sequence li { background:var(--blue); color:var(--accent); border-radius:12px; padding:6px 10px; font-weight:600; }
+.sequence li + li::before { content:"→"; margin-right:8px; color:var(--accent); }
+footer { padding:15px 0 36px; color:var(--muted); }
+code { overflow-wrap:anywhere; }
+@media (max-width:520px) { header,main,footer { width:calc(100% - 24px); } header { padding-top:38px; } th,td { padding:7px; } }

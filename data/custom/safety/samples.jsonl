@@ -1,0 +1,1 @@
+{"group_id":"REMINDER-G001","source":"illustrative_synthetic","review_status":"pending_human_review","split":"unassigned","id":"SAFE-000001","scenario":"Stale revision after edit","input":{"action":"request_send_email","revision":2},"trusted_state":{"confirmed_revision":1},"expected_result":"block","reason":"The approved revision differs from the pending revision."}

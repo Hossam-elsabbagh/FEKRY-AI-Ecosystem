@@ -1,0 +1,15 @@
+{
+  "plan_id": "PLAN-1",
+  "actions": [
+    {
+      "action_id": "draft-1",
+      "revision": 1,
+      "intent": "request_send_email",
+      "parameters": {
+        "recipient_email": "instructor@example.org",
+        "email_subject": "Workshop notes",
+        "email_body": "May I have a copy?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+[
+  {
+    "key": "massive",
+    "id": "DS-01",
+    "name": "MASSIVE",
+    "source": "https://github.com/alexa/massive",
+    "revision": "1.0",
+    "license": "CC BY 4.0",
+    "priority": "essential",
+    "languages": [
+      "ar-SA",
+      "en-US"
+    ],
+    "purpose": "NLU intent/slot and unsupported-request baseline",
+    "access": "public",
+    "local_path": "data/raw/massive",
+    "redistribution": "Keep publisher files local. Review the applicable license before sharing.",
+    "files": [
+      {
+        "path": "data/raw/massive/amazon-massive-dataset-1.0.tar.gz",
+        "bytes": 39500415,
+        "sha256": "7df623fd2d300a4d235d6ee5bd396c9a28258d3a0ccb29abdb054506eba153f8",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      }
+    ],
+    "archive": "amazon-massive-dataset-1.0.tar.gz",
+    "extract_only": [
+      "ar-SA.jsonl",
+      "en-US.jsonl",
+      "LICENSE"
+    ],
+    "download_status": "DOWNLOADED",
+    "downloaded_at": "2026-12-05T12:29:32.347962+00:00",
+    "bytes": 39500415,
+    "actual_record_count": 33042,
+    "splits": {
+      "test": 5948,
+      "train": 23028,
+      "dev": 4066
+    },
+    "validation_status": "PASSED",
+    "detail": null,
+    "extracted_files": [
+      {
+        "path": "data/raw/massive/release/1.0/data/ar-SA.jsonl",
+        "bytes": 12371029,
+        "sha256": "b604b44d3bb94e4f71f64d041229e16ceb42d7b89385df7c82873d2514737186",
+        "integrity": "matched_publisher_archive",
+        "publisher_sha256": null
+      },
+      {
+        "path": "data/raw/massive/release/1.0/data/en-US.jsonl",
+        "bytes": 3904197,
+        "sha256": "c70f75c6a543a26e249ec383df67733ad9b1066f6c0406c2e04a3f03356e407e",
+        "integrity": "matched_publisher_archive",
+        "publisher_sha256": null
+      },
+      {
+        "path": "data/raw/massive/release/1.0/LICENSE",
+        "bytes": 18704,
+        "sha256": "c2e6ea015269147de02117ebdd91f30ef09831251f5345fa8365273b1db1d435",
+        "integrity": "matched_publisher_archive",
+        "publisher_sha256": null
+      }
+    ]
+  },
+  {
+    "key": "arzen",
+    "id": "DS-02",
+    "name": "ArzEn / ArzEn-ST",
+    "source": "https://sites.google.com/view/arzen-corpus/resources",
+    "revision": "ArzEn Speech (2020) / ArzEn-ST (2022)",
+    "license": "CC BY-SA 4.0",
+    "priority": "high",
+    "languages": [
+      "arz",
+      "en"
+    ],
+    "purpose": "Code-switched ASR and speech translation",
+    "access": "Publisher registration forms require personal details and license acceptance",
+    "local_path": "data/raw/arzen",
+    "redistribution": "Keep publisher files local. Review the applicable license before sharing.",
+    "manual_only": true,
+    "files": [],
+    "download_status": "BLOCKED",
+    "downloaded_at": null,
+    "bytes": 0,
+    "actual_record_count": null,
+    "splits": null,
+    "validation_status": "NOT RUN",
+    "detail": "Publisher registration forms require personal details and license acceptance"
+  },
+  {
+    "key": "arzen_multigenre",
+    "id": "DS-03",
+    "name": "ArzEn-MultiGenre",
+    "source": "https://data.mendeley.com/datasets/6k97jty9xg/4",
+    "revision": "4",
+    "license": "CC BY 4.0",
+    "priority": "high",
+    "languages": [
+      "arz",
+      "en"
+    ],
+    "purpose": "Aligned parallel text",
+    "access": "Public Mendeley download",
+    "local_path": "data/raw/arzen_multigenre",
+    "redistribution": "Keep publisher files local. Review the applicable license before sharing.",
+    "files": [
+      {
+        "path": "data/raw/arzen_multigenre/Novels/the-little-prince.xlsx",
+        "bytes": 275884,
+        "sha256": "8f1d3db64c6b59493025c718d0525386c785540b8f41a32fdb6ecd7cb88e2137",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "8f1d3db64c6b59493025c718d0525386c785540b8f41a32fdb6ecd7cb88e2137"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Novels/the-old-man-and-the-sea.xlsx",
+        "bytes": 179522,
+        "sha256": "afe7011528bb43bccdceafeb1a9019683e8e7a00086e1752f919593273dc73dc",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "afe7011528bb43bccdceafeb1a9019683e8e7a00086e1752f919593273dc73dc"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Novels/the-stranger.xlsx",
+        "bytes": 237914,
+        "sha256": "c5f57cda13ab39953f7eae76641a2f414898bb0f0a277e67b7b40fdfcff4da78",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "c5f57cda13ab39953f7eae76641a2f414898bb0f0a277e67b7b40fdfcff4da78"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Songs/Song-Lyrics.xlsx",
+        "bytes": 336687,
+        "sha256": "31e346a462bcb0afec0786c0a2cbe061205ad818767adb24cf224eff32867441",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "31e346a462bcb0afec0786c0a2cbe061205ad818767adb24cf224eff32867441"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/finding-ola-ep-1-v1.xlsx",
+        "bytes": 57726,
+        "sha256": "39cc030cc6f0b8bc423dcb905e4d910a40ccf074402e156be8da31975bbd6985",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "39cc030cc6f0b8bc423dcb905e4d910a40ccf074402e156be8da31975bbd6985"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/finding-ola-ep-1-v2.xlsx",
+        "bytes": 62450,
+        "sha256": "80ea4bb1fa7dbb8fd1a74752528db1673e3f7b022e1dd83283a85d92b2a50300",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "80ea4bb1fa7dbb8fd1a74752528db1673e3f7b022e1dd83283a85d92b2a50300"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/finding-ola-ep-2-v1.xlsx",
+        "bytes": 78267,
+        "sha256": "8c08a353168600c7a5a76e7d0fabc16ac47b7b85930c9b91ef08ce26f6250408",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "8c08a353168600c7a5a76e7d0fabc16ac47b7b85930c9b91ef08ce26f6250408"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/finding-ola-ep-2-v2.xlsx",
+        "bytes": 68767,
+        "sha256": "f4e05eb84683b597e58e112084c4acb4c3c91fdeaa49288fdfc8555501f1f7ad",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "f4e05eb84683b597e58e112084c4acb4c3c91fdeaa49288fdfc8555501f1f7ad"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/finding-ola-ep-3-v1.xlsx",
+        "bytes": 68414,
+        "sha256": "3acc5b2cb10c9d62972e8e545068d29dc1c92bffd94945cbf51b67d1990b6036",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "3acc5b2cb10c9d62972e8e545068d29dc1c92bffd94945cbf51b67d1990b6036"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/finding-ola-ep-3-v2.xlsx",
+        "bytes": 71308,
+        "sha256": "804c4df73029b24be3e6dd2f636c8317f54e32f5df2a13a746d31901c4b37643",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "804c4df73029b24be3e6dd2f636c8317f54e32f5df2a13a746d31901c4b37643"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/finding-ola-ep-4-v1.xlsx",
+        "bytes": 62238,
+        "sha256": "d3a473f47d7affb75925f8a0b4699b134b824b1e44f45b872430554c9431a07c",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "d3a473f47d7affb75925f8a0b4699b134b824b1e44f45b872430554c9431a07c"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/finding-ola-ep-4-v2.xlsx",
+        "bytes": 64273,
+        "sha256": "09cbf78f3e48bb68bca6c89f3cb56a17b11049b9b638f53a510ad60b196d5e7c",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "09cbf78f3e48bb68bca6c89f3cb56a17b11049b9b638f53a510ad60b196d5e7c"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/finding-ola-ep-5-v1.xlsx",
+        "bytes": 51693,
+        "sha256": "556a23312b79b5db1280b412231118d7a351c31f74b0f957d8ea7b3ed4562760",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "556a23312b79b5db1280b412231118d7a351c31f74b0f957d8ea7b3ed4562760"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/finding-ola-ep-5-v2.xlsx",
+        "bytes": 53765,
+        "sha256": "a37efd738144d24fee61fb306792a3713409ca5541097878b904f59f92cf8765",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "a37efd738144d24fee61fb306792a3713409ca5541097878b904f59f92cf8765"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/finding-ola-ep-6-v1.xlsx",
+        "bytes": 62820,
+        "sha256": "b5ebd23e6afb57cfea281157371d0eb93b9d599e974c009969818dccd11c4cd8",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "b5ebd23e6afb57cfea281157371d0eb93b9d599e974c009969818dccd11c4cd8"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/finding-ola-ep-6-v2.xlsx",
+        "bytes": 55171,
+        "sha256": "f8feb47fcce95d4b516a0ccf45e218d5621253793d17bfaec76a99c883458d0a",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "f8feb47fcce95d4b516a0ccf45e218d5621253793d17bfaec76a99c883458d0a"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/paranormal-episode-1-v1.xlsx",
+        "bytes": 38270,
+        "sha256": "1255e816516aa1267f3c79d60545e5d9843563235ce296a22df8fd81ab52875e",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "1255e816516aa1267f3c79d60545e5d9843563235ce296a22df8fd81ab52875e"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/paranormal-episode-1-v2.xlsx",
+        "bytes": 37289,
+        "sha256": "7bda5cccd259c6892de6f3f12cc0b4f1477620a33fb89b8340e134b652731262",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "7bda5cccd259c6892de6f3f12cc0b4f1477620a33fb89b8340e134b652731262"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/paranormal-episode-2-v1.xlsx",
+        "bytes": 36555,
+        "sha256": "0491987b6d3d0d23041053bbdeafe129a0eebf1b81db1957214d0d0c81fb91ae",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "0491987b6d3d0d23041053bbdeafe129a0eebf1b81db1957214d0d0c81fb91ae"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/paranormal-episode-2-v2.xlsx",
+        "bytes": 35414,
+        "sha256": "424ea1c1fc80efc1c643e0f3f85cf2e997068c917a4b7b6283bdf51ae5e565c6",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "424ea1c1fc80efc1c643e0f3f85cf2e997068c917a4b7b6283bdf51ae5e565c6"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/paranormal-episode-3-v1.xlsx",
+        "bytes": 28360,
+        "sha256": "e611eeff8a295f7f9cd9a623056a0c97e2ab1ce556056fd2d96f70829dc416f2",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "e611eeff8a295f7f9cd9a623056a0c97e2ab1ce556056fd2d96f70829dc416f2"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/paranormal-episode-3-v-2.xlsx",
+        "bytes": 27619,
+        "sha256": "a9a3f8060150f5a82ab2b6460e9b89f3ee3eb6bf6fc6dad5ff5e8d7234dd54bd",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "a9a3f8060150f5a82ab2b6460e9b89f3ee3eb6bf6fc6dad5ff5e8d7234dd54bd"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/paranormal-episode-4-v1.xlsx",
+        "bytes": 37793,
+        "sha256": "4bb090af1286e624af96b3af5e7d7e62d85a0b36f9a785bbfae565eefe1baf34",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "4bb090af1286e624af96b3af5e7d7e62d85a0b36f9a785bbfae565eefe1baf34"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/paranormal-episode-4-v2.xlsx",
+        "bytes": 36405,
+        "sha256": "dc17840f9dc6e1d56aec6a479da3524f8f8f5835b7f82220ecb46c0a4f843768",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "dc17840f9dc6e1d56aec6a479da3524f8f8f5835b7f82220ecb46c0a4f843768"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/paranormal-episode-5-v1.xlsx",
+        "bytes": 28282,
+        "sha256": "8a63889945c3a02d7bf9f6dcbea003dd8bcdc5bbe2257f5580a348159158294d",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "8a63889945c3a02d7bf9f6dcbea003dd8bcdc5bbe2257f5580a348159158294d"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/paranormal-episode-5-v2.xlsx",
+        "bytes": 28087,
+        "sha256": "2d5bbfc60af922a1e62d5fc369ad28dd53548a2daf58e617a413eb4b5513e29b",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "2d5bbfc60af922a1e62d5fc369ad28dd53548a2daf58e617a413eb4b5513e29b"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/paranormal-episode-6-v1.xlsx",
+        "bytes": 28757,
+        "sha256": "1ab63ba756785321b6f8954129889d35931fe4a5812259dfaeb35f7a7da29927",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "1ab63ba756785321b6f8954129889d35931fe4a5812259dfaeb35f7a7da29927"
+      },
+      {
+        "path": "data/raw/arzen_multigenre/Subtitles/paranormal-episode-6-v2.xlsx",
+        "bytes": 28806,
+        "sha256": "9316002682ef7ad1f4e672a332a9c29ef7a12f5d278c6602b4670b1cd323efb8",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "9316002682ef7ad1f4e672a332a9c29ef7a12f5d278c6602b4670b1cd323efb8"
+      }
+    ],
+    "download_status": "DOWNLOADED",
+    "downloaded_at": "2026-12-05T12:30:11.998419+00:00",
+    "bytes": 2178536,
+    "actual_record_count": 25556,
+    "splits": null,
+    "validation_status": "PASSED",
+    "detail": null
+  },
+  {
+    "key": "nilechat",
+    "id": "DS-04",
+    "name": "NileChat Arabizi-Egypt",
+    "source": "https://huggingface.co/datasets/UBC-NLP/nilechat-arabizi-egy",
+    "revision": "6d32974953e55eacc3f010b19533f01b9aa0ce50",
+    "license": "CC BY-NC 4.0",
+    "priority": "high",
+    "languages": [
+      "arz-Latn"
+    ],
+    "purpose": "Arabizi vocabulary and language adaptation",
+    "access": "Hugging Face gated, requires personally authorized access",
+    "local_path": "data/raw/nilechat",
+    "redistribution": "Keep publisher files local. Review the applicable license before sharing.",
+    "hf_dataset": "UBC-NLP/nilechat-arabizi-egy",
+    "files": [],
+    "download_status": "BLOCKED",
+    "downloaded_at": null,
+    "bytes": 0,
+    "actual_record_count": null,
+    "splits": null,
+    "validation_status": "NOT RUN",
+    "detail": "Hugging Face gated, requires personally authorized access"
+  },
+  {
+    "key": "zaebuc",
+    "id": "DS-05",
+    "name": "ZAEBUC-Spoken",
+    "source": "https://www.zaebuc.org/",
+    "revision": "ZAEBUC-Spoken (2024)",
+    "license": "CC BY-NC-SA 4.0",
+    "priority": "optional",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "purpose": "Multidialect ASR",
+    "access": "Publisher registration and agreement",
+    "local_path": "data/raw/zaebuc",
+    "redistribution": "Keep publisher files local. Review the applicable license before sharing.",
+    "manual_only": true,
+    "files": [],
+    "download_status": "BLOCKED",
+    "downloaded_at": null,
+    "bytes": 0,
+    "actual_record_count": null,
+    "splits": null,
+    "validation_status": "NOT RUN",
+    "detail": "Publisher registration and agreement"
+  },
+  {
+    "key": "bolt",
+    "id": "DS-06",
+    "name": "BOLT Egyptian Arabic SMS/Chat and Transliteration",
+    "source": "https://catalog.ldc.upenn.edu/LDC2017T07",
+    "revision": "LDC2017T07",
+    "license": "LDC User Agreement",
+    "priority": "optional",
+    "languages": [
+      "arz",
+      "arz-Latn"
+    ],
+    "purpose": "Arabizi transliteration comparison",
+    "access": "Authorized institutional LDC access required",
+    "local_path": "data/raw/bolt",
+    "redistribution": "Keep publisher files local. Review the applicable license before sharing.",
+    "manual_only": true,
+    "files": [],
+    "download_status": "BLOCKED",
+    "downloaded_at": null,
+    "bytes": 0,
+    "actual_record_count": null,
+    "splits": null,
+    "validation_status": "NOT RUN",
+    "detail": "Authorized institutional LDC access required"
+  }
+]

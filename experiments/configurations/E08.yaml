@@ -1,0 +1,17 @@
+{
+  "id": "E08",
+  "name": "Mobile optimization",
+  "candidates": [
+    "original models",
+    "quantized models"
+  ],
+  "metrics": [
+    "accuracy",
+    "median_latency_ms",
+    "p95_latency_ms",
+    "peak_ram_mib",
+    "storage_bytes"
+  ],
+  "dataset": "FEKRY-Bench",
+  "status": "NOT RUN"
+}

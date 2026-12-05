@@ -1,0 +1,104 @@
+{
+  "status": "PARTIALLY COMPLETED",
+  "environment": "PASSED",
+  "dataset_download_ready": true,
+  "dataset_inspection_status": {
+    "DS-01": "INSPECTED",
+    "DS-02": "NOT INSPECTED",
+    "DS-03": "INSPECTED WITH FLAGS",
+    "DS-04": "NOT INSPECTED",
+    "DS-05": "NOT INSPECTED",
+    "DS-06": "NOT INSPECTED"
+  },
+  "datasets_downloaded": 2,
+  "models_downloaded": 8,
+  "essential_models_registered": 8,
+  "model_validation_status": {
+    "M08": "PASSED",
+    "M07": "PASSED",
+    "M03": "PASSED",
+    "M04": "PASSED",
+    "M06": "PASSED",
+    "M01": "PASSED",
+    "M02": "PASSED",
+    "M05": "PASSED",
+    "M09": "NOT RUN",
+    "M10": "NOT RUN",
+    "M11": "NOT RUN"
+  },
+  "custom_datasets_defined": 10,
+  "custom_dataset_validation": "PASSED",
+  "routing": "VERIFIED",
+  "contracts": {
+    "status": "PASSED",
+    "contracts": 14,
+    "contract_examples": 6,
+    "custom": {
+      "datasets": 10,
+      "examples": 9,
+      "errors": []
+    },
+    "errors": []
+  },
+  "tests": {
+    "status": "PASSED",
+    "exit_code": 0,
+    "total": 46,
+    "passed": 46,
+    "failure": 0,
+    "error": 0,
+    "skipped": 0
+  },
+  "disk_usage": {
+    "workspace_bytes": 5962271475,
+    "drive_free_bytes": 820432896,
+    "directories": {
+      "ml": 25831,
+      "data": 65715429,
+      "models": 3695940187,
+      "contracts": 50265,
+      "configs": 31021,
+      "scripts": 156318,
+      "experiments": 47192,
+      "docs": 54146,
+      "tests": 64581,
+      ".venv": 1932046147,
+      ".cache": 261904668,
+      ".git": 923585,
+      ".github": 874,
+      ".vscode": 2313
+    }
+  },
+  "blockers": [
+    {
+      "item": "DS-02",
+      "priority": "high",
+      "detail": "Publisher registration forms require personal details and license acceptance"
+    },
+    {
+      "item": "DS-04",
+      "priority": "high",
+      "detail": "Hugging Face gated, requires personally authorized access"
+    },
+    {
+      "item": "DS-05",
+      "priority": "optional",
+      "detail": "Publisher registration and agreement"
+    },
+    {
+      "item": "DS-06",
+      "priority": "optional",
+      "detail": "Authorized institutional LDC access required"
+    },
+    {
+      "item": "M10",
+      "priority": "optional",
+      "detail": "Hugging Face gated, review publisher terms and request approved access"
+    }
+  ],
+  "dashboard_validation": {
+    "chrome_offline_dom": "PASSED",
+    "tests_displayed": 46,
+    "model_inference_passes": 8
+  }
+}

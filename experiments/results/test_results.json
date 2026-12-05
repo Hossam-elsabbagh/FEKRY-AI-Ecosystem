@@ -1,0 +1,241 @@
+{
+  "status": "PASSED",
+  "exit_code": 0,
+  "total": 46,
+  "passed": 46,
+  "failure": 0,
+  "error": 0,
+  "skipped": 0,
+  "cases": [
+    {
+      "test": "tests.contracts.test_contracts.test_payload_examples[action_plan.invalid.json]",
+      "status": "passed",
+      "seconds": 0.008
+    },
+    {
+      "test": "tests.contracts.test_contracts.test_payload_examples[action_plan.valid.json]",
+      "status": "passed",
+      "seconds": 0.005
+    },
+    {
+      "test": "tests.contracts.test_contracts.test_payload_examples[routing_input.invalid.json]",
+      "status": "passed",
+      "seconds": 0.01
+    },
+    {
+      "test": "tests.contracts.test_contracts.test_payload_examples[routing_input.valid.json]",
+      "status": "passed",
+      "seconds": 0.01
+    },
+    {
+      "test": "tests.contracts.test_contracts.test_payload_examples[routing_output.invalid.json]",
+      "status": "passed",
+      "seconds": 0.008
+    },
+    {
+      "test": "tests.contracts.test_contracts.test_payload_examples[routing_output.valid.json]",
+      "status": "passed",
+      "seconds": 0.008
+    },
+    {
+      "test": "tests.contracts.test_contracts.test_custom_datasets",
+      "status": "passed",
+      "seconds": 0.077
+    },
+    {
+      "test": "tests.contracts.test_contracts.test_unicode_spans",
+      "status": "passed",
+      "seconds": 0.0
+    },
+    {
+      "test": "tests.contracts.test_contracts.test_runtime_and_configuration",
+      "status": "passed",
+      "seconds": 0.123
+    },
+    {
+      "test": "tests.data.test_acquisition.test_archive_paths[../escape]",
+      "status": "passed",
+      "seconds": 0.016
+    },
+    {
+      "test": "tests.data.test_acquisition.test_archive_paths[C:/escape]",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "test": "tests.data.test_acquisition.test_archive_paths[nested/file:stream]",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "test": "tests.data.test_acquisition.test_archive_paths[/abs]",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "test": "tests.data.test_acquisition.test_archive_paths[nested\\\\escape]",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "test": "tests.data.test_acquisition.test_archive_paths[nested/CON.txt]",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "test": "tests.data.test_acquisition.test_archive_paths[nested/.. /escape]",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "test": "tests.data.test_acquisition.test_unsafe_tar_link",
+      "status": "passed",
+      "seconds": 0.016
+    },
+    {
+      "test": "tests.data.test_acquisition.test_zip_extraction",
+      "status": "passed",
+      "seconds": 0.024
+    },
+    {
+      "test": "tests.data.test_acquisition.test_nonduplicating_verified_download",
+      "status": "passed",
+      "seconds": 0.004
+    },
+    {
+      "test": "tests.data.test_acquisition.test_resume",
+      "status": "passed",
+      "seconds": 0.011
+    },
+    {
+      "test": "tests.data.test_acquisition.test_download_error_and_no_final_file",
+      "status": "passed",
+      "seconds": 0.003
+    },
+    {
+      "test": "tests.data.test_acquisition.test_sensitive_paths_are_ignored[.env]",
+      "status": "passed",
+      "seconds": 0.049
+    },
+    {
+      "test": "tests.data.test_acquisition.test_sensitive_paths_are_ignored[.venv/python.exe]",
+      "status": "passed",
+      "seconds": 0.041
+    },
+    {
+      "test": "tests.data.test_acquisition.test_sensitive_paths_are_ignored[data/raw/massive/payload.tar.gz]",
+      "status": "passed",
+      "seconds": 0.036
+    },
+    {
+      "test": "tests.data.test_acquisition.test_sensitive_paths_are_ignored[models/pretrained/nlu/model.bin]",
+      "status": "passed",
+      "seconds": 0.039
+    },
+    {
+      "test": "tests.data.test_acquisition.test_sensitive_paths_are_ignored[models/quantized/asr/weights.bin]",
+      "status": "passed",
+      "seconds": 0.036
+    },
+    {
+      "test": "tests.data.test_acquisition.test_sensitive_paths_are_ignored[data/custom/speech/consent/record.json]",
+      "status": "passed",
+      "seconds": 0.038
+    },
+    {
+      "test": "tests.data.test_acquisition.test_sensitive_paths_are_ignored[data/processed/rows.json]",
+      "status": "passed",
+      "seconds": 0.037
+    },
+    {
+      "test": "tests.data.test_acquisition.test_deliverables_remain_trackable[.env.example]",
+      "status": "passed",
+      "seconds": 0.036
+    },
+    {
+      "test": "tests.data.test_acquisition.test_deliverables_remain_trackable[data/custom/commands/samples.jsonl]",
+      "status": "passed",
+      "seconds": 0.041
+    },
+    {
+      "test": "tests.data.test_acquisition.test_deliverables_remain_trackable[data/manifests/dataset_registry.json]",
+      "status": "passed",
+      "seconds": 0.039
+    },
+    {
+      "test": "tests.data.test_acquisition.test_deliverables_remain_trackable[ml/__init__.py]",
+      "status": "passed",
+      "seconds": 0.038
+    },
+    {
+      "test": "tests.data.test_dataset_validation.test_dataset_validation_preserves_extracted_members",
+      "status": "passed",
+      "seconds": 0.206
+    },
+    {
+      "test": "tests.models.test_registry.test_one_checkpoint_format_per_selected_variant",
+      "status": "passed",
+      "seconds": 0.019
+    },
+    {
+      "test": "tests.routing.test_pipeline.test_eligible_routes[adjustment0-rule_based]",
+      "status": "passed",
+      "seconds": 0.007
+    },
+    {
+      "test": "tests.routing.test_pipeline.test_eligible_routes[adjustment1-specialized_nlu]",
+      "status": "passed",
+      "seconds": 0.007
+    },
+    {
+      "test": "tests.routing.test_pipeline.test_eligible_routes[adjustment2-small_llm]",
+      "status": "passed",
+      "seconds": 0.007
+    },
+    {
+      "test": "tests.routing.test_pipeline.test_eligible_routes[adjustment3-specialized_nlu]",
+      "status": "passed",
+      "seconds": 0.008
+    },
+    {
+      "test": "tests.routing.test_pipeline.test_eligible_routes[adjustment4-hybrid_pipeline]",
+      "status": "passed",
+      "seconds": 0.007
+    },
+    {
+      "test": "tests.routing.test_pipeline.test_eligible_routes[adjustment5-None]",
+      "status": "passed",
+      "seconds": 0.007
+    },
+    {
+      "test": "tests.routing.test_pipeline.test_eligible_routes[adjustment6-None]",
+      "status": "passed",
+      "seconds": 0.007
+    },
+    {
+      "test": "tests.routing.test_pipeline.test_eligible_routes[adjustment7-None]",
+      "status": "passed",
+      "seconds": 0.007
+    },
+    {
+      "test": "tests.routing.test_pipeline.test_eligible_routes[adjustment8-None]",
+      "status": "passed",
+      "seconds": 0.008
+    },
+    {
+      "test": "tests.routing.test_pipeline.test_fallback_budget",
+      "status": "passed",
+      "seconds": 0.002
+    },
+    {
+      "test": "tests.routing.test_pipeline.test_model_claim_cannot_approve_send",
+      "status": "passed",
+      "seconds": 0.001
+    },
+    {
+      "test": "tests.routing.test_pipeline.test_invalid_schedule_needs_clarification",
+      "status": "passed",
+      "seconds": 0.001
+    }
+  ]
+}

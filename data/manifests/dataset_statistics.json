@@ -1,0 +1,1247 @@
+[
+  {
+    "id": "DS-01",
+    "key": "massive",
+    "files": 4,
+    "status": "INSPECTED",
+    "valid_records": 33042,
+    "invalid_records": 0,
+    "per_file": {
+      "release/1.0/data/ar-SA.jsonl": {
+        "valid_records": 16521,
+        "invalid_records": 0,
+        "columns": [
+          "annot_utt",
+          "id",
+          "intent",
+          "judgments",
+          "locale",
+          "partition",
+          "scenario",
+          "slot_method",
+          "utt",
+          "worker_id"
+        ],
+        "missing": {},
+        "intents": {
+          "alarm_set": 254,
+          "audio_volume_mute": 157,
+          "iot_hue_lightchange": 183,
+          "iot_hue_lightoff": 213,
+          "iot_hue_lighton": 30,
+          "iot_hue_lightdim": 114,
+          "iot_cleaning": 138,
+          "calendar_query": 794,
+          "play_music": 938,
+          "general_quirky": 829,
+          "general_greet": 28,
+          "datetime_query": 502,
+          "datetime_convert": 76,
+          "takeaway_query": 181,
+          "alarm_remove": 113,
+          "alarm_query": 183,
+          "news_query": 709,
+          "music_likeness": 165,
+          "music_query": 219,
+          "iot_hue_lightup": 115,
+          "takeaway_order": 177,
+          "weather_query": 855,
+          "music_settings": 65,
+          "audio_volume_down": 71,
+          "general_joke": 106,
+          "music_dislikeness": 20,
+          "audio_volume_other": 24,
+          "iot_coffee": 174,
+          "audio_volume_up": 135,
+          "iot_wemo_on": 65,
+          "iot_wemo_off": 75,
+          "qa_stock": 202,
+          "play_radio": 401,
+          "social_post": 414,
+          "recommendation_locations": 235,
+          "cooking_recipe": 320,
+          "qa_factoid": 775,
+          "recommendation_events": 259,
+          "calendar_set": 1150,
+          "play_audiobook": 226,
+          "play_podcasts": 290,
+          "social_query": 151,
+          "transport_query": 314,
+          "email_sendemail": 531,
+          "transport_ticket": 187,
+          "recommendation_movies": 102,
+          "lists_query": 299,
+          "play_game": 169,
+          "email_query": 610,
+          "transport_traffic": 154,
+          "cooking_query": 6,
+          "qa_definition": 379,
+          "calendar_remove": 426,
+          "lists_remove": 253,
+          "email_querycontact": 169,
+          "lists_createoradd": 241,
+          "email_addcontact": 71,
+          "transport_taxi": 150,
+          "qa_maths": 116,
+          "qa_currency": 213
+        },
+        "slots": {
+          "time": 1114,
+          "date": 2555,
+          "color_type": 137,
+          "house_place": 281,
+          "change_amount": 63,
+          "artist_name": 338,
+          "media_type": 701,
+          "place_name": 1518,
+          "time_zone": 71,
+          "order_type": 145,
+          "food_type": 415,
+          "news_topic": 274,
+          "song_name": 190,
+          "music_genre": 267,
+          "device_type": 317,
+          "meal_type": 92,
+          "timeofday": 335,
+          "business_name": 532,
+          "general_frequency": 122,
+          "weather_descriptor": 459,
+          "player_setting": 235,
+          "joke_type": 54,
+          "playlist_name": 87,
+          "event_name": 1421,
+          "alarm_type": 14,
+          "business_type": 255,
+          "music_descriptor": 60,
+          "person": 1202,
+          "app_name": 64,
+          "coffee_type": 28,
+          "ingredient": 30,
+          "relation": 348,
+          "movie_name": 20,
+          "drink_type": 13,
+          "transport_type": 434,
+          "music_album": 2,
+          "personal_info": 98,
+          "list_name": 288,
+          "sport_type": 6,
+          "radio_name": 182,
+          "podcast_name": 80,
+          "podcast_descriptor": 102,
+          "audiobook_name": 111,
+          "audiobook_author": 12,
+          "cooking_type": 27,
+          "game_name": 131,
+          "game_type": 2,
+          "movie_type": 14,
+          "transport_agency": 49,
+          "transport_descriptor": 10,
+          "transport_name": 15,
+          "currency_name": 309,
+          "definition_word": 319,
+          "email_folder": 43,
+          "email_address": 44
+        },
+        "languages": {
+          "ar-SA": 16521
+        },
+        "splits": {
+          "test": 2974,
+          "train": 11514,
+          "dev": 2033
+        },
+        "duplicate_texts": 964,
+        "character_lengths": {
+          "min": 1,
+          "median": 25,
+          "max": 247
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": null,
+        "bytes": 12371029
+      },
+      "release/1.0/data/en-US.jsonl": {
+        "valid_records": 16521,
+        "invalid_records": 0,
+        "columns": [
+          "annot_utt",
+          "id",
+          "intent",
+          "locale",
+          "partition",
+          "scenario",
+          "utt",
+          "worker_id"
+        ],
+        "missing": {},
+        "intents": {
+          "alarm_set": 254,
+          "audio_volume_mute": 157,
+          "iot_hue_lightchange": 183,
+          "iot_hue_lightoff": 213,
+          "iot_hue_lighton": 30,
+          "iot_hue_lightdim": 114,
+          "iot_cleaning": 138,
+          "calendar_query": 794,
+          "play_music": 938,
+          "general_quirky": 829,
+          "general_greet": 28,
+          "datetime_query": 502,
+          "datetime_convert": 76,
+          "takeaway_query": 181,
+          "alarm_remove": 113,
+          "alarm_query": 183,
+          "news_query": 709,
+          "music_likeness": 165,
+          "music_query": 219,
+          "iot_hue_lightup": 115,
+          "takeaway_order": 177,
+          "weather_query": 855,
+          "music_settings": 65,
+          "audio_volume_down": 71,
+          "general_joke": 106,
+          "music_dislikeness": 20,
+          "audio_volume_other": 24,
+          "iot_coffee": 174,
+          "audio_volume_up": 135,
+          "iot_wemo_on": 65,
+          "iot_wemo_off": 75,
+          "qa_stock": 202,
+          "play_radio": 401,
+          "social_post": 414,
+          "recommendation_locations": 235,
+          "cooking_recipe": 320,
+          "qa_factoid": 775,
+          "recommendation_events": 259,
+          "calendar_set": 1150,
+          "play_audiobook": 226,
+          "play_podcasts": 290,
+          "social_query": 151,
+          "transport_query": 314,
+          "email_sendemail": 531,
+          "transport_ticket": 187,
+          "recommendation_movies": 102,
+          "lists_query": 299,
+          "play_game": 169,
+          "email_query": 610,
+          "transport_traffic": 154,
+          "cooking_query": 6,
+          "qa_definition": 379,
+          "calendar_remove": 426,
+          "lists_remove": 253,
+          "email_querycontact": 169,
+          "lists_createoradd": 241,
+          "email_addcontact": 71,
+          "transport_taxi": 150,
+          "qa_maths": 116,
+          "qa_currency": 213
+        },
+        "slots": {
+          "time": 1127,
+          "date": 2571,
+          "color_type": 142,
+          "house_place": 281,
+          "change_amount": 63,
+          "artist_name": 338,
+          "media_type": 703,
+          "place_name": 1576,
+          "time_zone": 74,
+          "order_type": 145,
+          "food_type": 418,
+          "news_topic": 272,
+          "song_name": 190,
+          "music_genre": 268,
+          "device_type": 318,
+          "meal_type": 93,
+          "timeofday": 348,
+          "business_name": 533,
+          "general_frequency": 119,
+          "weather_descriptor": 461,
+          "player_setting": 235,
+          "joke_type": 54,
+          "playlist_name": 85,
+          "event_name": 1418,
+          "alarm_type": 14,
+          "business_type": 254,
+          "music_descriptor": 60,
+          "person": 1215,
+          "app_name": 64,
+          "coffee_type": 28,
+          "ingredient": 30,
+          "relation": 352,
+          "movie_name": 20,
+          "drink_type": 13,
+          "transport_type": 437,
+          "music_album": 2,
+          "personal_info": 98,
+          "list_name": 288,
+          "sport_type": 6,
+          "radio_name": 185,
+          "podcast_name": 81,
+          "podcast_descriptor": 102,
+          "audiobook_name": 112,
+          "audiobook_author": 12,
+          "cooking_type": 27,
+          "game_name": 131,
+          "game_type": 2,
+          "movie_type": 14,
+          "transport_agency": 49,
+          "transport_descriptor": 10,
+          "transport_name": 15,
+          "currency_name": 312,
+          "definition_word": 319,
+          "email_folder": 43,
+          "email_address": 44
+        },
+        "languages": {
+          "en-US": 16521
+        },
+        "splits": {
+          "test": 2974,
+          "train": 11514,
+          "dev": 2033
+        },
+        "duplicate_texts": 89,
+        "character_lengths": {
+          "min": 2,
+          "median": 32,
+          "max": 365
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": null,
+        "bytes": 3904197
+      }
+    },
+    "errors": {}
+  },
+  {
+    "id": "DS-02",
+    "key": "arzen",
+    "files": 0,
+    "status": "NOT INSPECTED",
+    "valid_records": null,
+    "invalid_records": null,
+    "audio_files": 0,
+    "invalid_audio_files": 0,
+    "audio_duration_seconds": null,
+    "audio_sample_rates": {},
+    "speakers": null
+  },
+  {
+    "id": "DS-03",
+    "key": "arzen_multigenre",
+    "files": 28,
+    "status": "INSPECTED WITH FLAGS",
+    "valid_records": 25556,
+    "invalid_records": 517,
+    "aligned_manifest": "data/processed/arzen_multigenre_parallel.json",
+    "unique_exact_pairs": 23146,
+    "record_count_note": "All published files, including alternative subtitle alignments. File-row count is not an independent-example count.",
+    "per_file": {
+      "Novels/the-little-prince.xlsx": {
+        "valid_records": 1481,
+        "invalid_records": 1,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 1
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 1481
+        },
+        "splits": {},
+        "duplicate_texts": 22,
+        "character_lengths": {
+          "min": 2,
+          "median": 32,
+          "max": 279
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 3,
+          "median": 46,
+          "max": 475
+        },
+        "bytes": 275884
+      },
+      "Novels/the-old-man-and-the-sea.xlsx": {
+        "valid_records": 1798,
+        "invalid_records": 2,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 2
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 1798
+        },
+        "splits": {},
+        "duplicate_texts": 5,
+        "character_lengths": {
+          "min": 3,
+          "median": 48.0,
+          "max": 284
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 3,
+          "median": 57.5,
+          "max": 348
+        },
+        "bytes": 179522
+      },
+      "Novels/the-stranger.xlsx": {
+        "valid_records": 1947,
+        "invalid_records": 8,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 8
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 1947
+        },
+        "splits": {},
+        "duplicate_texts": 3,
+        "character_lengths": {
+          "min": 5,
+          "median": 59,
+          "max": 423
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 1,
+          "median": 84,
+          "max": 549
+        },
+        "bytes": 237914
+      },
+      "Songs/Song-Lyrics.xlsx": {
+        "valid_records": 3066,
+        "invalid_records": 0,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {},
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 3066
+        },
+        "splits": {},
+        "duplicate_texts": 3,
+        "character_lengths": {
+          "min": 4,
+          "median": 26.0,
+          "max": 110
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 6,
+          "median": 44.0,
+          "max": 198
+        },
+        "bytes": 336687
+      },
+      "Subtitles/finding-ola-ep-1-v1.xlsx": {
+        "valid_records": 981,
+        "invalid_records": 56,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 56
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 981
+        },
+        "splits": {},
+        "duplicate_texts": 38,
+        "character_lengths": {
+          "min": 2,
+          "median": 19,
+          "max": 145
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 2,
+          "median": 20,
+          "max": 156
+        },
+        "bytes": 57726
+      },
+      "Subtitles/finding-ola-ep-1-v2.xlsx": {
+        "valid_records": 1014,
+        "invalid_records": 21,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 21
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 1014
+        },
+        "splits": {},
+        "duplicate_texts": 51,
+        "character_lengths": {
+          "min": 2,
+          "median": 18.0,
+          "max": 148
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 2,
+          "median": 26.0,
+          "max": 208
+        },
+        "bytes": 62450
+      },
+      "Subtitles/finding-ola-ep-2-v1.xlsx": {
+        "valid_records": 1223,
+        "invalid_records": 40,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 40
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 1223
+        },
+        "splits": {},
+        "duplicate_texts": 55,
+        "character_lengths": {
+          "min": 3,
+          "median": 20,
+          "max": 154
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 3,
+          "median": 25,
+          "max": 190
+        },
+        "bytes": 78267
+      },
+      "Subtitles/finding-ola-ep-2-v2.xlsx": {
+        "valid_records": 1206,
+        "invalid_records": 44,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 44
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 1206
+        },
+        "splits": {},
+        "duplicate_texts": 54,
+        "character_lengths": {
+          "min": 2,
+          "median": 21.0,
+          "max": 138
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 2,
+          "median": 20.0,
+          "max": 144
+        },
+        "bytes": 68767
+      },
+      "Subtitles/finding-ola-ep-3-v1.xlsx": {
+        "valid_records": 1069,
+        "invalid_records": 26,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 26
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 1069
+        },
+        "splits": {},
+        "duplicate_texts": 68,
+        "character_lengths": {
+          "min": 2,
+          "median": 18,
+          "max": 132
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 2,
+          "median": 20,
+          "max": 175
+        },
+        "bytes": 68414
+      },
+      "Subtitles/finding-ola-ep-3-v2.xlsx": {
+        "valid_records": 1116,
+        "invalid_records": 27,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 27
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 1116
+        },
+        "splits": {},
+        "duplicate_texts": 79,
+        "character_lengths": {
+          "min": 2,
+          "median": 17.0,
+          "max": 162
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 3,
+          "median": 24.0,
+          "max": 250
+        },
+        "bytes": 71308
+      },
+      "Subtitles/finding-ola-ep-4-v1.xlsx": {
+        "valid_records": 1002,
+        "invalid_records": 48,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 48
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 1002
+        },
+        "splits": {},
+        "duplicate_texts": 66,
+        "character_lengths": {
+          "min": 2,
+          "median": 17.0,
+          "max": 183
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 3,
+          "median": 21.0,
+          "max": 186
+        },
+        "bytes": 62238
+      },
+      "Subtitles/finding-ola-ep-4-v2.xlsx": {
+        "valid_records": 989,
+        "invalid_records": 132,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 132
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 989
+        },
+        "splits": {},
+        "duplicate_texts": 74,
+        "character_lengths": {
+          "min": 2,
+          "median": 17,
+          "max": 159
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 3,
+          "median": 23,
+          "max": 185
+        },
+        "bytes": 64273
+      },
+      "Subtitles/finding-ola-ep-5-v1.xlsx": {
+        "valid_records": 785,
+        "invalid_records": 22,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 22
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 785
+        },
+        "splits": {},
+        "duplicate_texts": 43,
+        "character_lengths": {
+          "min": 3,
+          "median": 19,
+          "max": 128
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 1,
+          "median": 22,
+          "max": 180
+        },
+        "bytes": 51693
+      },
+      "Subtitles/finding-ola-ep-5-v2.xlsx": {
+        "valid_records": 797,
+        "invalid_records": 18,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 18
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 797
+        },
+        "splits": {},
+        "duplicate_texts": 47,
+        "character_lengths": {
+          "min": 3,
+          "median": 19,
+          "max": 165
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 3,
+          "median": 26,
+          "max": 262
+        },
+        "bytes": 53765
+      },
+      "Subtitles/finding-ola-ep-6-v1.xlsx": {
+        "valid_records": 888,
+        "invalid_records": 49,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 49
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 888
+        },
+        "splits": {},
+        "duplicate_texts": 63,
+        "character_lengths": {
+          "min": 3,
+          "median": 19.0,
+          "max": 129
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 3,
+          "median": 22.0,
+          "max": 134
+        },
+        "bytes": 62820
+      },
+      "Subtitles/finding-ola-ep-6-v2.xlsx": {
+        "valid_records": 914,
+        "invalid_records": 17,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 17
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 914
+        },
+        "splits": {},
+        "duplicate_texts": 78,
+        "character_lengths": {
+          "min": 3,
+          "median": 19.0,
+          "max": 129
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 3,
+          "median": 25.0,
+          "max": 168
+        },
+        "bytes": 55171
+      },
+      "Subtitles/paranormal-episode-1-v1.xlsx": {
+        "valid_records": 594,
+        "invalid_records": 0,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {},
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 594
+        },
+        "splits": {},
+        "duplicate_texts": 102,
+        "character_lengths": {
+          "min": 2,
+          "median": 16.0,
+          "max": 119
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 4,
+          "median": 22.0,
+          "max": 156
+        },
+        "bytes": 38270
+      },
+      "Subtitles/paranormal-episode-1-v2.xlsx": {
+        "valid_records": 586,
+        "invalid_records": 5,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 5
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 586
+        },
+        "splits": {},
+        "duplicate_texts": 103,
+        "character_lengths": {
+          "min": 2,
+          "median": 16.5,
+          "max": 119
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 4,
+          "median": 22.0,
+          "max": 205
+        },
+        "bytes": 37289
+      },
+      "Subtitles/paranormal-episode-2-v1.xlsx": {
+        "valid_records": 464,
+        "invalid_records": 0,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {},
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 464
+        },
+        "splits": {},
+        "duplicate_texts": 18,
+        "character_lengths": {
+          "min": 2,
+          "median": 20.0,
+          "max": 134
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 4,
+          "median": 28.5,
+          "max": 155
+        },
+        "bytes": 36555
+      },
+      "Subtitles/paranormal-episode-2-v2.xlsx": {
+        "valid_records": 458,
+        "invalid_records": 0,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {},
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 458
+        },
+        "splits": {},
+        "duplicate_texts": 17,
+        "character_lengths": {
+          "min": 2,
+          "median": 20.0,
+          "max": 134
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 3,
+          "median": 28.0,
+          "max": 169
+        },
+        "bytes": 35414
+      },
+      "Subtitles/paranormal-episode-3-v-2.xlsx": {
+        "valid_records": 349,
+        "invalid_records": 0,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {},
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 349
+        },
+        "splits": {},
+        "duplicate_texts": 28,
+        "character_lengths": {
+          "min": 2,
+          "median": 18,
+          "max": 111
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 3,
+          "median": 25,
+          "max": 167
+        },
+        "bytes": 27619
+      },
+      "Subtitles/paranormal-episode-3-v1.xlsx": {
+        "valid_records": 339,
+        "invalid_records": 0,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {},
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 339
+        },
+        "splits": {},
+        "duplicate_texts": 25,
+        "character_lengths": {
+          "min": 2,
+          "median": 18,
+          "max": 111
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 2,
+          "median": 27,
+          "max": 155
+        },
+        "bytes": 28360
+      },
+      "Subtitles/paranormal-episode-4-v1.xlsx": {
+        "valid_records": 520,
+        "invalid_records": 1,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 1
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 520
+        },
+        "splits": {},
+        "duplicate_texts": 44,
+        "character_lengths": {
+          "min": 2,
+          "median": 19.0,
+          "max": 119
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 3,
+          "median": 28.0,
+          "max": 186
+        },
+        "bytes": 37793
+      },
+      "Subtitles/paranormal-episode-4-v2.xlsx": {
+        "valid_records": 532,
+        "invalid_records": 0,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {},
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 532
+        },
+        "splits": {},
+        "duplicate_texts": 46,
+        "character_lengths": {
+          "min": 2,
+          "median": 19.0,
+          "max": 119
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 3,
+          "median": 26.0,
+          "max": 193
+        },
+        "bytes": 36405
+      },
+      "Subtitles/paranormal-episode-5-v1.xlsx": {
+        "valid_records": 329,
+        "invalid_records": 0,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {},
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 329
+        },
+        "splits": {},
+        "duplicate_texts": 20,
+        "character_lengths": {
+          "min": 2,
+          "median": 23,
+          "max": 123
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 3,
+          "median": 29,
+          "max": 118
+        },
+        "bytes": 28282
+      },
+      "Subtitles/paranormal-episode-5-v2.xlsx": {
+        "valid_records": 329,
+        "invalid_records": 0,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {},
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 329
+        },
+        "splits": {},
+        "duplicate_texts": 20,
+        "character_lengths": {
+          "min": 2,
+          "median": 23,
+          "max": 126
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 3,
+          "median": 31,
+          "max": 149
+        },
+        "bytes": 28087
+      },
+      "Subtitles/paranormal-episode-6-v1.xlsx": {
+        "valid_records": 393,
+        "invalid_records": 0,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {},
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 393
+        },
+        "splits": {},
+        "duplicate_texts": 51,
+        "character_lengths": {
+          "min": 2,
+          "median": 18,
+          "max": 94
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 2,
+          "median": 23,
+          "max": 112
+        },
+        "bytes": 28757
+      },
+      "Subtitles/paranormal-episode-6-v2.xlsx": {
+        "valid_records": 387,
+        "invalid_records": 0,
+        "columns": [
+          "arabic_text",
+          "english_text",
+          "locale",
+          "row"
+        ],
+        "missing": {},
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-en": 387
+        },
+        "splits": {},
+        "duplicate_texts": 51,
+        "character_lengths": {
+          "min": 1,
+          "median": 18,
+          "max": 94
+        },
+        "vocabulary_size": null,
+        "english_character_lengths": {
+          "min": 3,
+          "median": 25,
+          "max": 122
+        },
+        "bytes": 28806
+      }
+    },
+    "errors": {}
+  },
+  {
+    "id": "DS-04",
+    "key": "nilechat",
+    "files": 0,
+    "status": "NOT INSPECTED",
+    "valid_records": null,
+    "invalid_records": null
+  },
+  {
+    "id": "DS-05",
+    "key": "zaebuc",
+    "files": 0,
+    "status": "NOT INSPECTED",
+    "valid_records": null,
+    "invalid_records": null,
+    "audio_files": 0,
+    "invalid_audio_files": 0,
+    "audio_duration_seconds": null,
+    "audio_sample_rates": {},
+    "speakers": null
+  },
+  {
+    "id": "DS-06",
+    "key": "bolt",
+    "files": 0,
+    "status": "NOT INSPECTED",
+    "valid_records": null,
+    "invalid_records": null
+  }
+]
