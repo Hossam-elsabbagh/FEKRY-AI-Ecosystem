@@ -1,0 +1,17 @@
+seed: 42
+fit_split: train
+calibration_split: validation
+report_split: test
+decision:
+  max_features: 12000
+  target_precision: 0.90
+audio:
+  sample_rate: 16000
+  min_seconds: 0.20
+  max_seconds: 60
+  minimum_rms_dbfs: -48
+  active_frame_dbfs: -42
+  min_active_ratio: 0.10
+  clipping_amplitude: 0.999
+  max_clip_ratio: 0.02
+  max_duration_gap_seconds: 0.25
