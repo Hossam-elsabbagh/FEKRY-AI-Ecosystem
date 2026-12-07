@@ -1,4 +1,5 @@
 {
+  "mission_registry": "configs/dataset_mission.yaml",
   "datasets": [
     {
       "key": "massive",
