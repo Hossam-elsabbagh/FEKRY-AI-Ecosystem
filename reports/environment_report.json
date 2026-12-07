@@ -1,0 +1,45 @@
+{
+  "os": "Windows",
+  "os_version": "10.0.26300",
+  "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+  "logical_cores": 8,
+  "ram_bytes": 8379490304,
+  "available_ram_bytes": 661585920,
+  "gpu": [
+    {
+      "Name": "Intel(R) Iris(R) Xe Graphics",
+      "AdapterRAM": 1073741824
+    }
+  ],
+  "cuda_available": false,
+  "python": "3.11.9",
+  "virtual_environment": true,
+  "workspace_venvs": [
+    ".venv",
+    ".cache/mission-venv"
+  ],
+  "git": "git version 2.51.0.windows.2",
+  "ffmpeg_on_path": false,
+  "disk_free_bytes": 128287014912,
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "soundfile": "0.14.0",
+    "torch": "2.15.0+cpu",
+    "transformers": "4.57.6",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1"
+  },
+  "cached_model_keys": [
+    "tessdata_fast",
+    "whisper_cpp_q5",
+    "whisper_tiny",
+    "whisper_base",
+    "qwen3_0_6b_gguf",
+    "distilbert_multilingual",
+    "marbertv2",
+    "qwen3_0_6b"
+  ]
+}

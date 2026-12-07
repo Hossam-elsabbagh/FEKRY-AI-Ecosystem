@@ -13,6 +13,7 @@ from scripts.common import config
 from scripts.mission_asr import segment_bounds, spoken_reference
 from scripts.mission_collection import plan_rows
 from scripts.mission_download import BudgetedReader, pairs, selected_files
+from scripts.mission_overlap import waveform_score
 from scripts.mission_preprocess import manifest_row
 
 
@@ -74,6 +75,14 @@ def test_tar_pairs_and_budget():
     assert limited.read(2) == b"s"
     with pytest.raises(OSError):
         limited.read(1)
+
+
+def test_waveform_overlap_detects_small_shift_but_not_independent_signal():
+    rng = np.random.default_rng(12)
+    source = rng.standard_normal(4000)
+    shifted = np.concatenate([np.zeros(40), source[:-40]]) * 0.6
+    assert waveform_score(source, shifted, 80) > 0.95
+    assert waveform_score(source, rng.standard_normal(4000), 80) < 0.15
 
 
 def test_scope_and_pinning():

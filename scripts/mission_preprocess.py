@@ -225,14 +225,18 @@ def run(dataset=None, resume=False):
 
 
 def audit():
+    from scripts.mission_overlap import compare
+
     exact = defaultdict(list)
     candidates = defaultdict(list)
     source_groups = defaultdict(list)
     coverage = Counter()
+    row_lookup = {}
     for path in sorted(MANIFESTS.glob("*.jsonl")):
         if path.stem in {"asr_train", "asr_evaluation"}:
             continue
         for row in json_lines(path):
+            row_lookup[row["sample_id"]] = row
             coverage[(row["dataset_name"], bool(row["audio_hash"]))] += 1
             if row["audio_hash"]:
                 exact[row["audio_hash"]].append(row)
@@ -250,12 +254,14 @@ def audit():
         ]
 
     repeats = collisions(exact)
-    encroachments = [
-        group
-        for group in repeats
-        if "train" in {row["split"] for row in group}
-        and any(row["split"] in {"test", "validation"} for row in group)
-    ]
+    approximate_repeats = collisions(candidates)
+
+    def crosses_roles(group):
+        splits = {row["split"] for row in group}
+        return "train" in splits and bool(splits & {"test", "validation"})
+
+    encroachments = [group for group in repeats if crosses_roles(group)]
+    cross_candidates = [group for group in approximate_repeats if crosses_roles(group)]
     split_sessions = [
         {"dataset": dataset, "row_count": len(rows), "splits": sorted(splits)}
         for (dataset, _), rows in source_groups.items()
@@ -264,7 +270,9 @@ def audit():
     result = {
         "exact_duplicate_groups": repeats,
         "train_eval_collisions": encroachments,
-        "near_duplicate_candidates": collisions(candidates),
+        "near_duplicate_candidates": approximate_repeats,
+        "train_eval_near_candidate_groups": len(cross_candidates),
+        "cross_partition_waveform_review": compare(cross_candidates, row_lookup),
         "known_sessions_crossing_splits": split_sessions,
         "coverage": [
             {"dataset": dataset, "audio_fingerprint_present": hashed, "rows": count}

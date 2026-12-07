@@ -6,6 +6,40 @@
 🚧 **Under development** (2026–2027). Features and implementation details will be added.
 stay tuned.
 
+## Egyptian speech and dataset engineering
+
+Run these commands from the repository root in PowerShell. The detailed checklist and current measured results are in [STATUS.md](STATUS.md) and the [phase report](reports/final_phase_report.md).
+
+```powershell
+./setup.ps1
+./run_pipeline.ps1 --stage environment
+./run_pipeline.ps1 --profile metadata-only
+./run_pipeline.ps1 --profile pilot --max-hours 5 --max-download-gb 5 --seed 42 --resume
+./run_pipeline.ps1 --profile standard --max-hours 5 --max-download-gb 5 --seed 42 --resume
+./run_pipeline.ps1 --stage preprocess
+./run_pipeline.ps1 --stage preprocess --task asr --dataset casablanca
+./run_pipeline.ps1 --stage validate
+./run_pipeline.ps1 --stage leakage
+./run_pipeline.ps1 --stage baseline --task nlu --seed 42 --resume
+./run_pipeline.ps1 --stage export --task nlu --seed 42
+./run_pipeline.ps1 --stage collection --seed 42
+./run_pipeline.ps1 --stage intent-candidates
+./run_pipeline.ps1 --stage compare-routing --eval-samples 12 --seed 42
+./run_pipeline.ps1 --stage report
+```
+
+For the Windows ASR baseline, prepare the pinned Whisper assets and native runner through the existing model setup and run the Egyptian test sample.
+
+```powershell
+./scripts/setup_environment.ps1 -CoreOnly
+& ./.venv/Scripts/python.exe -m scripts.download_models
+& ./.venv/Scripts/python.exe -m scripts.setup_native_smoke whisper_cpp
+./run_pipeline.ps1 --stage evaluate --task asr --dataset casablanca --eval-samples 24 --seed 42
+& ./.cache/mission-venv/Scripts/python.exe -m scripts.download.verify_integrity
+```
+
+Full download requires an explicit dataset and storage budget. Run with `--dry-run` first to inspect the scoped files. Access procedures and licenses are in [dataset documentation](docs/DATASET_DOCUMENTATION.md).
+
 ## 👥 Development Team
 
 <p align="center">

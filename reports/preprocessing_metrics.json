@@ -1,0 +1,31 @@
+{
+  "gigaspeech3": {
+    "path": "data/processed/mission/manifests/gigaspeech3.jsonl",
+    "counts": {
+      "accepted": 1147
+    },
+    "audio_hours": 5.026752777777773,
+    "input_hashes": {
+      "data\\raw\\mission\\gigaspeech3\\4e7b87a9df6071fca74db5c04c7c8172e82ca881\\pilot\\index-42-5.json": "9962a3e8505b44b341fe5b1d999c6819279aef67f3034cbfc0df20caba05803b",
+      "configs\\training.yaml": "e4d27cc73d82fb57c87263cb672c4b1793ac2b08f2038a432944dd8cc153aab7",
+      "ml\\preprocessing\\audio\\quality.py": "d85f31d45694f451762345776e0e096b688d1598c21ef00b753749c6a7897254",
+      "ml\\preprocessing\\text\\egyptian.py": "9d25455ef0d64a4d281e2c0dfcdba50f82e1ff8018d4cabf5852e88ce286a6f4",
+      "data\\manifests\\mission_audio.schema.json": "6b512dd839c6fd61d7eabbf08d8961f3b267e0de966dd815fcf3952965f8eece",
+      "scripts\\mission_preprocess.py": "8ed9f304d4b42b2c4e14f8156771ec7d1cd26af18762bb4ffc3f502379562708"
+    }
+  },
+  "asr_train": {
+    "path": "data/processed/mission/manifests/asr_train.jsonl",
+    "counts": {
+      "accepted": 1147
+    },
+    "audio_hours": 5.026752777777773
+  },
+  "voice-commands": {
+    "path": "data/processed/mission/manifests/voice-commands.jsonl",
+    "counts": {
+      "unassessed": 817
+    },
+    "audio_hours": 0.0
+  }
+}

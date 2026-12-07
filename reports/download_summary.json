@@ -1,0 +1,201 @@
+{
+  "datasets": {
+    "gigaspeech3": {
+      "status": "PARTIALLY_DOWNLOADED",
+      "local_raw_bytes": 580221701,
+      "revision": "4e7b87a9df6071fca74db5c04c7c8172e82ca881",
+      "allowed_use": "research_training",
+      "transfer": "PARTIALLY_DOWNLOADED",
+      "detail": "Confirm the publisherâ€™s research terms and retain weak labels."
+    },
+    "asr-clean": {
+      "status": "LICENSE_REVIEW_REQUIRED",
+      "local_raw_bytes": 0,
+      "revision": "e7d410a193e90eabfab6e839589cfa2b209df315",
+      "allowed_use": "none",
+      "transfer": "LICENSE_REVIEW_REQUIRED",
+      "detail": "The publisher identifies this as a compilation and points to dataset_source for provenance. Review each upstream grant before use. Preserve original splits and do not assume speaker separation."
+    },
+    "egyspeak": {
+      "status": "LICENSE_REVIEW_REQUIRED",
+      "local_raw_bytes": 0,
+      "revision": "59c40fc6833382a743c180f50addcda5edaa47c3",
+      "allowed_use": "none",
+      "transfer": "LICENSE_REVIEW_REQUIRED",
+      "detail": "The Hub release advertises CC BY 4.0 and cites fadisarwat/egyptian-arabic-lines on Kaggle. The source recording grant is still unverified. Preserve generated transcript provenance and metadata."
+    },
+    "arzen": {
+      "status": "REQUIRES_MANUAL_ACCESS",
+      "local_raw_bytes": 0,
+      "revision": null,
+      "allowed_use": "research_training",
+      "transfer": "REQUIRES_MANUAL_ACCESS",
+      "detail": "Import publisher-authorized files. ArzEn-ST translations reuse the original audio."
+    },
+    "mgb3": {
+      "status": "LICENSE_REVIEW_REQUIRED",
+      "local_raw_bytes": 0,
+      "revision": "03a505e556d3f29f3b7415e4b648dc28d0042572",
+      "allowed_use": "none",
+      "transfer": "LICENSE_REVIEW_REQUIRED",
+      "detail": "Confirm original challenge data terms and preserve official evaluation splits."
+    },
+    "lahgtna": {
+      "status": "LICENSE_REVIEW_REQUIRED",
+      "local_raw_bytes": 0,
+      "revision": "7b6a2cc93c31ccd9de612a8ab058fda2aeb45a58",
+      "allowed_use": "none",
+      "transfer": "LICENSE_REVIEW_REQUIRED",
+      "detail": "Verify upstream rights and filter language=eg before retaining samples."
+    },
+    "magichub": {
+      "status": "REQUIRES_MANUAL_ACCESS",
+      "local_raw_bytes": 0,
+      "revision": null,
+      "allowed_use": "evaluation_only",
+      "transfer": "REQUIRES_MANUAL_ACCESS",
+      "detail": "Use the publisher download process and keep CC BY-NC-ND 4.0 evaluation audio unmodified."
+    },
+    "casablanca": {
+      "status": "EVALUATION_ONLY",
+      "local_raw_bytes": 1157255309,
+      "revision": "8951b1b88e28c1107142ced57967b8d16350951d",
+      "allowed_use": "evaluation_only",
+      "transfer": "EVALUATION_ONLY",
+      "detail": "Verify gated access, permitted uses and the Egypt file tree. Preserve official splits."
+    },
+    "bolt-speech": {
+      "status": "REQUIRES_MANUAL_ACCESS",
+      "local_raw_bytes": 0,
+      "revision": null,
+      "allowed_use": "none",
+      "transfer": "REQUIRES_MANUAL_ACCESS",
+      "detail": "Confirm Zewail City institutional access and exact corpus terms. Preserve original 8 kHz audio, channel metadata and partitions."
+    },
+    "futurebee": {
+      "status": "REQUIRES_MANUAL_ACCESS",
+      "local_raw_bytes": 0,
+      "revision": null,
+      "allowed_use": "none",
+      "transfer": "REQUIRES_MANUAL_ACCESS",
+      "detail": "Commercial access. Confirm phrases and terms through an authorized agreement."
+    },
+    "niletts": {
+      "status": "LICENSE_REVIEW_REQUIRED",
+      "local_raw_bytes": 0,
+      "revision": "181346376e7387f656a0a75f2dd17ad979e5b604",
+      "allowed_use": "none",
+      "transfer": "LICENSE_REVIEW_REQUIRED",
+      "detail": "The card advertises Apache 2.0. The paper identifies Gemini and Claude text and NotebookLM audio; confirm the upstream usage scope before TTS training. Keep synthetic audio separate."
+    },
+    "masri-single": {
+      "status": "LICENSE_REVIEW_REQUIRED",
+      "local_raw_bytes": 0,
+      "revision": "03e4938f4c53b2ed6d2d36ca4dbf73175b1c43ee",
+      "allowed_use": "none",
+      "transfer": "LICENSE_REVIEW_REQUIRED",
+      "detail": "The card names a narrator and 247 public YouTube source episodes. Verify recording rights and consent for the intended voice use before training."
+    },
+    "masri-multi": {
+      "status": "LICENSE_REVIEW_REQUIRED",
+      "local_raw_bytes": 0,
+      "revision": "69d2f2afa445690deae46b1a7de59cb8d17faa78",
+      "allowed_use": "none",
+      "transfer": "LICENSE_REVIEW_REQUIRED",
+      "detail": "Verify speaker consent, source rights and overlap with other Masri releases."
+    },
+    "masri-enhanced": {
+      "status": "LICENSE_REVIEW_REQUIRED",
+      "local_raw_bytes": 0,
+      "revision": "c5c5753a79d71d74e38a4067ea09e3241efd40e6",
+      "allowed_use": "none",
+      "transfer": "LICENSE_REVIEW_REQUIRED",
+      "detail": "Verify source rights, retain quality tiers and check original/derived overlap."
+    },
+    "voice-commands": {
+      "status": "DOWNLOADED",
+      "local_raw_bytes": 282556,
+      "revision": "0a5b0eb0a1387c0ffb35182de73cd1ba48c6e7cf",
+      "allowed_use": "nlu_training",
+      "transfer": "DOWNLOADED",
+      "detail": "Check actual modality and map only supported intent labels."
+    },
+    "gigaspeechbench": {
+      "status": "EVALUATION_ONLY",
+      "local_raw_bytes": 2749900800,
+      "revision": "55ce5222f21f314759f5bfe8212eff34cd730aa2",
+      "allowed_use": "evaluation_only",
+      "transfer": "EVALUATION_ONLY",
+      "detail": "Select the official dialect-specific evaluation packaging after detection."
+    },
+    "fekry": {
+      "status": "REQUIRES_MANUAL_ACCESS",
+      "local_raw_bytes": 0,
+      "revision": null,
+      "allowed_use": "none",
+      "transfer": null,
+      "detail": "Consent-based collection pending"
+    }
+  },
+  "status_counts": {
+    "PARTIALLY_DOWNLOADED": 1,
+    "LICENSE_REVIEW_REQUIRED": 8,
+    "REQUIRES_MANUAL_ACCESS": 5,
+    "EVALUATION_ONLY": 2,
+    "DOWNLOADED": 1
+  },
+  "mission_raw_bytes": 4487660366,
+  "mission_processed_bytes": 636394159,
+  "measured_manifests": {
+    "gigaspeech3": {
+      "path": "data/processed/mission/manifests/gigaspeech3.jsonl",
+      "counts": {
+        "accepted": 1147
+      },
+      "audio_hours": 5.026752777777773,
+      "input_hashes": {
+        "data\\raw\\mission\\gigaspeech3\\4e7b87a9df6071fca74db5c04c7c8172e82ca881\\pilot\\index-42-5.json": "9962a3e8505b44b341fe5b1d999c6819279aef67f3034cbfc0df20caba05803b",
+        "configs\\training.yaml": "e4d27cc73d82fb57c87263cb672c4b1793ac2b08f2038a432944dd8cc153aab7",
+        "ml\\preprocessing\\audio\\quality.py": "d85f31d45694f451762345776e0e096b688d1598c21ef00b753749c6a7897254",
+        "ml\\preprocessing\\text\\egyptian.py": "9d25455ef0d64a4d281e2c0dfcdba50f82e1ff8018d4cabf5852e88ce286a6f4",
+        "data\\manifests\\mission_audio.schema.json": "6b512dd839c6fd61d7eabbf08d8961f3b267e0de966dd815fcf3952965f8eece",
+        "scripts\\mission_preprocess.py": "8ed9f304d4b42b2c4e14f8156771ec7d1cd26af18762bb4ffc3f502379562708"
+      }
+    },
+    "asr_train": {
+      "path": "data/processed/mission/manifests/asr_train.jsonl",
+      "counts": {
+        "accepted": 1147
+      },
+      "audio_hours": 5.026752777777773
+    },
+    "voice-commands": {
+      "path": "data/processed/mission/manifests/voice-commands.jsonl",
+      "counts": {
+        "unassessed": 817
+      },
+      "audio_hours": 0.0
+    },
+    "casablanca": {
+      "path": "data/processed/mission/manifests/casablanca.jsonl",
+      "counts": {
+        "evaluation": 1692
+      },
+      "audio_hours": 2.0251349269337386
+    },
+    "asr_evaluation": {
+      "path": "data/processed/mission/manifests/asr_evaluation.jsonl",
+      "counts": {
+        "evaluation": 19439
+      },
+      "audio_hours": 22.18658270471163
+    },
+    "gigaspeechbench": {
+      "path": "data/processed/mission/manifests/gigaspeechbench.jsonl",
+      "counts": {
+        "evaluation": 17747
+      },
+      "audio_hours": 20.16144777777789
+    }
+  }
+}

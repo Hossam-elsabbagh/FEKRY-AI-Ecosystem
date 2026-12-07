@@ -159,6 +159,7 @@ def generate():
     )
     collision_count = len(audit.get("train_eval_collisions", []))
     near_count = len(audit.get("near_duplicate_candidates", []))
+    waveform = audit.get("cross_partition_waveform_review", {})
     md(
         "dataset_leakage_audit",
         "Dataset leakage audit",
@@ -166,6 +167,7 @@ def generate():
             f"Exact train/evaluation collisions found: **{collision_count if audit else 'unmeasured'}**.",
             f"Candidate groups sharing a coarse acoustic fingerprint and duration bin: **{near_count if audit else 'unmeasured'}**.",
             f"Known source sessions crossing partitions: **{len(audit.get('known_sessions_crossing_splits', [])) if audit else 'unmeasured'}**.",
+            f"The waveform check compared {waveform.get('candidate_pairs', 0)} cross-partition candidate pairs and found {waveform.get('strong_matches', 0)} strong matches, with {waveform.get('read_errors', 0)} decode errors.",
             "",
             "Exact comparison uses canonical 16 kHz PCM. Coarse fingerprints flag candidates for review. Missing speaker or source identities limit the audit, and no universal speaker-disjoint claim applies.",
             "",
@@ -270,6 +272,7 @@ def generate():
         [
             f"Source verification covers **{len(metadata)}** dataset entries. Mission source and derived files occupy **{(raw_bytes + processed_bytes) / 10**9:.3f} GB**.",
             f"The Egyptian GigaSpeech pilot retained **{manifests.get('asr_train', {}).get('audio_hours', 0):.3f} hours** of audio with weak labels. See the [inventory](dataset_inventory.csv) for transfer and access status.",
+            f"Prepared **{manifests.get('asr_evaluation', {}).get('audio_hours', 0):.3f} hours** of separate Egyptian evaluation audio.",
             "",
             "- [Measured dataset statistics](dataset_statistics.md)",
             "- [License decisions](dataset_licenses.md)",

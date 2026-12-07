@@ -197,7 +197,11 @@ def run(args):
         from scripts.mission_preprocess import audit
 
         result = audit()
-        return {key: len(value) if key != "coverage" else value for key, value in result.items()}
+        result["cross_partition_waveform_review"].pop("comparisons", None)
+        return {
+            key: len(value) if isinstance(value, list) and key != "coverage" else value
+            for key, value in result.items()
+        }
     if stage in {"baseline", "train", "evaluate"} and args.task == "nlu":
         from ml.decision_models.text_baseline import evaluate
 

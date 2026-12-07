@@ -1,0 +1,85 @@
+{
+  "gigaspeech3": {
+    "status": "PARTIALLY_DOWNLOADED",
+    "pairs": 1147,
+    "audio_hours": 5.026752777777773,
+    "target_met": true,
+    "transferred_bytes": 581378560,
+    "index": "data/raw/mission/gigaspeech3/4e7b87a9df6071fca74db5c04c7c8172e82ca881/pilot/index-42-5.json"
+  },
+  "asr-clean": {
+    "status": "LICENSE_REVIEW_REQUIRED",
+    "detail": "Verify each upstream source and keep original splits and dataset_source."
+  },
+  "egyspeak": {
+    "status": "LICENSE_REVIEW_REQUIRED",
+    "detail": "Verify original Kaggle terms and preserve generated transcript provenance."
+  },
+  "arzen": {
+    "status": "REQUIRES_MANUAL_ACCESS",
+    "detail": "Import publisher-authorized files. ArzEn-ST translations reuse the original audio."
+  },
+  "mgb3": {
+    "status": "LICENSE_REVIEW_REQUIRED",
+    "detail": "Confirm original challenge data terms and preserve official evaluation splits."
+  },
+  "lahgtna": {
+    "status": "LICENSE_REVIEW_REQUIRED",
+    "detail": "Verify upstream rights and filter language=eg before retaining samples."
+  },
+  "magichub": {
+    "status": "REQUIRES_MANUAL_ACCESS",
+    "detail": "Use the publisher download process and keep CC BY-NC-ND 4.0 evaluation audio unmodified."
+  },
+  "bolt-speech": {
+    "status": "REQUIRES_MANUAL_ACCESS",
+    "detail": "Confirm Zewail City institutional access and exact corpus terms. Preserve original 8 kHz audio, channel metadata and partitions."
+  },
+  "futurebee": {
+    "status": "REQUIRES_MANUAL_ACCESS",
+    "detail": "Commercial access. Confirm phrases and terms through an authorized agreement."
+  },
+  "niletts": {
+    "status": "LICENSE_REVIEW_REQUIRED",
+    "detail": "Verify passage and synthetic voice terms. Keep synthetic audio separate."
+  },
+  "masri-single": {
+    "status": "LICENSE_REVIEW_REQUIRED",
+    "detail": "Verify upstream recordings and consent for the intended voice use."
+  },
+  "masri-multi": {
+    "status": "LICENSE_REVIEW_REQUIRED",
+    "detail": "Verify speaker consent, source rights and overlap with other Masri releases."
+  },
+  "masri-enhanced": {
+    "status": "LICENSE_REVIEW_REQUIRED",
+    "detail": "Verify source rights, retain quality tiers and check original/derived overlap."
+  },
+  "voice-commands": {
+    "status": "DOWNLOADED",
+    "bytes": 282556,
+    "files": [
+      {
+        "path": "data/raw/mission/voice-commands/0a5b0eb0a1387c0ffb35182de73cd1ba48c6e7cf/egyptian_voice_commands/eval.jsonl",
+        "bytes": 16974,
+        "sha256": "29c896ca0e1f26263a63cc3670342b1080610d7eaa0800062c097ff9e870b5e0",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "data/raw/mission/voice-commands/0a5b0eb0a1387c0ffb35182de73cd1ba48c6e7cf/egyptian_voice_commands/test.jsonl",
+        "bytes": 35921,
+        "sha256": "834380de7595bd4a41680c3294baf2d04afdac2b621a5c471fe7e7afa15d9dbf",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "data/raw/mission/voice-commands/0a5b0eb0a1387c0ffb35182de73cd1ba48c6e7cf/egyptian_voice_commands/train.jsonl",
+        "bytes": 229661,
+        "sha256": "c9d2e6fc6a5d606d11129eb2006fd57b99381c289b86c292a1775dfbb2ec5e3b",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      }
+    ]
+  }
+}

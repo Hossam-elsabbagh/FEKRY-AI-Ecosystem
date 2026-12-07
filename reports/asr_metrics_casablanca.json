@@ -1,0 +1,85 @@
+{
+  "dataset": "casablanca",
+  "revision": "8951b1b88e28c1107142ced57967b8d16350951d",
+  "split": "test",
+  "seed": 42,
+  "hardware": "desktop CPU",
+  "backend": "whisper.cpp Q5_1, cold start per clip",
+  "selection": "Stable hash by spoken reference script. Bracketed non-speech events are excluded. Arabic language prompt fixed for all Egyptian clips.",
+  "sample_ids": [
+    "f42f635fd40d8bec57ef66ed56d408b442c1ef977ff36f86b79b51ac34e1fa15",
+    "b19b253414df2316733bf1fc443748796cbd34c14a9ec09c4f5fc4ce270c08a6",
+    "e02d508a80d77b4f11cc25cc91316622df98d480d9b10b30517de6f78f9f2541",
+    "b60106fb4ffa6dfba3e521b54a1b83828276d5ee5642528ac81080ec4483676e",
+    "5ea9237b632a0f13e80e6449c454b008f2892a2d1372be1041a519ed47189bae",
+    "7915db15bf4c995cd0885b1bd04de4bc0af5fd84ecde2d0320514e38b6803cc4",
+    "c2093d157c1859d4b4b9481e04cef9fd4d6fc0194509eeef165c6d56deb83606",
+    "b4b8841d78dc21f26b3c553ec097aa8f4e7192a3ca04dac435e944c89f6d2d1b",
+    "75e94fd0536b9f9dc3450a5af2443f53abbe10ab31c9416637f2a771d93274f2",
+    "b714354069458f8f217ec0730cd1c0ee75fe29dda1e6e66ef8f8e9fcd89676a6",
+    "50501c60f908d25ba7cefae03a484d93347f3e3378c421090cb71a12152b2ed0",
+    "b7c653d050a287c89e70d5dba4a1e1a98f0b283fcd66674bb77445d663d0eb94",
+    "102d7904f6325171345d1f2f39bb77bade34bb7891a44301545eb790c4d14169",
+    "25b3e9452989dcba4924aa47f1ce638ecb46bf4aa0dc6518ba6b8ae5e41e3a5c",
+    "5a42082755b077ec8794cf58a4d874672a1b3e8945c1b4c411fa52deaac67659",
+    "28516eee4b2e8f03e27027b91860282699815cc1e8b0d2efd9d2b542e84a89c4",
+    "0c3263378841e72d2fbe4b25e5667e1daabca51c977ecbc6487c26429c1e4a34",
+    "45c3a6044fcd09ff26a3cb8fb5205e8eabbdb9e93c18eabfc6fcde8a527b5f6f",
+    "27624704c7e8deaca588c06f8566d159e81cec6334f40eb90ee61dcb154af626",
+    "3ad44367a14df9cfb16e8ed1611bcee67884e04d5e8a498dd193960a9e08c15b",
+    "dcd36f19aa69d32955954ccb5b8fd2893ce79a12c20650a87f442fa0b9bb7b4c",
+    "ca2bcc16a3851656473e5a5db1e89012233c63bc5326499987e078f01e008565",
+    "be1bb043eb8b294de6c6d222b5ad3545e468eafda11438bde0466bea62dac1ba",
+    "3051075d1bddf6e7a8eb9c4650276306a645be25c26941488cdffed94da13329"
+  ],
+  "models": {
+    "whisper-tiny": {
+      "metrics": {
+        "all": {
+          "clips": 24,
+          "wer": 0.9575289575289575,
+          "cer": 0.5272277227722773
+        },
+        "arabic": {
+          "clips": 23,
+          "wer": 0.9341085271317829,
+          "cer": 0.5012448132780083
+        },
+        "latin": {
+          "clips": 1,
+          "wer": 7.0,
+          "cer": 5.0
+        }
+      },
+      "median_seconds": 3.087388049985748,
+      "p95_seconds": 17.100776754977407,
+      "realtime_factor": 1.3657838091764787,
+      "max_observed_rss_bytes": 164757504,
+      "weights_bytes": 32152673
+    },
+    "whisper-base": {
+      "metrics": {
+        "all": {
+          "clips": 24,
+          "wer": 0.8764478764478765,
+          "cer": 0.45957095709570955
+        },
+        "arabic": {
+          "clips": 23,
+          "wer": 0.8565891472868217,
+          "cer": 0.43734439834024896
+        },
+        "latin": {
+          "clips": 1,
+          "wer": 6.0,
+          "cer": 4.285714285714286
+        }
+      },
+      "median_seconds": 8.783596249995753,
+      "p95_seconds": 28.617844869985127,
+      "realtime_factor": 2.9260173100305304,
+      "max_observed_rss_bytes": 226344960,
+      "weights_bytes": 59707625
+    }
+  }
+}

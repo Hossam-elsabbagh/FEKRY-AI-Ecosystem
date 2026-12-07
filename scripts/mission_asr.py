@@ -298,7 +298,11 @@ def evaluate(sample_count=24, seed=42, dataset="casablanca", backend="native"):
         "backend": "whisper.cpp Q5_1, cold start per clip"
         if backend == "native"
         else "PyTorch CPU",
-        "selection": "Stable hash by spoken reference script. Bracketed Casablanca events are excluded. Arabic language prompt fixed for all Egyptian clips.",
+        "selection": (
+            "Stable hash by spoken reference script. "
+            + ("Bracketed non-speech events are excluded. " if dataset == "casablanca" else "")
+            + "Arabic language prompt fixed for all Egyptian clips."
+        ),
         "sample_ids": [row["sample_id"] for _, row, _ in selected],
         "models": results,
     }
