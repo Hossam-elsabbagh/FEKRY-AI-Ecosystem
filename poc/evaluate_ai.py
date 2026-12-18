@@ -3,8 +3,11 @@
 import argparse
 import json
 import shutil
+import subprocess
+from datetime import UTC, datetime
 from pathlib import Path
 
+from poc import arabizi
 from scripts.common import CACHE, ROOT, write
 
 
@@ -15,6 +18,11 @@ def evaluate(workspace, output, include_speech, include_llm):
     text_baseline.REPORTS = output
     decision = text_baseline.evaluate(42)
     result = {
+        "timestamp_utc": datetime.now(UTC).isoformat(),
+        "source_revision": subprocess.check_output(
+            ["git", "rev-parse", "HEAD"], cwd=ROOT, text=True
+        ).strip(),
+        "arabizi": arabizi.evaluate(),
         "intent": {
             key: {metric: model[metric] for metric in ("accuracy", "macro_f1")}
             for key, model in decision["models"].items()

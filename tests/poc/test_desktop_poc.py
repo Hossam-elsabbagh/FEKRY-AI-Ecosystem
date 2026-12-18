@@ -3,6 +3,7 @@ from threading import Event
 
 import pytest
 
+from poc.arabizi import lexicon, normalize_arabizi, partition
 from poc.connectors import MockConnector
 from poc.gateway import Gateway, Session
 from poc.poc import Assistant, understand
@@ -10,6 +11,20 @@ from poc.store import Store
 
 CONNECTED = frozenset({"gmail", "calendar"})
 AUTHORIZED = Session(frozenset({"gmail.send", "calendar.read", "calendar.write"}), CONNECTED)
+
+
+def test_arabizi_baseline_preserves_digits_and_groups():
+    rows = [
+        {"group_id": f"g{number}", "text": "fakarny 7", "normalized_text": "فكرني ٧"}
+        for number in range(6)
+        for _ in range(2)
+    ]
+    train, test = partition(rows)
+    assert train and test
+    assert {row["group_id"] for row in train}.isdisjoint(row["group_id"] for row in test)
+    assert normalize_arabizi("FAKARNY 7 Linux", lexicon(train)) == "فكرني 7 Linux"
+
+
 EMAIL = {
     "recipient_email": "qa@example.invalid",
     "email_subject": "Review",
