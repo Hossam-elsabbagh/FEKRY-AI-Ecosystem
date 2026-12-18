@@ -1,0 +1,128 @@
+{
+  "exact_duplicates": 0,
+  "normalized_duplicates": 0,
+  "semantic_group_split_conflicts": 0,
+  "template_family_split_conflicts": 0,
+  "conversation_history_split_conflicts": 0,
+  "near_duplicate_candidates_across_splits": 0,
+  "generated": 30153,
+  "reused_seed_rows": 650,
+  "duplicate_rejections": 153,
+  "distributions": {
+    "category": {
+      "email": 2500,
+      "reminders": 2500,
+      "youtube": 1500,
+      "music": 1500,
+      "messages": 1800,
+      "calls": 1800,
+      "alarms": 2000,
+      "weather": 1200,
+      "calendar": 2500,
+      "tasks": 2200,
+      "study": 1800,
+      "memory": 1200,
+      "conversation": 1000,
+      "device": 1500,
+      "multi_step": 2000,
+      "context": 1000,
+      "ambiguous": 800,
+      "unsupported": 1200
+    },
+    "language": {
+      "egyptian_arabic": 12000,
+      "arabic_english_mixed": 9000,
+      "arabizi": 6000,
+      "english": 3000
+    },
+    "complexity": {
+      "simple": 18000,
+      "moderate": 7500,
+      "complex": 4500
+    },
+    "intent": {
+      "draft_email": 2458,
+      "request_send_email": 42,
+      "set_reminder": 3300,
+      "youtube.search": 1500,
+      "music.play_song": 1500,
+      "message.compose": 1800,
+      "call.make": 1800,
+      "alarm.create": 2000,
+      "weather.forecast": 1200,
+      "create_event": 2444,
+      "check_availability": 56,
+      "create_task": 2088,
+      "list_tasks": 56,
+      "complete_task": 56,
+      "generate_study_plan": 1800,
+      "save_preference": 1096,
+      "get_preferences": 56,
+      "disable_memory": 48,
+      "conversation.general_question": 1000,
+      "device.adjust_volume": 1500,
+      "system.multi_intent": 2000,
+      "update_reminder": 1000,
+      "system.out_of_scope": 1200
+    },
+    "route": {
+      "small_llm": 4329,
+      "clarification_handler": 6208,
+      "hybrid_pipeline": 1526,
+      "lightweight_ml": 4437,
+      "unsupported_handler": 12500,
+      "context_resolver": 1000
+    },
+    "split": {
+      "train": 21000,
+      "validation": 4500,
+      "test": 4500
+    },
+    "support_status": {
+      "planned": 12700,
+      "unsupported": 12500,
+      "experimental": 4800
+    },
+    "source": {
+      "synthetic_fekry_seed": 650,
+      "synthetic_controlled": 29350
+    },
+    "requires_llm": {
+      "true": 5855,
+      "false": 24145
+    },
+    "requires_clarification": {
+      "false": 23792,
+      "true": 6208
+    },
+    "requires_context": {
+      "false": 29000,
+      "true": 1000
+    },
+    "human_reviewed": {
+      "false": 30000
+    },
+    "entity_types": {
+      "email_subject": 98,
+      "activity": 17066,
+      "date_expression": 28662,
+      "time_expression": 3745,
+      "recipient_email": 42,
+      "email_body": 42,
+      "task_title": 112,
+      "media": 3000,
+      "person": 1800,
+      "city": 1200,
+      "availability_period": 112,
+      "event_title": 56,
+      "reference": 56,
+      "subject": 2800,
+      "preference": 1040,
+      "preference_key": 112,
+      "preference_value": 56,
+      "app": 1500
+    }
+  },
+  "review_queue": 648,
+  "accepted": 30000
+}
