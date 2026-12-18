@@ -1,0 +1,16 @@
+{
+  "tests": 89,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": 89,
+  "exit_code": 0,
+  "by_component": {
+    "contracts.passed": 9,
+    "data.passed": 39,
+    "models.passed": 1,
+    "poc.passed": 28,
+    "routing.passed": 12
+  },
+  "core_line_coverage": 0.8164
+}

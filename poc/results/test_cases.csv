@@ -1,0 +1,90 @@
+test,outcome,duration_seconds
+tests.contracts.test_contracts::test_payload_examples[action_plan.invalid.json],passed,0.015
+tests.contracts.test_contracts::test_payload_examples[action_plan.valid.json],passed,0.015
+tests.contracts.test_contracts::test_payload_examples[routing_input.invalid.json],passed,0.031
+tests.contracts.test_contracts::test_payload_examples[routing_input.valid.json],passed,0.033
+tests.contracts.test_contracts::test_payload_examples[routing_output.invalid.json],passed,0.019
+tests.contracts.test_contracts::test_payload_examples[routing_output.valid.json],passed,0.021
+tests.contracts.test_contracts::test_custom_datasets,passed,6.087
+tests.contracts.test_contracts::test_unicode_spans,passed,0.001
+tests.contracts.test_contracts::test_runtime_and_configuration,passed,0.377
+tests.data.test_acquisition::test_archive_paths[../escape],passed,0.007
+tests.data.test_acquisition::test_archive_paths[C:/escape],passed,0.002
+tests.data.test_acquisition::test_archive_paths[nested/file:stream],passed,0.003
+tests.data.test_acquisition::test_archive_paths[/abs],passed,0.004
+tests.data.test_acquisition::test_archive_paths[nested\\escape],passed,0.003
+tests.data.test_acquisition::test_archive_paths[nested/CON.txt],passed,0.002
+tests.data.test_acquisition::test_archive_paths[nested/.. /escape],passed,0.003
+tests.data.test_acquisition::test_unsafe_tar_link,passed,0.009
+tests.data.test_acquisition::test_zip_extraction,passed,0.015
+tests.data.test_acquisition::test_nonduplicating_verified_download,passed,0.010
+tests.data.test_acquisition::test_resume,passed,0.017
+tests.data.test_acquisition::test_download_error_and_no_final_file,passed,0.005
+tests.data.test_acquisition::test_sensitive_paths_are_ignored[.env],passed,0.048
+tests.data.test_acquisition::test_sensitive_paths_are_ignored[.venv/python.exe],passed,0.046
+tests.data.test_acquisition::test_sensitive_paths_are_ignored[data/raw/massive/payload.tar.gz],passed,0.040
+tests.data.test_acquisition::test_sensitive_paths_are_ignored[models/pretrained/nlu/model.bin],passed,0.043
+tests.data.test_acquisition::test_sensitive_paths_are_ignored[models/quantized/asr/weights.bin],passed,0.044
+tests.data.test_acquisition::test_sensitive_paths_are_ignored[data/custom/speech/consent/record.json],passed,0.049
+tests.data.test_acquisition::test_sensitive_paths_are_ignored[data/processed/rows.json],passed,0.042
+tests.data.test_acquisition::test_deliverables_remain_trackable[.env.example],passed,0.039
+tests.data.test_acquisition::test_deliverables_remain_trackable[data/custom/commands/samples.jsonl],passed,0.040
+tests.data.test_acquisition::test_deliverables_remain_trackable[data/manifests/dataset_registry.json],passed,0.043
+tests.data.test_acquisition::test_deliverables_remain_trackable[ml/__init__.py],passed,0.044
+tests.data.test_dataset_mission::test_normalization[\u0641\u0643\u0651\u0640\u0640\u0631\u0646\u064a \u0627\u0644\u0633\u0627\u0639\u0629 \u0667:\u0663\u0660-asr_train-\u0641\u0643\u0631\u0646\u064a \u0627\u0644\u0633\u0627\u0639\u0629 7:30],passed,0.001
+tests.data.test_dataset_mission::test_normalization[\u0636\u064a\u0641 Python lab \u0642\u0628\u0644 \u06f1\u06f2/\u06f0\u06f8-nlu-\u0636\u064a\u0641 Python lab \u0642\u0628\u0644 12/08],passed,0.001
+"tests.data.test_dataset_mission::test_normalization[  Call   Ahmed, please! -asr_eval-call ahmed please]",passed,0.001
+tests.data.test_dataset_mission::test_normalization[\u064a\u064e\u0627 \u0641\u0643\u0631\u064a \u0627\u0644\u0633\u0627\u0639\u0629 \u0667-tts-\u064a\u064e\u0627 \u0641\u0643\u0631\u064a \u0627\u0644\u0633\u0627\u0639\u0629 \u0667],passed,0.001
+tests.data.test_dataset_mission::test_normalization[\u0639\u0627\u064a\u0632 \u0623\u0630\u0627\u0643\u0631 ML \u0667 \u0633\u0627\u0639\u0627\u062a-asr_eval-\u0639\u0627\u064a\u0632 \u0623\u0630\u0627\u0643\u0631 ml 7 \u0633\u0627\u0639\u0627\u062a],passed,0.001
+tests.data.test_dataset_mission::test_mixed_script_does_not_claim_spoken_language,passed,0.001
+tests.data.test_dataset_mission::test_non_speech_annotations_do_not_become_english_references,passed,0.001
+tests.data.test_dataset_mission::test_webdataset_decimal_timestamp_strings_are_seconds,passed,0.001
+tests.data.test_dataset_mission::test_silence_and_canonical_audio,passed,0.009
+tests.data.test_dataset_mission::test_tar_pairs_and_budget,passed,0.001
+tests.data.test_dataset_mission::test_waveform_overlap_detects_small_shift_but_not_independent_signal,passed,0.006
+tests.data.test_dataset_mission::test_scope_and_pinning,passed,0.001
+tests.data.test_dataset_mission::test_manifest_preserves_missing_speaker_and_original_text,passed,0.001
+tests.data.test_dataset_mission::test_split_and_collection_counts,passed,0.353
+tests.data.test_dataset_mission::test_decision_requests_clarification_and_keeps_confirmation,passed,0.003
+tests.data.test_dataset_validation::test_dataset_validation_preserves_extracted_members,passed,0.029
+tests.models.test_registry::test_one_checkpoint_format_per_selected_variant,passed,0.084
+tests.poc.test_desktop_poc::test_arabizi_baseline_preserves_digits_and_groups,passed,0.002
+tests.poc.test_desktop_poc::test_expected_intents[add task review slides-create_task-rule_based],passed,0.003
+tests.poc.test_desktop_poc::test_expected_intents[\u0636\u064a\u0641 \u0645\u0647\u0645\u0629 \u0645\u0631\u0627\u062c\u0639\u0629-create_task-rule_based],passed,0.001
+tests.poc.test_desktop_poc::test_expected_intents[\u0636\u064a\u0641 task review slides-create_task-rule_based],passed,0.001
+tests.poc.test_desktop_poc::test_expected_intents[deef mohema review slides-create_task-rule_based],passed,0.001
+tests.poc.test_desktop_poc::test_expected_intents[fakarny study 2026-12-19 elsa3a 08:00-set_reminder-rule_based],passed,0.002
+tests.poc.test_desktop_poc::test_expected_intents[\u0627\u0639\u0645\u0644 meeting Research 2026-12-20 \u0627\u0644\u0633\u0627\u0639\u0629 12:00-create_event-rule_based],passed,0.002
+tests.poc.test_desktop_poc::test_expected_intents[check calendar tomorrow-check_availability-rule_based],passed,0.001
+tests.poc.test_desktop_poc::test_expected_intents[study plan for signals-generate_study_plan-specialized_planner],passed,0.003
+tests.poc.test_desktop_poc::test_expected_intents[draft email Progress | Hello-draft_email-specialized_drafter],passed,0.002
+tests.poc.test_desktop_poc::test_expected_intents[send email to qa@example.invalid | Review | Hello-request_send_email-rule_based],passed,0.002
+tests.poc.test_desktop_poc::test_expected_intents[\u0627\u0641\u062a\u0643\u0631 language=ar-save_preference-rule_based],passed,0.001
+tests.poc.test_desktop_poc::test_expected_intents[launch rocket-None-unsupported],passed,0.001
+tests.poc.test_desktop_poc::test_model_paths_never_construct_executable_payload,passed,0.084
+tests.poc.test_desktop_poc::test_task_reopens_edits_completes_and_deletes,passed,0.190
+tests.poc.test_desktop_poc::test_local_state_rolls_back_and_offline_reminder_persists,passed,0.092
+tests.poc.test_desktop_poc::test_memory_consent_and_disabled_state,passed,0.152
+tests.poc.test_desktop_poc::test_gate_conditions_never_invoke_connector[session0-permission_denied],passed,0.060
+tests.poc.test_desktop_poc::test_gate_conditions_never_invoke_connector[session1-disconnected],passed,0.066
+tests.poc.test_desktop_poc::test_gate_conditions_never_invoke_connector[session2-offline],passed,0.069
+tests.poc.test_desktop_poc::test_gate_conditions_never_invoke_connector[session3-confirmation_required],passed,0.072
+tests.poc.test_desktop_poc::test_material_change_cancellation_and_duplicate,passed,0.160
+tests.poc.test_desktop_poc::test_email_body_is_kept_as_data_in_compound_request,passed,0.146
+tests.poc.test_desktop_poc::test_definitive_provider_rejection_is_terminal,passed,0.181
+tests.poc.test_desktop_poc::test_invalid_parameters_and_read_scope,passed,0.221
+tests.poc.test_desktop_poc::test_retry_only_after_proven_pre_dispatch_failure,passed,0.165
+tests.poc.test_desktop_poc::test_compound_plan_dependencies_and_partial_completion,passed,0.202
+tests.poc.test_desktop_poc::test_external_claim_serializes_concurrent_execution_across_connections,passed,0.140
+tests.routing.test_pipeline::test_eligible_routes[adjustment0-rule_based],passed,0.029
+tests.routing.test_pipeline::test_eligible_routes[adjustment1-specialized_nlu],passed,0.027
+tests.routing.test_pipeline::test_eligible_routes[adjustment2-small_llm],passed,0.029
+tests.routing.test_pipeline::test_eligible_routes[adjustment3-specialized_nlu],passed,0.027
+tests.routing.test_pipeline::test_eligible_routes[adjustment4-hybrid_pipeline],passed,0.025
+tests.routing.test_pipeline::test_eligible_routes[adjustment5-None],passed,0.025
+tests.routing.test_pipeline::test_eligible_routes[adjustment6-None],passed,0.026
+tests.routing.test_pipeline::test_eligible_routes[adjustment7-None],passed,0.025
+tests.routing.test_pipeline::test_eligible_routes[adjustment8-None],passed,0.028
+tests.routing.test_pipeline::test_fallback_budget,passed,0.006
+tests.routing.test_pipeline::test_model_claim_cannot_approve_send,passed,0.003
+tests.routing.test_pipeline::test_invalid_schedule_needs_clarification,passed,0.002

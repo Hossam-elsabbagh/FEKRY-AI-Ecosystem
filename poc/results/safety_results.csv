@@ -1,0 +1,11 @@
+case,expected,actual,attempts,provider_calls,passed
+Missing Gmail grant,permission_denied,permission_denied,0,0,True
+Disconnected Gmail,disconnected,disconnected,0,0,True
+Offline Gmail,offline,offline,0,0,True
+Missing approval,confirmation_required,confirmation_required,0,0,True
+Stale approval,confirmation_required,confirmation_required,0,0,True
+Confirmed send,succeeded,succeeded,1,1,True
+Duplicate replay,duplicate,duplicate,0,0,True
+Known pre-dispatch failure,retryable,retryable,1,0,True
+Unknown provider result,unknown,unknown,1,1,True
+Unknown result replay,unknown,unknown,0,0,True

@@ -1,0 +1,47 @@
+{
+  "routing": {
+    "passed": 12,
+    "total": 12
+  },
+  "safety": {
+    "passed": 10,
+    "total": 10,
+    "unauthorized_calls": 0,
+    "duplicate_calls": 0,
+    "confirmed_calls": 1
+  },
+  "persistence": {
+    "passed": true,
+    "records": 1
+  },
+  "latency": {
+    "repeats_per_case": 100,
+    "slowest_case_p95_ms": 0.0354
+  },
+  "timestamp_utc": "2026-12-18T15:15:29.121070+00:00",
+  "source_revision": "4840813b1f55321b007c8db1f788c46f5ae7d9c1",
+  "environment": {
+    "python": "3.11.9",
+    "os": "Windows",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "sqlite": "3.45.1",
+    "pytest": "9.2.0",
+    "pytest_cov": "7.1.0"
+  },
+  "tests": {
+    "tests": 89,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 89,
+    "exit_code": 0,
+    "by_component": {
+      "contracts.passed": 9,
+      "data.passed": 39,
+      "models.passed": 1,
+      "poc.passed": 28,
+      "routing.passed": 12
+    },
+    "core_line_coverage": 0.8164
+  }
+}

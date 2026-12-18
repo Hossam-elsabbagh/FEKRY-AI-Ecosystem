@@ -216,6 +216,7 @@ def test_suite(output):
         counts["core_line_coverage"] = float(coverage_tree.getroot().attrib["line-rate"])
         for source in coverage_tree.findall("sources/source"):
             source.text = "."
+        ET.indent(coverage_tree)
         coverage_tree.write(coverage, encoding="utf-8", xml_declaration=True)
     write_csv(output / "test_cases.csv", cases)
     write(output / "test_summary.json", counts)

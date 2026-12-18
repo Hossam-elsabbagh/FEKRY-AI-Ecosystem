@@ -1,0 +1,101 @@
+FEKRY independent PoC audit execution
+Branch: feature/dataset-engineering
+Commit: 5bd07e5189bb9dcaa28d90ac9a83e9a359a0cc86
+Python: Python 3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]
+Environment: D:/Fekery/.venv on Windows
+Initial capture attempt: PowerShell rejected Tee-Object -LiteralPath combined with -Append. No test counts were taken from that attempt.
+Executed (Cairo): 2026-12-18T16:35:44.1502817+02:00 through 2026-12-18T16:36:12.0884068+02:00
+Command: & ./.venv/Scripts/python.exe -m pytest -vv --durations=5 --junitxml=.cache/poc-audit-20261218/pytest.xml
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\Fekery\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Fekery
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0, platformdirs-4.14.9, cov-7.1.0
+collecting ... collected 63 items
+
+tests/contracts/test_contracts.py::test_payload_examples[action_plan.invalid.json] PASSED [  1%]
+tests/contracts/test_contracts.py::test_payload_examples[action_plan.valid.json] PASSED [  3%]
+tests/contracts/test_contracts.py::test_payload_examples[routing_input.invalid.json] PASSED [  4%]
+tests/contracts/test_contracts.py::test_payload_examples[routing_input.valid.json] PASSED [  6%]
+tests/contracts/test_contracts.py::test_payload_examples[routing_output.invalid.json] PASSED [  7%]
+tests/contracts/test_contracts.py::test_payload_examples[routing_output.valid.json] PASSED [  9%]
+tests/contracts/test_contracts.py::test_custom_datasets PASSED           [ 11%]
+tests/contracts/test_contracts.py::test_unicode_spans PASSED             [ 12%]
+tests/contracts/test_contracts.py::test_runtime_and_configuration PASSED [ 14%]
+tests/data/test_acquisition.py::test_archive_paths[../escape] PASSED     [ 15%]
+tests/data/test_acquisition.py::test_archive_paths[C:/escape] PASSED     [ 17%]
+tests/data/test_acquisition.py::test_archive_paths[nested/file:stream] PASSED [ 19%]
+tests/data/test_acquisition.py::test_archive_paths[/abs] PASSED          [ 20%]
+tests/data/test_acquisition.py::test_archive_paths[nested\\escape] PASSED [ 22%]
+tests/data/test_acquisition.py::test_archive_paths[nested/CON.txt] PASSED [ 23%]
+tests/data/test_acquisition.py::test_archive_paths[nested/.. /escape] PASSED [ 25%]
+tests/data/test_acquisition.py::test_unsafe_tar_link PASSED              [ 26%]
+tests/data/test_acquisition.py::test_zip_extraction PASSED               [ 28%]
+tests/data/test_acquisition.py::test_nonduplicating_verified_download PASSED [ 30%]
+tests/data/test_acquisition.py::test_resume PASSED                       [ 31%]
+tests/data/test_acquisition.py::test_download_error_and_no_final_file PASSED [ 33%]
+tests/data/test_acquisition.py::test_sensitive_paths_are_ignored[.env] PASSED [ 34%]
+tests/data/test_acquisition.py::test_sensitive_paths_are_ignored[.venv/python.exe] PASSED [ 36%]
+tests/data/test_acquisition.py::test_sensitive_paths_are_ignored[data/raw/massive/payload.tar.gz] PASSED [ 38%]
+tests/data/test_acquisition.py::test_sensitive_paths_are_ignored[models/pretrained/nlu/model.bin] PASSED [ 39%]
+tests/data/test_acquisition.py::test_sensitive_paths_are_ignored[models/quantized/asr/weights.bin] PASSED [ 41%]
+tests/data/test_acquisition.py::test_sensitive_paths_are_ignored[data/custom/speech/consent/record.json] PASSED [ 42%]
+tests/data/test_acquisition.py::test_sensitive_paths_are_ignored[data/processed/rows.json] PASSED [ 44%]
+tests/data/test_acquisition.py::test_deliverables_remain_trackable[.env.example] PASSED [ 46%]
+tests/data/test_acquisition.py::test_deliverables_remain_trackable[data/custom/commands/samples.jsonl] PASSED [ 47%]
+tests/data/test_acquisition.py::test_deliverables_remain_trackable[data/manifests/dataset_registry.json] PASSED [ 49%]
+tests/data/test_acquisition.py::test_deliverables_remain_trackable[ml/__init__.py] PASSED [ 50%]
+tests/data/test_dataset_mission.py::test_normalization[\u0641\u0643\u0651\u0640\u0640\u0631\u0646\u064a \u0627\u0644\u0633\u0627\u0639\u0629 \u0667:\u0663\u0660-asr_train-\u0641\u0643\u0631\u0646\u064a \u0627\u0644\u0633\u0627\u0639\u0629 7:30] PASSED [ 52%]
+tests/data/test_dataset_mission.py::test_normalization[\u0636\u064a\u0641 Python lab \u0642\u0628\u0644 \u06f1\u06f2/\u06f0\u06f8-nlu-\u0636\u064a\u0641 Python lab \u0642\u0628\u0644 12/08] PASSED [ 53%]
+tests/data/test_dataset_mission.py::test_normalization[  Call   Ahmed, please! -asr_eval-call ahmed please] PASSED [ 55%]
+tests/data/test_dataset_mission.py::test_normalization[\u064a\u064e\u0627 \u0641\u0643\u0631\u064a \u0627\u0644\u0633\u0627\u0639\u0629 \u0667-tts-\u064a\u064e\u0627 \u0641\u0643\u0631\u064a \u0627\u0644\u0633\u0627\u0639\u0629 \u0667] PASSED [ 57%]
+tests/data/test_dataset_mission.py::test_normalization[\u0639\u0627\u064a\u0632 \u0623\u0630\u0627\u0643\u0631 ML \u0667 \u0633\u0627\u0639\u0627\u062a-asr_eval-\u0639\u0627\u064a\u0632 \u0623\u0630\u0627\u0643\u0631 ml 7 \u0633\u0627\u0639\u0627\u062a] PASSED [ 58%]
+tests/data/test_dataset_mission.py::test_mixed_script_does_not_claim_spoken_language PASSED [ 60%]
+tests/data/test_dataset_mission.py::test_non_speech_annotations_do_not_become_english_references PASSED [ 61%]
+tests/data/test_dataset_mission.py::test_webdataset_decimal_timestamp_strings_are_seconds PASSED [ 63%]
+tests/data/test_dataset_mission.py::test_silence_and_canonical_audio PASSED [ 65%]
+tests/data/test_dataset_mission.py::test_tar_pairs_and_budget PASSED     [ 66%]
+tests/data/test_dataset_mission.py::test_waveform_overlap_detects_small_shift_but_not_independent_signal PASSED [ 68%]
+tests/data/test_dataset_mission.py::test_scope_and_pinning PASSED        [ 69%]
+tests/data/test_dataset_mission.py::test_manifest_preserves_missing_speaker_and_original_text PASSED [ 71%]
+tests/data/test_dataset_mission.py::test_split_and_collection_counts PASSED [ 73%]
+tests/data/test_dataset_mission.py::test_decision_requests_clarification_and_keeps_confirmation PASSED [ 74%]
+tests/data/test_dataset_validation.py::test_dataset_validation_preserves_extracted_members PASSED [ 76%]
+tests/data/test_speech_recording.py::test_recording_links_prompt_and_actual_transcript PASSED [ 77%]
+tests/data/test_speech_recording.py::test_speaker_assignment_cannot_cross_slots PASSED [ 79%]
+tests/models/test_registry.py::test_one_checkpoint_format_per_selected_variant PASSED [ 80%]
+tests/routing/test_pipeline.py::test_eligible_routes[adjustment0-rule_based] PASSED [ 82%]
+tests/routing/test_pipeline.py::test_eligible_routes[adjustment1-specialized_nlu] PASSED [ 84%]
+tests/routing/test_pipeline.py::test_eligible_routes[adjustment2-small_llm] PASSED [ 85%]
+tests/routing/test_pipeline.py::test_eligible_routes[adjustment3-specialized_nlu] PASSED [ 87%]
+tests/routing/test_pipeline.py::test_eligible_routes[adjustment4-hybrid_pipeline] PASSED [ 88%]
+tests/routing/test_pipeline.py::test_eligible_routes[adjustment5-None] PASSED [ 90%]
+tests/routing/test_pipeline.py::test_eligible_routes[adjustment6-None] PASSED [ 92%]
+tests/routing/test_pipeline.py::test_eligible_routes[adjustment7-None] PASSED [ 93%]
+tests/routing/test_pipeline.py::test_eligible_routes[adjustment8-None] PASSED [ 95%]
+tests/routing/test_pipeline.py::test_fallback_budget PASSED              [ 96%]
+tests/routing/test_pipeline.py::test_model_claim_cannot_approve_send PASSED [ 98%]
+tests/routing/test_pipeline.py::test_invalid_schedule_needs_clarification PASSED [100%]
+
+----- generated xml file: D:\Fekery\.cache\poc-audit-20261218\pytest.xml ------
+============================= slowest 5 durations =============================
+4.81s call     tests/contracts/test_contracts.py::test_custom_datasets
+0.40s call     tests/data/test_dataset_mission.py::test_split_and_collection_counts
+0.37s call     tests/contracts/test_contracts.py::test_runtime_and_configuration
+0.20s call     tests/data/test_speech_recording.py::test_recording_links_prompt_and_actual_transcript
+0.05s call     tests/data/test_acquisition.py::test_sensitive_paths_are_ignored[.env]
+============================= 63 passed in 25.92s =============================
+Pytest exit code: 0
+Command: & ./.venv/Scripts/python.exe poc.py
+D:\Apps\Python311\python.exe: can't open file 'D:\\Fekery\\poc.py': [Errno 2] No such file or directory
+Milestone command exit code: 2
+Command: & ./.venv/Scripts/python.exe -c "import runpy; runpy.run_path('.cache/poc-audit-20261218/replay.py', run_name='__main__')"
+9 current route cases, 9 assertions across two validation tests, 2 intentional mutations caught
+Replay exit code: 0
+150dbef223ce8ea71ba86a2ac10f54075904066e	refs/heads/feature/phase01-ai-infrastructure
+6221d4e32a3457138d342fee40c5a0815e714af5	refs/heads/main
+5aa83f22198b864834143065de870b48d17911de	refs/heads/sw-android-app
+Standalone replay helper verification: & ./.venv/Scripts/python.exe -c "import runpy; runpy.run_path('poc/audit/replay_current.py', run_name='__main__')"
+9 current route cases, 9 assertions across two validation tests, 2 intentional mutations caught
