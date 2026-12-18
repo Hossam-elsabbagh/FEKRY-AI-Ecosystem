@@ -8,6 +8,7 @@ __pycache__/
 .ruff_cache/
 *.pyc
 .coverage
+/poc/**/*.sqlite*
 *.safetensors
 *.gguf
 *.onnx

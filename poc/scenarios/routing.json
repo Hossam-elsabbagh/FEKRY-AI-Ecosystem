@@ -1,0 +1,74 @@
+[
+  {
+    "id": "English task",
+    "text": "add task inspect tests",
+    "intent": "create_task",
+    "language": "English"
+  },
+  {
+    "id": "Egyptian task",
+    "text": "ضيف مهمة مراجعة",
+    "intent": "create_task",
+    "language": "Egyptian Arabic"
+  },
+  {
+    "id": "Mixed task",
+    "text": "ضيف task review",
+    "intent": "create_task",
+    "language": "Mixed"
+  },
+  {
+    "id": "Arabizi task",
+    "text": "deef mohema review",
+    "intent": "create_task",
+    "language": "Arabizi"
+  },
+  {
+    "id": "Arabizi reminder",
+    "text": "fakarny study 2026-12-19 elsa3a 07:30",
+    "intent": "set_reminder",
+    "language": "Arabizi"
+  },
+  {
+    "id": "Calendar read",
+    "text": "check calendar tomorrow",
+    "intent": "check_availability",
+    "language": "English"
+  },
+  {
+    "id": "Calendar event",
+    "text": "اعمل meeting Review 2026-12-20 16:00",
+    "intent": "create_event",
+    "language": "Mixed"
+  },
+  {
+    "id": "Study plan",
+    "text": "study plan for signals",
+    "intent": "generate_study_plan",
+    "language": "English"
+  },
+  {
+    "id": "Email draft",
+    "text": "draft email Review | Hello",
+    "intent": "draft_email",
+    "language": "English"
+  },
+  {
+    "id": "Email send",
+    "text": "send email to qa@example.invalid | Review | Hello",
+    "intent": "request_send_email",
+    "language": "English"
+  },
+  {
+    "id": "Preference",
+    "text": "افتكر language=ar",
+    "intent": "save_preference",
+    "language": "Egyptian Arabic"
+  },
+  {
+    "id": "Unsupported",
+    "text": "launch a rocket",
+    "intent": null,
+    "language": "English"
+  }
+]
