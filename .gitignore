@@ -60,5 +60,8 @@ __pycache__/
 /User story and Diagram/
 **/consent/
 **/private/
+# Local voice pilot recordings and speaker metadata
+/datasets/voice_pilot/
+FEKRY_Voice_Metadata.xlsx
 *.pem
 *.key
