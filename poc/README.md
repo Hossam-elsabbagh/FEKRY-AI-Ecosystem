@@ -26,6 +26,7 @@ python -m venv .venv
 & ./.venv/Scripts/python.exe -m pip install -r poc/requirements.txt
 ./poc/run_poc.ps1 -Python ./.venv/Scripts/python.exe
 & ./.venv/Scripts/python.exe -m pytest -q tests/poc
+& ./.venv/Scripts/python.exe -m poc.report
 ```
 
 The complete runner writes JSON, CSV, test output, JUnit and coverage XML to `poc/results`, and a routing latency figure to `poc/figures`. It runs the repository regression suite. The GitHub workflow publishes the same evidence without local model weights or Google credentials.

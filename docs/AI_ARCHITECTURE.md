@@ -21,3 +21,5 @@ flowchart LR
 The implemented text baseline classifies the existing Phase 01 command taxonomy. Its router identifies missing fields, high-confidence unsupported requests, and some multi-step phrasing. Route decisions carry confidence, reasons, detected script, and confirmation requirements. The route object has no service execution privileges. Current entity patterns provide limited coverage. The existing action contracts remain the source of execution constraints.
 
 The acoustic pipeline validates training audio and accesses original benchmark bytes for evaluation. Wake-word and TTS model training depend on separate rights-cleared audio.
+
+The [desktop PoC](../poc/README.md) implements the text path through SQLite and a deterministic action gateway. It records external dispatch claims before calling simulated Gmail or Calendar providers. The runtime checks and coverage from that desktop implementation are in the [academic results](../poc/reports/PoC_Results_Table.md).

@@ -184,7 +184,10 @@ def test_suite(output):
     )
     if not (output / "junit.xml").is_file():
         raise RuntimeError("pytest generated no JUnit result. See execution.log")
-    suite = ET.parse(output / "junit.xml").find("testsuite")
+    junit = ET.parse(output / "junit.xml")
+    suite = junit.find("testsuite")
+    suite.attrib.pop("hostname", None)
+    junit.write(output / "junit.xml", encoding="utf-8", xml_declaration=True)
     counts = {name: int(suite.attrib[name]) for name in ("tests", "failures", "errors", "skipped")}
     counts["passed"] = counts["tests"] - sum(
         counts[key] for key in ("failures", "errors", "skipped")
@@ -207,9 +210,13 @@ def test_suite(output):
         )
     counts["by_component"] = dict(sorted(breakdown.items()))
     coverage = output / "coverage.xml"
-    counts["core_line_coverage"] = (
-        float(ET.parse(coverage).getroot().attrib["line-rate"]) if coverage.is_file() else None
-    )
+    counts["core_line_coverage"] = None
+    if coverage.is_file():
+        coverage_tree = ET.parse(coverage)
+        counts["core_line_coverage"] = float(coverage_tree.getroot().attrib["line-rate"])
+        for source in coverage_tree.findall("sources/source"):
+            source.text = "."
+        coverage_tree.write(coverage, encoding="utf-8", xml_declaration=True)
     write_csv(output / "test_cases.csv", cases)
     write(output / "test_summary.json", counts)
     return counts
