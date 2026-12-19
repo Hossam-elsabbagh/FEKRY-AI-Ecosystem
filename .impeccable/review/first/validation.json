@@ -1,0 +1,3522 @@
+{
+  "date": "2026-12-18",
+  "screens": 262,
+  "redesignedScreens": 262,
+  "flowStarts": 12,
+  "reactionNodes": 2648,
+  "invalidDestinations": [],
+  "overflows": [
+    {
+      "screen": "welcome / Dark",
+      "action": "Action / Let’s begin",
+      "text": "Let’s begin",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "welcome / Dark",
+      "action": "Action / Explore the demo",
+      "text": "Explore the demo",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "language / Dark",
+      "action": "Action / English",
+      "text": "English",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "language / Dark",
+      "action": "Action / العربية المصرية",
+      "text": "العربية المصرية",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "model-setup / Dark",
+      "action": "Action / Simulate ready",
+      "text": "Simulate ready",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "model-setup / Dark",
+      "action": "Action / Simulate installation failure",
+      "text": "Simulate installation failure",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "mic-permission / Dark",
+      "action": "Action / Allow · simulated",
+      "text": "Allow · simulated",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "mic-permission / Dark",
+      "action": "Action / Continue with text",
+      "text": "Continue with text",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "notification-permission / Dark",
+      "action": "Action / Allow · simulated",
+      "text": "Allow · simulated",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "notification-permission / Dark",
+      "action": "Action / Not now",
+      "text": "Not now",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "notification-denied / Dark",
+      "action": "Action / Continue",
+      "text": "Continue",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "notification-denied / Dark",
+      "action": "Action / Try permission again",
+      "text": "Try permission again",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "google-optional / Dark",
+      "action": "Action / Skip for now",
+      "text": "Skip for now",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "google-optional / Dark",
+      "action": "Action / Simulate Google connection",
+      "text": "Simulate Google connection",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "splash / Dark",
+      "action": "Action / Meet FEKRY",
+      "text": "Meet FEKRY",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "splash / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "welcome / Light",
+      "action": "Action / Let’s begin",
+      "text": "Let’s begin",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "welcome / Light",
+      "action": "Action / Explore the demo",
+      "text": "Explore the demo",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "language / Light",
+      "action": "Action / English",
+      "text": "English",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "language / Light",
+      "action": "Action / العربية المصرية",
+      "text": "العربية المصرية",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "model-setup / Light",
+      "action": "Action / Simulate ready",
+      "text": "Simulate ready",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "model-setup / Light",
+      "action": "Action / Simulate installation failure",
+      "text": "Simulate installation failure",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "mic-permission / Light",
+      "action": "Action / Allow · simulated",
+      "text": "Allow · simulated",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "mic-permission / Light",
+      "action": "Action / Continue with text",
+      "text": "Continue with text",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "notification-permission / Light",
+      "action": "Action / Allow · simulated",
+      "text": "Allow · simulated",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "notification-permission / Light",
+      "action": "Action / Not now",
+      "text": "Not now",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "notification-denied / Light",
+      "action": "Action / Continue",
+      "text": "Continue",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "notification-denied / Light",
+      "action": "Action / Try permission again",
+      "text": "Try permission again",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "google-optional / Light",
+      "action": "Action / Skip for now",
+      "text": "Skip for now",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "google-optional / Light",
+      "action": "Action / Simulate Google connection",
+      "text": "Simulate Google connection",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "splash / Light",
+      "action": "Action / Meet FEKRY",
+      "text": "Meet FEKRY",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "splash / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "home / Dark",
+      "action": "Action / Plan my study",
+      "text": "Plan my study",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "home / Dark",
+      "action": "Action / Write an email",
+      "text": "Write an email",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "home / Dark",
+      "action": "Action / Scan a timetable",
+      "text": "Scan a timetable",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "home / Dark",
+      "action": "Action / Media shortcuts",
+      "text": "Media shortcuts",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "home / Dark",
+      "action": "Action / Talk to FEKRY",
+      "text": "Talk to FEKRY",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "home / Dark",
+      "action": "Action / Type a request",
+      "text": "Type a request",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "home / Light",
+      "action": "Action / Plan my study",
+      "text": "Plan my study",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "home / Light",
+      "action": "Action / Write an email",
+      "text": "Write an email",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "home / Light",
+      "action": "Action / Scan a timetable",
+      "text": "Scan a timetable",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "home / Light",
+      "action": "Action / Media shortcuts",
+      "text": "Media shortcuts",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "home / Light",
+      "action": "Action / Talk to FEKRY",
+      "text": "Talk to FEKRY",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "home / Light",
+      "action": "Action / Type a request",
+      "text": "Type a request",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "voice / Dark",
+      "action": "Action / Finish speaking",
+      "text": "Finish speaking",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "voice / Dark",
+      "action": "Action / No speech detected",
+      "text": "No speech detected",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "transcript / Dark",
+      "action": "Action / Use this transcript",
+      "text": "Use this transcript",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "transcript / Dark",
+      "action": "Action / Edit transcript",
+      "text": "Edit transcript",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "clarify / Dark",
+      "action": "Action / 7:00 AM",
+      "text": "7:00 AM",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "clarify / Dark",
+      "action": "Action / 7:00 PM",
+      "text": "7:00 PM",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "media / Dark",
+      "action": "Action / Spotify shortcut",
+      "text": "Spotify shortcut",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "media / Dark",
+      "action": "Action / Find a YouTube video",
+      "text": "Find a YouTube video",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "spotify / Dark",
+      "action": "Action / Simulate handoff",
+      "text": "Simulate handoff",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "spotify / Dark",
+      "action": "Action / App unavailable",
+      "text": "App unavailable",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "youtube / Dark",
+      "action": "Action / Select example result",
+      "text": "Select example result",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "youtube / Dark",
+      "action": "Action / Search unavailable",
+      "text": "Search unavailable",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "text / Dark",
+      "action": "Action / Review example",
+      "text": "Review example",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "text / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "no-speech / Dark",
+      "action": "Action / Try again",
+      "text": "Try again",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "no-speech / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "mic-denied / Dark",
+      "action": "Action / Use keyboard",
+      "text": "Use keyboard",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "mic-denied / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "history / Dark",
+      "action": "Action / Open example",
+      "text": "Open example",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "history / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "history-search / Dark",
+      "action": "Action / Open result",
+      "text": "Open result",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "history-search / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "history-delete / Dark",
+      "action": "Action / Delete",
+      "text": "Delete",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "history-delete / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "history-empty / Dark",
+      "action": "Action / Start conversation",
+      "text": "Start conversation",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "history-empty / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "unsupported / Dark",
+      "action": "Action / See supported commands",
+      "text": "See supported commands",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "unsupported / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "speaking / Dark",
+      "action": "Action / Stop speaking",
+      "text": "Stop speaking",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "speaking / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "processing / Dark",
+      "action": "Action / Show result",
+      "text": "Show result",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "processing / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "media-failure / Dark",
+      "action": "Action / Back to shortcuts",
+      "text": "Back to shortcuts",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "media-failure / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "voice / Light",
+      "action": "Action / Finish speaking",
+      "text": "Finish speaking",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "voice / Light",
+      "action": "Action / No speech detected",
+      "text": "No speech detected",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "transcript / Light",
+      "action": "Action / Use this transcript",
+      "text": "Use this transcript",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "transcript / Light",
+      "action": "Action / Edit transcript",
+      "text": "Edit transcript",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "clarify / Light",
+      "action": "Action / 7:00 AM",
+      "text": "7:00 AM",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "clarify / Light",
+      "action": "Action / 7:00 PM",
+      "text": "7:00 PM",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "media / Light",
+      "action": "Action / Spotify shortcut",
+      "text": "Spotify shortcut",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "media / Light",
+      "action": "Action / Find a YouTube video",
+      "text": "Find a YouTube video",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "spotify / Light",
+      "action": "Action / Simulate handoff",
+      "text": "Simulate handoff",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "spotify / Light",
+      "action": "Action / App unavailable",
+      "text": "App unavailable",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "youtube / Light",
+      "action": "Action / Select example result",
+      "text": "Select example result",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "youtube / Light",
+      "action": "Action / Search unavailable",
+      "text": "Search unavailable",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "text / Light",
+      "action": "Action / Review example",
+      "text": "Review example",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "text / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "no-speech / Light",
+      "action": "Action / Try again",
+      "text": "Try again",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "no-speech / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "mic-denied / Light",
+      "action": "Action / Use keyboard",
+      "text": "Use keyboard",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "mic-denied / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "history / Light",
+      "action": "Action / Open example",
+      "text": "Open example",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "history / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "history-search / Light",
+      "action": "Action / Open result",
+      "text": "Open result",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "history-search / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "history-delete / Light",
+      "action": "Action / Delete",
+      "text": "Delete",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "history-delete / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "history-empty / Light",
+      "action": "Action / Start conversation",
+      "text": "Start conversation",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "history-empty / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "unsupported / Light",
+      "action": "Action / See supported commands",
+      "text": "See supported commands",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "unsupported / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "speaking / Light",
+      "action": "Action / Stop speaking",
+      "text": "Stop speaking",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "speaking / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "processing / Light",
+      "action": "Action / Show result",
+      "text": "Show result",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "processing / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "media-failure / Light",
+      "action": "Action / Back to shortcuts",
+      "text": "Back to shortcuts",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "media-failure / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "review-am / Dark",
+      "action": "Action / Confirm reminder",
+      "text": "Confirm reminder",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "review-am / Dark",
+      "action": "Action / Cancel",
+      "text": "Cancel",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "review-pm / Dark",
+      "action": "Action / Confirm reminder",
+      "text": "Confirm reminder",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "review-pm / Dark",
+      "action": "Action / Cancel",
+      "text": "Cancel",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-review / Dark",
+      "action": "Action / Confirm six events + reminders",
+      "text": "Confirm six events + reminders",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-review / Dark",
+      "action": "Action / Decline",
+      "text": "Decline",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-review / Dark",
+      "action": "Action / Confirm & send",
+      "text": "Confirm & send",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-review / Dark",
+      "action": "Action / Cancel",
+      "text": "Cancel",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "multi / Dark",
+      "action": "Action / Edit plan",
+      "text": "Edit plan",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "multi / Dark",
+      "action": "Action / Review all actions",
+      "text": "Review all actions",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "multi-review / Dark",
+      "action": "Action / Confirm plan & execute",
+      "text": "Confirm plan & execute",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "multi-review / Dark",
+      "action": "Action / Cancel",
+      "text": "Cancel",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "partial / Dark",
+      "action": "Action / Retry only calendar steps",
+      "text": "Retry only calendar steps",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "partial / Dark",
+      "action": "Action / Keep failed steps for later",
+      "text": "Keep failed steps for later",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "arabizi-review / Dark",
+      "action": "Action / Confirm reminder",
+      "text": "Confirm reminder",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "arabizi-review / Dark",
+      "action": "Action / Correct interpretation",
+      "text": "Correct interpretation",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "declined / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "executing / Dark",
+      "action": "Action / View result",
+      "text": "View result",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "executing / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "action-edit / Dark",
+      "action": "Action / Review again",
+      "text": "Review again",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "action-edit / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "action-failure / Dark",
+      "action": "Action / Review failed steps",
+      "text": "Review failed steps",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "action-failure / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "review-am / Light",
+      "action": "Action / Confirm reminder",
+      "text": "Confirm reminder",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "review-am / Light",
+      "action": "Action / Cancel",
+      "text": "Cancel",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "review-pm / Light",
+      "action": "Action / Confirm reminder",
+      "text": "Confirm reminder",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "review-pm / Light",
+      "action": "Action / Cancel",
+      "text": "Cancel",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-review / Light",
+      "action": "Action / Confirm six events + reminders",
+      "text": "Confirm six events + reminders",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-review / Light",
+      "action": "Action / Decline",
+      "text": "Decline",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-review / Light",
+      "action": "Action / Confirm & send",
+      "text": "Confirm & send",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-review / Light",
+      "action": "Action / Cancel",
+      "text": "Cancel",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "multi / Light",
+      "action": "Action / Edit plan",
+      "text": "Edit plan",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "multi / Light",
+      "action": "Action / Review all actions",
+      "text": "Review all actions",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "multi-review / Light",
+      "action": "Action / Confirm plan & execute",
+      "text": "Confirm plan & execute",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "multi-review / Light",
+      "action": "Action / Cancel",
+      "text": "Cancel",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "partial / Light",
+      "action": "Action / Retry only calendar steps",
+      "text": "Retry only calendar steps",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "partial / Light",
+      "action": "Action / Keep failed steps for later",
+      "text": "Keep failed steps for later",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "arabizi-review / Light",
+      "action": "Action / Confirm reminder",
+      "text": "Confirm reminder",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "arabizi-review / Light",
+      "action": "Action / Correct interpretation",
+      "text": "Correct interpretation",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "declined / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "executing / Light",
+      "action": "Action / View result",
+      "text": "View result",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "executing / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "action-edit / Light",
+      "action": "Action / Review again",
+      "text": "Review again",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "action-edit / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "action-failure / Light",
+      "action": "Action / Review failed steps",
+      "text": "Review failed steps",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "action-failure / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "reminder-success / Dark",
+      "action": "Action / View updated tasks",
+      "text": "View updated tasks",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "reminder-success / Dark",
+      "action": "Action / Reminder permission failure",
+      "text": "Reminder permission failure",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks / Dark",
+      "action": "Action / Upcoming",
+      "text": "Upcoming",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks / Dark",
+      "action": "Action / Completed",
+      "text": "Completed",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks / Dark",
+      "action": "Action / Complete first task",
+      "text": "Complete first task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks / Dark",
+      "action": "Action / Add task",
+      "text": "Add task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-create / Dark",
+      "action": "Action / Review task",
+      "text": "Review task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-create / Dark",
+      "action": "Action / Choose date & time",
+      "text": "Choose date & time",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-complete / Dark",
+      "action": "Action / Undo completion",
+      "text": "Undo completion",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-complete / Dark",
+      "action": "Action / Back to tasks",
+      "text": "Back to tasks",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-upcoming / Dark",
+      "action": "Action / View task",
+      "text": "View task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-upcoming / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-detail / Dark",
+      "action": "Action / Edit task",
+      "text": "Edit task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-detail / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-edit / Dark",
+      "action": "Action / Review changes",
+      "text": "Review changes",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-edit / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "date-time / Dark",
+      "action": "Action / Use selected time",
+      "text": "Use selected time",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "date-time / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-empty / Dark",
+      "action": "Action / Add task",
+      "text": "Add task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-empty / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "reminder-failure / Dark",
+      "action": "Action / Review permission",
+      "text": "Review permission",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "reminder-failure / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "notification-example / Dark",
+      "action": "Action / Open task",
+      "text": "Open task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "notification-example / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "reminder-success / Light",
+      "action": "Action / View updated tasks",
+      "text": "View updated tasks",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "reminder-success / Light",
+      "action": "Action / Reminder permission failure",
+      "text": "Reminder permission failure",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks / Light",
+      "action": "Action / Upcoming",
+      "text": "Upcoming",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks / Light",
+      "action": "Action / Completed",
+      "text": "Completed",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks / Light",
+      "action": "Action / Complete first task",
+      "text": "Complete first task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks / Light",
+      "action": "Action / Add task",
+      "text": "Add task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-create / Light",
+      "action": "Action / Review task",
+      "text": "Review task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-create / Light",
+      "action": "Action / Choose date & time",
+      "text": "Choose date & time",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-complete / Light",
+      "action": "Action / Undo completion",
+      "text": "Undo completion",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-complete / Light",
+      "action": "Action / Back to tasks",
+      "text": "Back to tasks",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-upcoming / Light",
+      "action": "Action / View task",
+      "text": "View task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-upcoming / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-detail / Light",
+      "action": "Action / Edit task",
+      "text": "Edit task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-detail / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-edit / Light",
+      "action": "Action / Review changes",
+      "text": "Review changes",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-edit / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "date-time / Light",
+      "action": "Action / Use selected time",
+      "text": "Use selected time",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "date-time / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-empty / Light",
+      "action": "Action / Add task",
+      "text": "Add task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "task-empty / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "reminder-failure / Light",
+      "action": "Action / Review permission",
+      "text": "Review permission",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "reminder-failure / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "notification-example / Light",
+      "action": "Action / Open task",
+      "text": "Open task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "notification-example / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar / Dark",
+      "action": "Action / Create event",
+      "text": "Create event",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar / Dark",
+      "action": "Action / Connections",
+      "text": "Connections",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar / Dark",
+      "action": "Action / Weekly view",
+      "text": "Weekly view",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar / Dark",
+      "action": "Action / Daily agenda",
+      "text": "Daily agenda",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-week / Dark",
+      "action": "Action / Daily agenda",
+      "text": "Daily agenda",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-week / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-day / Dark",
+      "action": "Action / Event details",
+      "text": "Event details",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-day / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "event-detail / Dark",
+      "action": "Action / Reschedule",
+      "text": "Reschedule",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "event-detail / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "event-create / Dark",
+      "action": "Action / Review event",
+      "text": "Review event",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "event-create / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "event-edit / Dark",
+      "action": "Action / Review change",
+      "text": "Review change",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "event-edit / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "event-review / Dark",
+      "action": "Action / Confirm event",
+      "text": "Confirm event",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "event-review / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-success / Dark",
+      "action": "Action / View calendar",
+      "text": "View calendar",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-success / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-offline / Dark",
+      "action": "Action / View local plan",
+      "text": "View local plan",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-offline / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-sync-failure / Dark",
+      "action": "Action / Review retry",
+      "text": "Review retry",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-sync-failure / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "availability / Dark",
+      "action": "Action / Use availability",
+      "text": "Use availability",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "availability / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar / Light",
+      "action": "Action / Create event",
+      "text": "Create event",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar / Light",
+      "action": "Action / Connections",
+      "text": "Connections",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar / Light",
+      "action": "Action / Weekly view",
+      "text": "Weekly view",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar / Light",
+      "action": "Action / Daily agenda",
+      "text": "Daily agenda",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-week / Light",
+      "action": "Action / Daily agenda",
+      "text": "Daily agenda",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-week / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-day / Light",
+      "action": "Action / Event details",
+      "text": "Event details",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-day / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "event-detail / Light",
+      "action": "Action / Reschedule",
+      "text": "Reschedule",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "event-detail / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "event-create / Light",
+      "action": "Action / Review event",
+      "text": "Review event",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "event-create / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "event-edit / Light",
+      "action": "Action / Review change",
+      "text": "Review change",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "event-edit / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "event-review / Light",
+      "action": "Action / Confirm event",
+      "text": "Confirm event",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "event-review / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-success / Light",
+      "action": "Action / View calendar",
+      "text": "View calendar",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-success / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-offline / Light",
+      "action": "Action / View local plan",
+      "text": "View local plan",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-offline / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-sync-failure / Light",
+      "action": "Action / Review retry",
+      "text": "Review retry",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-sync-failure / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "availability / Light",
+      "action": "Action / Use availability",
+      "text": "Use availability",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "availability / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-availability / Dark",
+      "action": "Action / Generate proposed plan",
+      "text": "Generate proposed plan",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-availability / Dark",
+      "action": "Action / Try conflicting schedule",
+      "text": "Try conflicting schedule",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-plan / Dark",
+      "action": "Action / Move second session after four",
+      "text": "Move second session after four",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-plan / Dark",
+      "action": "Action / Review six sessions",
+      "text": "Review six sessions",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-revised / Dark",
+      "action": "Action / Review revised plan",
+      "text": "Review revised plan",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-revised / Dark",
+      "action": "Action / Edit availability",
+      "text": "Edit availability",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-conflict / Dark",
+      "action": "Action / Change availability",
+      "text": "Change availability",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-conflict / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-session / Dark",
+      "action": "Action / Review plan",
+      "text": "Review plan",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-session / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-reminders / Dark",
+      "action": "Action / Review plan",
+      "text": "Review plan",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-reminders / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-availability / Light",
+      "action": "Action / Generate proposed plan",
+      "text": "Generate proposed plan",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-availability / Light",
+      "action": "Action / Try conflicting schedule",
+      "text": "Try conflicting schedule",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-plan / Light",
+      "action": "Action / Move second session after four",
+      "text": "Move second session after four",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-plan / Light",
+      "action": "Action / Review six sessions",
+      "text": "Review six sessions",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-revised / Light",
+      "action": "Action / Review revised plan",
+      "text": "Review revised plan",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-revised / Light",
+      "action": "Action / Edit availability",
+      "text": "Edit availability",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-conflict / Light",
+      "action": "Action / Change availability",
+      "text": "Change availability",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-conflict / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-session / Light",
+      "action": "Action / Review plan",
+      "text": "Review plan",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-session / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-reminders / Light",
+      "action": "Action / Review plan",
+      "text": "Review plan",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "study-reminders / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-details / Dark",
+      "action": "Action / Create local draft",
+      "text": "Create local draft",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-details / Dark",
+      "action": "Action / Invalid address example",
+      "text": "Invalid address example",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-draft / Dark",
+      "action": "Action / Make it more formal",
+      "text": "Make it more formal",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-draft / Dark",
+      "action": "Action / Review sending",
+      "text": "Review sending",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-formal / Dark",
+      "action": "Action / Review revised email",
+      "text": "Review revised email",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-formal / Dark",
+      "action": "Action / Edit draft",
+      "text": "Edit draft",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-sent / Dark",
+      "action": "Action / Simulate failed send",
+      "text": "Simulate failed send",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-sent / Dark",
+      "action": "Action / Simulate unknown status",
+      "text": "Simulate unknown status",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-sent / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-unknown / Dark",
+      "action": "Action / Simulate reconciliation",
+      "text": "Simulate reconciliation",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-unknown / Dark",
+      "action": "Action / Keep draft",
+      "text": "Keep draft",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-edit / Dark",
+      "action": "Action / Review edited draft",
+      "text": "Review edited draft",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-edit / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-invalid / Dark",
+      "action": "Action / Correct address",
+      "text": "Correct address",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-invalid / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-failure / Dark",
+      "action": "Action / Review before retry",
+      "text": "Review before retry",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-failure / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-offline / Dark",
+      "action": "Action / Edit local draft",
+      "text": "Edit local draft",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-offline / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-permission / Dark",
+      "action": "Action / Review connection",
+      "text": "Review connection",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-permission / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-sending / Dark",
+      "action": "Action / View simulated result",
+      "text": "View simulated result",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-sending / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-details / Light",
+      "action": "Action / Create local draft",
+      "text": "Create local draft",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-details / Light",
+      "action": "Action / Invalid address example",
+      "text": "Invalid address example",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-draft / Light",
+      "action": "Action / Make it more formal",
+      "text": "Make it more formal",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-draft / Light",
+      "action": "Action / Review sending",
+      "text": "Review sending",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-formal / Light",
+      "action": "Action / Review revised email",
+      "text": "Review revised email",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-formal / Light",
+      "action": "Action / Edit draft",
+      "text": "Edit draft",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-sent / Light",
+      "action": "Action / Simulate failed send",
+      "text": "Simulate failed send",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-sent / Light",
+      "action": "Action / Simulate unknown status",
+      "text": "Simulate unknown status",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-sent / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-unknown / Light",
+      "action": "Action / Simulate reconciliation",
+      "text": "Simulate reconciliation",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-unknown / Light",
+      "action": "Action / Keep draft",
+      "text": "Keep draft",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-edit / Light",
+      "action": "Action / Review edited draft",
+      "text": "Review edited draft",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-edit / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-invalid / Light",
+      "action": "Action / Correct address",
+      "text": "Correct address",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-invalid / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-failure / Light",
+      "action": "Action / Review before retry",
+      "text": "Review before retry",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-failure / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-offline / Light",
+      "action": "Action / Edit local draft",
+      "text": "Edit local draft",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-offline / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-permission / Light",
+      "action": "Action / Review connection",
+      "text": "Review connection",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-permission / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-sending / Light",
+      "action": "Action / View simulated result",
+      "text": "View simulated result",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-sending / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-preview / Dark",
+      "action": "Action / Extract text",
+      "text": "Extract text",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-preview / Dark",
+      "action": "Action / Unreadable image",
+      "text": "Unreadable image",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-review / Dark",
+      "action": "Action / Confirm text & plan study",
+      "text": "Confirm text & plan study",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-review / Dark",
+      "action": "Action / Correct extracted text",
+      "text": "Correct extracted text",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-edit / Dark",
+      "action": "Action / Use corrected text",
+      "text": "Use corrected text",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-edit / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-processing / Dark",
+      "action": "Action / Review text",
+      "text": "Review text",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-processing / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-failure / Dark",
+      "action": "Action / Choose another image",
+      "text": "Choose another image",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-failure / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-preview / Light",
+      "action": "Action / Extract text",
+      "text": "Extract text",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-preview / Light",
+      "action": "Action / Unreadable image",
+      "text": "Unreadable image",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-review / Light",
+      "action": "Action / Confirm text & plan study",
+      "text": "Confirm text & plan study",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-review / Light",
+      "action": "Action / Correct extracted text",
+      "text": "Correct extracted text",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-edit / Light",
+      "action": "Action / Use corrected text",
+      "text": "Use corrected text",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-edit / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-processing / Light",
+      "action": "Action / Review text",
+      "text": "Review text",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-processing / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-failure / Light",
+      "action": "Action / Choose another image",
+      "text": "Choose another image",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "ocr-failure / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-consent / Dark",
+      "action": "Action / Save this preference",
+      "text": "Save this preference",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-consent / Dark",
+      "action": "Action / Use only this conversation",
+      "text": "Use only this conversation",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory / Dark",
+      "action": "Action / Edit preference",
+      "text": "Edit preference",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory / Dark",
+      "action": "Action / Disable memory use",
+      "text": "Disable memory use",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-delete / Dark",
+      "action": "Action / Delete preference",
+      "text": "Delete preference",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-delete / Dark",
+      "action": "Action / Keep preference",
+      "text": "Keep preference",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-edit / Dark",
+      "action": "Action / Save change",
+      "text": "Save change",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-edit / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-disabled / Dark",
+      "action": "Action / Enable memory",
+      "text": "Enable memory",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-disabled / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-empty / Dark",
+      "action": "Action / Add a preference",
+      "text": "Add a preference",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-empty / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-consent / Light",
+      "action": "Action / Save this preference",
+      "text": "Save this preference",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-consent / Light",
+      "action": "Action / Use only this conversation",
+      "text": "Use only this conversation",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory / Light",
+      "action": "Action / Edit preference",
+      "text": "Edit preference",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory / Light",
+      "action": "Action / Disable memory use",
+      "text": "Disable memory use",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-delete / Light",
+      "action": "Action / Delete preference",
+      "text": "Delete preference",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-delete / Light",
+      "action": "Action / Keep preference",
+      "text": "Keep preference",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-edit / Light",
+      "action": "Action / Save change",
+      "text": "Save change",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-edit / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-disabled / Light",
+      "action": "Action / Enable memory",
+      "text": "Enable memory",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-disabled / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-empty / Light",
+      "action": "Action / Add a preference",
+      "text": "Add a preference",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-empty / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "profile / Dark",
+      "action": "Action / Memory",
+      "text": "Memory",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "profile / Dark",
+      "action": "Action / Connected accounts",
+      "text": "Connected accounts",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "profile / Dark",
+      "action": "Action / Privacy & data",
+      "text": "Privacy & data",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "profile / Dark",
+      "action": "Action / Local AI",
+      "text": "Local AI",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "profile / Dark",
+      "action": "Action / Accessibility",
+      "text": "Accessibility",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "profile / Dark",
+      "action": "Action / Help",
+      "text": "Help",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "profile / Dark",
+      "action": "Action / Appearance",
+      "text": "Appearance",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "profile / Dark",
+      "action": "Action / Voice & wake word",
+      "text": "Voice & wake word",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "connections / Dark",
+      "action": "Action / Simulate connection",
+      "text": "Simulate connection",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "connections / Dark",
+      "action": "Action / Missing scope",
+      "text": "Missing scope",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "appearance / Dark",
+      "action": "Action / Back to profile",
+      "text": "Back to profile",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "wake-settings / Dark",
+      "action": "Action / Try push-to-talk",
+      "text": "Try push-to-talk",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "wake-settings / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "permission-missing / Dark",
+      "action": "Action / Manage access",
+      "text": "Manage access",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "permission-missing / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "disconnect / Dark",
+      "action": "Action / Disconnect · simulated",
+      "text": "Disconnect · simulated",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "disconnect / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "privacy / Dark",
+      "action": "Action / Conversation controls",
+      "text": "Conversation controls",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "privacy / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "conversation-controls / Dark",
+      "action": "Action / Review deletion",
+      "text": "Review deletion",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "conversation-controls / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "accessibility / Dark",
+      "action": "Action / Back to profile",
+      "text": "Back to profile",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "help / Dark",
+      "action": "Action / Try a request",
+      "text": "Try a request",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "help / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "about / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "voice-settings / Dark",
+      "action": "Action / Preview simulated speech",
+      "text": "Preview simulated speech",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "voice-settings / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "notification-settings / Dark",
+      "action": "Action / Review permission",
+      "text": "Review permission",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "notification-settings / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "profile / Light",
+      "action": "Action / Memory",
+      "text": "Memory",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "profile / Light",
+      "action": "Action / Connected accounts",
+      "text": "Connected accounts",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "profile / Light",
+      "action": "Action / Privacy & data",
+      "text": "Privacy & data",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "profile / Light",
+      "action": "Action / Local AI",
+      "text": "Local AI",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "profile / Light",
+      "action": "Action / Accessibility",
+      "text": "Accessibility",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "profile / Light",
+      "action": "Action / Help",
+      "text": "Help",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "profile / Light",
+      "action": "Action / Appearance",
+      "text": "Appearance",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "profile / Light",
+      "action": "Action / Voice & wake word",
+      "text": "Voice & wake word",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "connections / Light",
+      "action": "Action / Simulate connection",
+      "text": "Simulate connection",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "connections / Light",
+      "action": "Action / Missing scope",
+      "text": "Missing scope",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "appearance / Light",
+      "action": "Action / Back to profile",
+      "text": "Back to profile",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "wake-settings / Light",
+      "action": "Action / Try push-to-talk",
+      "text": "Try push-to-talk",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "wake-settings / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "permission-missing / Light",
+      "action": "Action / Manage access",
+      "text": "Manage access",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "permission-missing / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "disconnect / Light",
+      "action": "Action / Disconnect · simulated",
+      "text": "Disconnect · simulated",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "disconnect / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "privacy / Light",
+      "action": "Action / Conversation controls",
+      "text": "Conversation controls",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "privacy / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "conversation-controls / Light",
+      "action": "Action / Review deletion",
+      "text": "Review deletion",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "conversation-controls / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "accessibility / Light",
+      "action": "Action / Back to profile",
+      "text": "Back to profile",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "help / Light",
+      "action": "Action / Try a request",
+      "text": "Try a request",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "help / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "about / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "voice-settings / Light",
+      "action": "Action / Preview simulated speech",
+      "text": "Preview simulated speech",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "voice-settings / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "notification-settings / Light",
+      "action": "Action / Review permission",
+      "text": "Review permission",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "notification-settings / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "offline / Dark",
+      "action": "Action / Saved preferences",
+      "text": "Saved preferences",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "offline / Dark",
+      "action": "Action / Restore connection",
+      "text": "Restore connection",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "offline / Dark",
+      "action": "Action / Create a local reminder",
+      "text": "Create a local reminder",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "offline / Dark",
+      "action": "Action / Keep writing a draft",
+      "text": "Keep writing a draft",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "model-status / Dark",
+      "action": "Action / Offline capabilities",
+      "text": "Offline capabilities",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "model-status / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "model-failure / Dark",
+      "action": "Action / Manage tasks",
+      "text": "Manage tasks",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "model-failure / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "model-progress / Dark",
+      "action": "Action / Simulate completion",
+      "text": "Simulate completion",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "model-progress / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "storage / Dark",
+      "action": "Action / Data controls",
+      "text": "Data controls",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "storage / Dark",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "offline / Light",
+      "action": "Action / Saved preferences",
+      "text": "Saved preferences",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "offline / Light",
+      "action": "Action / Restore connection",
+      "text": "Restore connection",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "offline / Light",
+      "action": "Action / Create a local reminder",
+      "text": "Create a local reminder",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "offline / Light",
+      "action": "Action / Keep writing a draft",
+      "text": "Keep writing a draft",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "model-status / Light",
+      "action": "Action / Offline capabilities",
+      "text": "Offline capabilities",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "model-status / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "model-failure / Light",
+      "action": "Action / Manage tasks",
+      "text": "Manage tasks",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "model-failure / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "model-progress / Light",
+      "action": "Action / Simulate completion",
+      "text": "Simulate completion",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "model-progress / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "storage / Light",
+      "action": "Action / Data controls",
+      "text": "Data controls",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "storage / Light",
+      "action": "Action / Back home",
+      "text": "Back home",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "bilingual / Dark",
+      "action": "Action / اعمل خطة",
+      "text": "اعمل خطة",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "bilingual / Dark",
+      "action": "Action / English conversation",
+      "text": "English conversation",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "bilingual / Light",
+      "action": "Action / اعمل خطة",
+      "text": "اعمل خطة",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "bilingual / Light",
+      "action": "Action / English conversation",
+      "text": "English conversation",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-am / Dark",
+      "action": "Action / Upcoming",
+      "text": "Upcoming",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-am / Dark",
+      "action": "Action / Completed",
+      "text": "Completed",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-am / Dark",
+      "action": "Action / Complete first task",
+      "text": "Complete first task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-am / Dark",
+      "action": "Action / Add task",
+      "text": "Add task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-arabizi / Dark",
+      "action": "Action / Upcoming",
+      "text": "Upcoming",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-arabizi / Dark",
+      "action": "Action / Completed",
+      "text": "Completed",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-arabizi / Dark",
+      "action": "Action / Complete first task",
+      "text": "Complete first task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-arabizi / Dark",
+      "action": "Action / Add task",
+      "text": "Add task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-review-original / Dark",
+      "action": "Action / Confirm & send",
+      "text": "Confirm & send",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-review-original / Dark",
+      "action": "Action / Cancel",
+      "text": "Cancel",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "home-ar / Arabic RTL",
+      "action": "Action / اكتب طلبك",
+      "text": "اكتب طلبك",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "home-ar / Arabic RTL",
+      "action": "Action / خطة مذاكرة",
+      "text": "خطة مذاكرة",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "voice-ar / Arabic RTL",
+      "action": "Action / خلصت كلام",
+      "text": "خلصت كلام",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "voice-ar / Arabic RTL",
+      "action": "Action / استخدم الكتابة",
+      "text": "استخدم الكتابة",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "transcript-ar / Arabic RTL",
+      "action": "Action / أيوه، كمّل",
+      "text": "أيوه، كمّل",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "transcript-ar / Arabic RTL",
+      "action": "Action / عدّل النص",
+      "text": "عدّل النص",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "clarify-ar / Arabic RTL",
+      "action": "Action / ٧ الصبح",
+      "text": "٧ الصبح",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "clarify-ar / Arabic RTL",
+      "action": "Action / ٧ بالليل",
+      "text": "٧ بالليل",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "review-am-ar / Arabic RTL",
+      "action": "Action / أكد التذكير",
+      "text": "أكد التذكير",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "review-am-ar / Arabic RTL",
+      "action": "Action / غيّر الوقت",
+      "text": "غيّر الوقت",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "review-pm-ar / Arabic RTL",
+      "action": "Action / أكد التذكير",
+      "text": "أكد التذكير",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "review-pm-ar / Arabic RTL",
+      "action": "Action / غيّر الوقت",
+      "text": "غيّر الوقت",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-ar / Arabic RTL",
+      "action": "Action / عدّل التفضيل",
+      "text": "عدّل التفضيل",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "memory-ar / Arabic RTL",
+      "action": "Action / احذف التفضيل",
+      "text": "احذف التفضيل",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "offline-ar / Arabic RTL",
+      "action": "Action / تذكير جديد",
+      "text": "تذكير جديد",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "offline-ar / Arabic RTL",
+      "action": "Action / ارجع للرئيسية",
+      "text": "ارجع للرئيسية",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-ar / Arabic RTL",
+      "action": "Action / كمّل المهمة",
+      "text": "كمّل المهمة",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-ar / Arabic RTL",
+      "action": "Action / أضف مهمة",
+      "text": "أضف مهمة",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-ar / Arabic RTL",
+      "action": "Action / تفاصيل الجلسة",
+      "text": "تفاصيل الجلسة",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "calendar-ar / Arabic RTL",
+      "action": "Action / خطة مذاكرة",
+      "text": "خطة مذاكرة",
+      "h": 20,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-am / Light",
+      "action": "Action / Upcoming",
+      "text": "Upcoming",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-am / Light",
+      "action": "Action / Completed",
+      "text": "Completed",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-am / Light",
+      "action": "Action / Complete first task",
+      "text": "Complete first task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-am / Light",
+      "action": "Action / Add task",
+      "text": "Add task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-arabizi / Light",
+      "action": "Action / Upcoming",
+      "text": "Upcoming",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-arabizi / Light",
+      "action": "Action / Completed",
+      "text": "Completed",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-arabizi / Light",
+      "action": "Action / Complete first task",
+      "text": "Complete first task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "tasks-arabizi / Light",
+      "action": "Action / Add task",
+      "text": "Add task",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-review-original / Light",
+      "action": "Action / Confirm & send",
+      "text": "Confirm & send",
+      "h": 19,
+      "parentH": 56
+    },
+    {
+      "screen": "email-review-original / Light",
+      "action": "Action / Cancel",
+      "text": "Cancel",
+      "h": 19,
+      "parentH": 56
+    }
+  ],
+  "smallActions": [],
+  "samples": [
+    {
+      "name": "home-dark",
+      "id": "4:45",
+      "fonts": [
+        "Inter"
+      ]
+    },
+    {
+      "name": "home-light",
+      "id": "5:2891",
+      "fonts": [
+        "Inter"
+      ]
+    },
+    {
+      "name": "voice",
+      "id": "4:125",
+      "fonts": [
+        "Inter",
+        "Alexandria"
+      ]
+    },
+    {
+      "name": "tasks",
+      "id": "4:465",
+      "fonts": [
+        "Inter"
+      ]
+    },
+    {
+      "name": "calendar",
+      "id": "4:999",
+      "fonts": [
+        "Inter"
+      ]
+    },
+    {
+      "name": "review",
+      "id": "4:349",
+      "fonts": [
+        "Inter"
+      ]
+    },
+    {
+      "name": "home-arabic",
+      "id": "5:2305",
+      "fonts": [
+        "Inter",
+        "Alexandria"
+      ]
+    }
+  ]
+}

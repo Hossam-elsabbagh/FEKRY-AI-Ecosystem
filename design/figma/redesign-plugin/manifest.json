@@ -1,0 +1,16 @@
+{
+  "name": "FEKRY \u2014 Orb & blue redesign",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  },
+  "id": "fekry-orb-blue-redesign-local",
+  "ui": "cosmic-ui.html"
+}
