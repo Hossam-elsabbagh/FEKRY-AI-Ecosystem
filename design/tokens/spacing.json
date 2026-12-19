@@ -1,0 +1,34 @@
+{
+  "unit": 4,
+  "space": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48
+  ],
+  "radii": [
+    12,
+    20,
+    28,
+    999
+  ],
+  "touchTarget": 48,
+  "frame": [
+    393,
+    852
+  ],
+  "widthChecks": [
+    360,
+    412
+  ],
+  "grid": {
+    "columns": 4,
+    "margin": 24,
+    "gutter": 16
+  },
+  "statusInset": 32,
+  "navigationInset": 24
+}

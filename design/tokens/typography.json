@@ -1,0 +1,14 @@
+{
+  "english": "Inter",
+  "arabic": "IBM Plex Sans Arabic",
+  "fallback": "Arial",
+  "sizes": {
+    "display": 32,
+    "title": 24,
+    "heading": 18,
+    "body": 16,
+    "label": 14,
+    "caption": 12
+  },
+  "bodyLineHeight": 1.55
+}

@@ -1,0 +1,1412 @@
+{
+  "source": "Native Figma exports",
+  "fileKey": "7AEjmVOiTict31pxhtn2v6",
+  "avatar": "design/brand/cosmic-crystal.png (existing artwork)",
+  "icons": "design/icons (existing SVG assets)",
+  "reference": "User-supplied Cosmic Crystal screenshots and 12-second MP4",
+  "newRasterArtGenerated": false,
+  "screens": [
+    {
+      "id": "4:2065",
+      "name": "welcome / Dark",
+      "file": "welcome-dark.png"
+    },
+    {
+      "id": "4:2128",
+      "name": "meet / Dark",
+      "file": "meet-dark.png"
+    },
+    {
+      "id": "4:2189",
+      "name": "language / Dark",
+      "file": "language-dark.png"
+    },
+    {
+      "id": "4:2234",
+      "name": "privacy-intro / Dark",
+      "file": "privacy-intro-dark.png"
+    },
+    {
+      "id": "4:2320",
+      "name": "model-setup / Dark",
+      "file": "model-setup-dark.png"
+    },
+    {
+      "id": "4:2368",
+      "name": "mic-permission / Dark",
+      "file": "mic-permission-dark.png"
+    },
+    {
+      "id": "4:2413",
+      "name": "notification-permission / Dark",
+      "file": "notification-permission-dark.png"
+    },
+    {
+      "id": "4:2458",
+      "name": "notification-denied / Dark",
+      "file": "notification-denied-dark.png"
+    },
+    {
+      "id": "4:2503",
+      "name": "google-optional / Dark",
+      "file": "google-optional-dark.png"
+    },
+    {
+      "id": "4:2548",
+      "name": "preferences / Dark",
+      "file": "preferences-dark.png"
+    },
+    {
+      "id": "4:2594",
+      "name": "onboarding-done / Dark",
+      "file": "onboarding-done-dark.png"
+    },
+    {
+      "id": "4:5810",
+      "name": "splash / Dark",
+      "file": "splash-dark.png"
+    },
+    {
+      "id": "5:4911",
+      "name": "welcome / Light",
+      "file": "welcome-light.png"
+    },
+    {
+      "id": "5:4974",
+      "name": "meet / Light",
+      "file": "meet-light.png"
+    },
+    {
+      "id": "5:5035",
+      "name": "language / Light",
+      "file": "language-light.png"
+    },
+    {
+      "id": "5:5080",
+      "name": "privacy-intro / Light",
+      "file": "privacy-intro-light.png"
+    },
+    {
+      "id": "5:5166",
+      "name": "model-setup / Light",
+      "file": "model-setup-light.png"
+    },
+    {
+      "id": "5:5214",
+      "name": "mic-permission / Light",
+      "file": "mic-permission-light.png"
+    },
+    {
+      "id": "5:5259",
+      "name": "notification-permission / Light",
+      "file": "notification-permission-light.png"
+    },
+    {
+      "id": "5:5304",
+      "name": "notification-denied / Light",
+      "file": "notification-denied-light.png"
+    },
+    {
+      "id": "5:5349",
+      "name": "google-optional / Light",
+      "file": "google-optional-light.png"
+    },
+    {
+      "id": "5:5394",
+      "name": "preferences / Light",
+      "file": "preferences-light.png"
+    },
+    {
+      "id": "5:5440",
+      "name": "onboarding-done / Light",
+      "file": "onboarding-done-light.png"
+    },
+    {
+      "id": "9:5531",
+      "name": "splash / Light",
+      "file": "splash-light.png"
+    },
+    {
+      "id": "4:125",
+      "name": "voice / Dark",
+      "file": "voice-dark.png"
+    },
+    {
+      "id": "4:209",
+      "name": "transcript / Dark",
+      "file": "transcript-dark.png"
+    },
+    {
+      "id": "4:254",
+      "name": "clarify / Dark",
+      "file": "clarify-dark.png"
+    },
+    {
+      "id": "4:1631",
+      "name": "arabizi / Dark",
+      "file": "arabizi-dark.png"
+    },
+    {
+      "id": "4:2815",
+      "name": "media / Dark",
+      "file": "media-dark.png"
+    },
+    {
+      "id": "4:2860",
+      "name": "spotify / Dark",
+      "file": "spotify-dark.png"
+    },
+    {
+      "id": "4:2905",
+      "name": "youtube / Dark",
+      "file": "youtube-dark.png"
+    },
+    {
+      "id": "4:2953",
+      "name": "media-handoff / Dark",
+      "file": "media-handoff-dark.png"
+    },
+    {
+      "id": "4:2996",
+      "name": "text / Dark",
+      "file": "text-dark.png"
+    },
+    {
+      "id": "4:3044",
+      "name": "no-speech / Dark",
+      "file": "no-speech-dark.png"
+    },
+    {
+      "id": "4:3089",
+      "name": "mic-denied / Dark",
+      "file": "mic-denied-dark.png"
+    },
+    {
+      "id": "4:3179",
+      "name": "history-search / Dark",
+      "file": "history-search-dark.png"
+    },
+    {
+      "id": "4:3224",
+      "name": "history-delete / Dark",
+      "file": "history-delete-dark.png"
+    },
+    {
+      "id": "4:3269",
+      "name": "history-empty / Dark",
+      "file": "history-empty-dark.png"
+    },
+    {
+      "id": "4:3314",
+      "name": "unsupported / Dark",
+      "file": "unsupported-dark.png"
+    },
+    {
+      "id": "4:3359",
+      "name": "speaking / Dark",
+      "file": "speaking-dark.png"
+    },
+    {
+      "id": "4:3404",
+      "name": "processing / Dark",
+      "file": "processing-dark.png"
+    },
+    {
+      "id": "4:3449",
+      "name": "media-failure / Dark",
+      "file": "media-failure-dark.png"
+    },
+    {
+      "id": "5:2971",
+      "name": "voice / Light",
+      "file": "voice-light.png"
+    },
+    {
+      "id": "5:3055",
+      "name": "transcript / Light",
+      "file": "transcript-light.png"
+    },
+    {
+      "id": "5:3100",
+      "name": "clarify / Light",
+      "file": "clarify-light.png"
+    },
+    {
+      "id": "5:4477",
+      "name": "arabizi / Light",
+      "file": "arabizi-light.png"
+    },
+    {
+      "id": "5:5661",
+      "name": "media / Light",
+      "file": "media-light.png"
+    },
+    {
+      "id": "5:5706",
+      "name": "spotify / Light",
+      "file": "spotify-light.png"
+    },
+    {
+      "id": "5:5751",
+      "name": "youtube / Light",
+      "file": "youtube-light.png"
+    },
+    {
+      "id": "5:5799",
+      "name": "media-handoff / Light",
+      "file": "media-handoff-light.png"
+    },
+    {
+      "id": "5:5842",
+      "name": "text / Light",
+      "file": "text-light.png"
+    },
+    {
+      "id": "5:5890",
+      "name": "no-speech / Light",
+      "file": "no-speech-light.png"
+    },
+    {
+      "id": "5:5935",
+      "name": "mic-denied / Light",
+      "file": "mic-denied-light.png"
+    },
+    {
+      "id": "5:6025",
+      "name": "history-search / Light",
+      "file": "history-search-light.png"
+    },
+    {
+      "id": "5:6070",
+      "name": "history-delete / Light",
+      "file": "history-delete-light.png"
+    },
+    {
+      "id": "5:6115",
+      "name": "history-empty / Light",
+      "file": "history-empty-light.png"
+    },
+    {
+      "id": "5:6160",
+      "name": "unsupported / Light",
+      "file": "unsupported-light.png"
+    },
+    {
+      "id": "5:6205",
+      "name": "speaking / Light",
+      "file": "speaking-light.png"
+    },
+    {
+      "id": "5:6250",
+      "name": "processing / Light",
+      "file": "processing-light.png"
+    },
+    {
+      "id": "5:6295",
+      "name": "media-failure / Light",
+      "file": "media-failure-light.png"
+    },
+    {
+      "id": "4:299",
+      "name": "review-am / Dark",
+      "file": "review-am-dark.png"
+    },
+    {
+      "id": "4:349",
+      "name": "review-pm / Dark",
+      "file": "review-pm-dark.png"
+    },
+    {
+      "id": "4:885",
+      "name": "study-review / Dark",
+      "file": "study-review-dark.png"
+    },
+    {
+      "id": "4:1251",
+      "name": "email-review / Dark",
+      "file": "email-review-dark.png"
+    },
+    {
+      "id": "4:1414",
+      "name": "multi / Dark",
+      "file": "multi-dark.png"
+    },
+    {
+      "id": "4:1468",
+      "name": "multi-review / Dark",
+      "file": "multi-review-dark.png"
+    },
+    {
+      "id": "4:1519",
+      "name": "partial / Dark",
+      "file": "partial-dark.png"
+    },
+    {
+      "id": "4:1570",
+      "name": "multi-success / Dark",
+      "file": "multi-success-dark.png"
+    },
+    {
+      "id": "4:1677",
+      "name": "arabizi-review / Dark",
+      "file": "arabizi-review-dark.png"
+    },
+    {
+      "id": "4:3494",
+      "name": "declined / Dark",
+      "file": "declined-dark.png"
+    },
+    {
+      "id": "4:3539",
+      "name": "executing / Dark",
+      "file": "executing-dark.png"
+    },
+    {
+      "id": "4:3584",
+      "name": "action-edit / Dark",
+      "file": "action-edit-dark.png"
+    },
+    {
+      "id": "4:3629",
+      "name": "action-failure / Dark",
+      "file": "action-failure-dark.png"
+    },
+    {
+      "id": "5:3145",
+      "name": "review-am / Light",
+      "file": "review-am-light.png"
+    },
+    {
+      "id": "5:3195",
+      "name": "review-pm / Light",
+      "file": "review-pm-light.png"
+    },
+    {
+      "id": "5:3731",
+      "name": "study-review / Light",
+      "file": "study-review-light.png"
+    },
+    {
+      "id": "5:4097",
+      "name": "email-review / Light",
+      "file": "email-review-light.png"
+    },
+    {
+      "id": "5:4260",
+      "name": "multi / Light",
+      "file": "multi-light.png"
+    },
+    {
+      "id": "5:4314",
+      "name": "multi-review / Light",
+      "file": "multi-review-light.png"
+    },
+    {
+      "id": "5:4365",
+      "name": "partial / Light",
+      "file": "partial-light.png"
+    },
+    {
+      "id": "5:4416",
+      "name": "multi-success / Light",
+      "file": "multi-success-light.png"
+    },
+    {
+      "id": "5:4523",
+      "name": "arabizi-review / Light",
+      "file": "arabizi-review-light.png"
+    },
+    {
+      "id": "5:6340",
+      "name": "declined / Light",
+      "file": "declined-light.png"
+    },
+    {
+      "id": "5:6385",
+      "name": "executing / Light",
+      "file": "executing-light.png"
+    },
+    {
+      "id": "5:6430",
+      "name": "action-edit / Light",
+      "file": "action-edit-light.png"
+    },
+    {
+      "id": "5:6475",
+      "name": "action-failure / Light",
+      "file": "action-failure-light.png"
+    },
+    {
+      "id": "4:399",
+      "name": "reminder-success / Dark",
+      "file": "reminder-success-dark.png"
+    },
+    {
+      "id": "4:465",
+      "name": "tasks / Dark",
+      "file": "tasks-dark.png"
+    },
+    {
+      "id": "4:520",
+      "name": "task-create / Dark",
+      "file": "task-create-dark.png"
+    },
+    {
+      "id": "4:571",
+      "name": "task-complete / Dark",
+      "file": "task-complete-dark.png"
+    },
+    {
+      "id": "4:3674",
+      "name": "tasks-upcoming / Dark",
+      "file": "tasks-upcoming-dark.png"
+    },
+    {
+      "id": "4:3719",
+      "name": "task-detail / Dark",
+      "file": "task-detail-dark.png"
+    },
+    {
+      "id": "4:3764",
+      "name": "task-edit / Dark",
+      "file": "task-edit-dark.png"
+    },
+    {
+      "id": "4:3812",
+      "name": "date-time / Dark",
+      "file": "date-time-dark.png"
+    },
+    {
+      "id": "4:3860",
+      "name": "task-empty / Dark",
+      "file": "task-empty-dark.png"
+    },
+    {
+      "id": "4:3905",
+      "name": "reminder-failure / Dark",
+      "file": "reminder-failure-dark.png"
+    },
+    {
+      "id": "4:3950",
+      "name": "notification-example / Dark",
+      "file": "notification-example-dark.png"
+    },
+    {
+      "id": "5:3245",
+      "name": "reminder-success / Light",
+      "file": "reminder-success-light.png"
+    },
+    {
+      "id": "5:3311",
+      "name": "tasks / Light",
+      "file": "tasks-light.png"
+    },
+    {
+      "id": "5:3366",
+      "name": "task-create / Light",
+      "file": "task-create-light.png"
+    },
+    {
+      "id": "5:3417",
+      "name": "task-complete / Light",
+      "file": "task-complete-light.png"
+    },
+    {
+      "id": "5:6520",
+      "name": "tasks-upcoming / Light",
+      "file": "tasks-upcoming-light.png"
+    },
+    {
+      "id": "5:6565",
+      "name": "task-detail / Light",
+      "file": "task-detail-light.png"
+    },
+    {
+      "id": "5:6610",
+      "name": "task-edit / Light",
+      "file": "task-edit-light.png"
+    },
+    {
+      "id": "5:6658",
+      "name": "date-time / Light",
+      "file": "date-time-light.png"
+    },
+    {
+      "id": "5:6706",
+      "name": "task-empty / Light",
+      "file": "task-empty-light.png"
+    },
+    {
+      "id": "5:6751",
+      "name": "reminder-failure / Light",
+      "file": "reminder-failure-light.png"
+    },
+    {
+      "id": "5:6796",
+      "name": "notification-example / Light",
+      "file": "notification-example-light.png"
+    },
+    {
+      "id": "4:999",
+      "name": "calendar / Dark",
+      "file": "calendar-dark.png"
+    },
+    {
+      "id": "4:3995",
+      "name": "calendar-week / Dark",
+      "file": "calendar-week-dark.png"
+    },
+    {
+      "id": "4:4040",
+      "name": "calendar-day / Dark",
+      "file": "calendar-day-dark.png"
+    },
+    {
+      "id": "4:4085",
+      "name": "event-detail / Dark",
+      "file": "event-detail-dark.png"
+    },
+    {
+      "id": "4:4130",
+      "name": "event-create / Dark",
+      "file": "event-create-dark.png"
+    },
+    {
+      "id": "4:4178",
+      "name": "event-edit / Dark",
+      "file": "event-edit-dark.png"
+    },
+    {
+      "id": "4:4226",
+      "name": "event-review / Dark",
+      "file": "event-review-dark.png"
+    },
+    {
+      "id": "4:4271",
+      "name": "calendar-success / Dark",
+      "file": "calendar-success-dark.png"
+    },
+    {
+      "id": "4:4316",
+      "name": "calendar-offline / Dark",
+      "file": "calendar-offline-dark.png"
+    },
+    {
+      "id": "4:4361",
+      "name": "calendar-sync-failure / Dark",
+      "file": "calendar-sync-failure-dark.png"
+    },
+    {
+      "id": "4:4406",
+      "name": "availability / Dark",
+      "file": "availability-dark.png"
+    },
+    {
+      "id": "5:3845",
+      "name": "calendar / Light",
+      "file": "calendar-light.png"
+    },
+    {
+      "id": "5:6841",
+      "name": "calendar-week / Light",
+      "file": "calendar-week-light.png"
+    },
+    {
+      "id": "9:3761",
+      "name": "calendar-day / Light",
+      "file": "calendar-day-light.png"
+    },
+    {
+      "id": "9:3806",
+      "name": "event-detail / Light",
+      "file": "event-detail-light.png"
+    },
+    {
+      "id": "9:3851",
+      "name": "event-create / Light",
+      "file": "event-create-light.png"
+    },
+    {
+      "id": "9:3899",
+      "name": "event-edit / Light",
+      "file": "event-edit-light.png"
+    },
+    {
+      "id": "9:3947",
+      "name": "event-review / Light",
+      "file": "event-review-light.png"
+    },
+    {
+      "id": "9:3992",
+      "name": "calendar-success / Light",
+      "file": "calendar-success-light.png"
+    },
+    {
+      "id": "9:4037",
+      "name": "calendar-offline / Light",
+      "file": "calendar-offline-light.png"
+    },
+    {
+      "id": "9:4082",
+      "name": "calendar-sync-failure / Light",
+      "file": "calendar-sync-failure-light.png"
+    },
+    {
+      "id": "9:4127",
+      "name": "availability / Light",
+      "file": "availability-light.png"
+    },
+    {
+      "id": "4:637",
+      "name": "study-intro / Dark",
+      "file": "study-intro-dark.png"
+    },
+    {
+      "id": "4:680",
+      "name": "study-details / Dark",
+      "file": "study-details-dark.png"
+    },
+    {
+      "id": "4:732",
+      "name": "study-availability / Dark",
+      "file": "study-availability-dark.png"
+    },
+    {
+      "id": "4:780",
+      "name": "study-plan / Dark",
+      "file": "study-plan-dark.png"
+    },
+    {
+      "id": "4:834",
+      "name": "study-revised / Dark",
+      "file": "study-revised-dark.png"
+    },
+    {
+      "id": "4:938",
+      "name": "study-success / Dark",
+      "file": "study-success-dark.png"
+    },
+    {
+      "id": "4:4451",
+      "name": "study-conflict / Dark",
+      "file": "study-conflict-dark.png"
+    },
+    {
+      "id": "4:4496",
+      "name": "study-session / Dark",
+      "file": "study-session-dark.png"
+    },
+    {
+      "id": "4:4541",
+      "name": "study-reminders / Dark",
+      "file": "study-reminders-dark.png"
+    },
+    {
+      "id": "5:3483",
+      "name": "study-intro / Light",
+      "file": "study-intro-light.png"
+    },
+    {
+      "id": "5:3526",
+      "name": "study-details / Light",
+      "file": "study-details-light.png"
+    },
+    {
+      "id": "5:3578",
+      "name": "study-availability / Light",
+      "file": "study-availability-light.png"
+    },
+    {
+      "id": "5:3626",
+      "name": "study-plan / Light",
+      "file": "study-plan-light.png"
+    },
+    {
+      "id": "5:3680",
+      "name": "study-revised / Light",
+      "file": "study-revised-light.png"
+    },
+    {
+      "id": "5:3784",
+      "name": "study-success / Light",
+      "file": "study-success-light.png"
+    },
+    {
+      "id": "9:4172",
+      "name": "study-conflict / Light",
+      "file": "study-conflict-light.png"
+    },
+    {
+      "id": "9:4217",
+      "name": "study-session / Light",
+      "file": "study-session-light.png"
+    },
+    {
+      "id": "9:4262",
+      "name": "study-reminders / Light",
+      "file": "study-reminders-light.png"
+    },
+    {
+      "id": "4:1056",
+      "name": "email-intro / Dark",
+      "file": "email-intro-dark.png"
+    },
+    {
+      "id": "4:1099",
+      "name": "email-details / Dark",
+      "file": "email-details-dark.png"
+    },
+    {
+      "id": "4:1150",
+      "name": "email-draft / Dark",
+      "file": "email-draft-dark.png"
+    },
+    {
+      "id": "4:1203",
+      "name": "email-formal / Dark",
+      "file": "email-formal-dark.png"
+    },
+    {
+      "id": "4:1304",
+      "name": "email-sent / Dark",
+      "file": "email-sent-dark.png"
+    },
+    {
+      "id": "4:1369",
+      "name": "email-unknown / Dark",
+      "file": "email-unknown-dark.png"
+    },
+    {
+      "id": "4:4586",
+      "name": "email-edit / Dark",
+      "file": "email-edit-dark.png"
+    },
+    {
+      "id": "4:4634",
+      "name": "email-invalid / Dark",
+      "file": "email-invalid-dark.png"
+    },
+    {
+      "id": "4:4679",
+      "name": "email-failure / Dark",
+      "file": "email-failure-dark.png"
+    },
+    {
+      "id": "4:4724",
+      "name": "email-offline / Dark",
+      "file": "email-offline-dark.png"
+    },
+    {
+      "id": "4:4769",
+      "name": "email-permission / Dark",
+      "file": "email-permission-dark.png"
+    },
+    {
+      "id": "4:4814",
+      "name": "email-sending / Dark",
+      "file": "email-sending-dark.png"
+    },
+    {
+      "id": "5:3902",
+      "name": "email-intro / Light",
+      "file": "email-intro-light.png"
+    },
+    {
+      "id": "5:3945",
+      "name": "email-details / Light",
+      "file": "email-details-light.png"
+    },
+    {
+      "id": "5:3996",
+      "name": "email-draft / Light",
+      "file": "email-draft-light.png"
+    },
+    {
+      "id": "5:4049",
+      "name": "email-formal / Light",
+      "file": "email-formal-light.png"
+    },
+    {
+      "id": "5:4150",
+      "name": "email-sent / Light",
+      "file": "email-sent-light.png"
+    },
+    {
+      "id": "5:4215",
+      "name": "email-unknown / Light",
+      "file": "email-unknown-light.png"
+    },
+    {
+      "id": "9:4307",
+      "name": "email-edit / Light",
+      "file": "email-edit-light.png"
+    },
+    {
+      "id": "9:4355",
+      "name": "email-invalid / Light",
+      "file": "email-invalid-light.png"
+    },
+    {
+      "id": "9:4400",
+      "name": "email-failure / Light",
+      "file": "email-failure-light.png"
+    },
+    {
+      "id": "9:4445",
+      "name": "email-offline / Light",
+      "file": "email-offline-light.png"
+    },
+    {
+      "id": "9:4490",
+      "name": "email-permission / Light",
+      "file": "email-permission-light.png"
+    },
+    {
+      "id": "9:4535",
+      "name": "email-sending / Light",
+      "file": "email-sending-light.png"
+    },
+    {
+      "id": "4:1725",
+      "name": "ocr-select / Dark",
+      "file": "ocr-select-dark.png"
+    },
+    {
+      "id": "4:1771",
+      "name": "ocr-preview / Dark",
+      "file": "ocr-preview-dark.png"
+    },
+    {
+      "id": "4:1819",
+      "name": "ocr-review / Dark",
+      "file": "ocr-review-dark.png"
+    },
+    {
+      "id": "4:4859",
+      "name": "ocr-edit / Dark",
+      "file": "ocr-edit-dark.png"
+    },
+    {
+      "id": "4:4907",
+      "name": "ocr-processing / Dark",
+      "file": "ocr-processing-dark.png"
+    },
+    {
+      "id": "4:4952",
+      "name": "ocr-failure / Dark",
+      "file": "ocr-failure-dark.png"
+    },
+    {
+      "id": "5:4571",
+      "name": "ocr-select / Light",
+      "file": "ocr-select-light.png"
+    },
+    {
+      "id": "5:4617",
+      "name": "ocr-preview / Light",
+      "file": "ocr-preview-light.png"
+    },
+    {
+      "id": "5:4665",
+      "name": "ocr-review / Light",
+      "file": "ocr-review-light.png"
+    },
+    {
+      "id": "9:4580",
+      "name": "ocr-edit / Light",
+      "file": "ocr-edit-light.png"
+    },
+    {
+      "id": "9:4628",
+      "name": "ocr-processing / Light",
+      "file": "ocr-processing-light.png"
+    },
+    {
+      "id": "9:4673",
+      "name": "ocr-failure / Light",
+      "file": "ocr-failure-light.png"
+    },
+    {
+      "id": "4:1922",
+      "name": "memory-consent / Dark",
+      "file": "memory-consent-dark.png"
+    },
+    {
+      "id": "4:1970",
+      "name": "memory / Dark",
+      "file": "memory-dark.png"
+    },
+    {
+      "id": "4:2020",
+      "name": "memory-delete / Dark",
+      "file": "memory-delete-dark.png"
+    },
+    {
+      "id": "4:4997",
+      "name": "memory-edit / Dark",
+      "file": "memory-edit-dark.png"
+    },
+    {
+      "id": "4:5045",
+      "name": "memory-disabled / Dark",
+      "file": "memory-disabled-dark.png"
+    },
+    {
+      "id": "4:5090",
+      "name": "memory-empty / Dark",
+      "file": "memory-empty-dark.png"
+    },
+    {
+      "id": "5:4768",
+      "name": "memory-consent / Light",
+      "file": "memory-consent-light.png"
+    },
+    {
+      "id": "5:4816",
+      "name": "memory / Light",
+      "file": "memory-light.png"
+    },
+    {
+      "id": "5:4866",
+      "name": "memory-delete / Light",
+      "file": "memory-delete-light.png"
+    },
+    {
+      "id": "9:4718",
+      "name": "memory-edit / Light",
+      "file": "memory-edit-light.png"
+    },
+    {
+      "id": "9:4766",
+      "name": "memory-disabled / Light",
+      "file": "memory-disabled-light.png"
+    },
+    {
+      "id": "9:4811",
+      "name": "memory-empty / Light",
+      "file": "memory-empty-light.png"
+    },
+    {
+      "id": "4:2762",
+      "name": "connections / Dark",
+      "file": "connections-dark.png"
+    },
+    {
+      "id": "4:5135",
+      "name": "appearance / Dark",
+      "file": "appearance-dark.png"
+    },
+    {
+      "id": "4:5180",
+      "name": "wake-settings / Dark",
+      "file": "wake-settings-dark.png"
+    },
+    {
+      "id": "4:5225",
+      "name": "permission-missing / Dark",
+      "file": "permission-missing-dark.png"
+    },
+    {
+      "id": "4:5270",
+      "name": "disconnect / Dark",
+      "file": "disconnect-dark.png"
+    },
+    {
+      "id": "4:5315",
+      "name": "privacy / Dark",
+      "file": "privacy-dark.png"
+    },
+    {
+      "id": "4:5360",
+      "name": "conversation-controls / Dark",
+      "file": "conversation-controls-dark.png"
+    },
+    {
+      "id": "4:5405",
+      "name": "accessibility / Dark",
+      "file": "accessibility-dark.png"
+    },
+    {
+      "id": "4:5450",
+      "name": "help / Dark",
+      "file": "help-dark.png"
+    },
+    {
+      "id": "4:5495",
+      "name": "about / Dark",
+      "file": "about-dark.png"
+    },
+    {
+      "id": "4:5540",
+      "name": "voice-settings / Dark",
+      "file": "voice-settings-dark.png"
+    },
+    {
+      "id": "4:5585",
+      "name": "notification-settings / Dark",
+      "file": "notification-settings-dark.png"
+    },
+    {
+      "id": "5:5608",
+      "name": "connections / Light",
+      "file": "connections-light.png"
+    },
+    {
+      "id": "9:4856",
+      "name": "appearance / Light",
+      "file": "appearance-light.png"
+    },
+    {
+      "id": "9:4901",
+      "name": "wake-settings / Light",
+      "file": "wake-settings-light.png"
+    },
+    {
+      "id": "9:4946",
+      "name": "permission-missing / Light",
+      "file": "permission-missing-light.png"
+    },
+    {
+      "id": "9:4991",
+      "name": "disconnect / Light",
+      "file": "disconnect-light.png"
+    },
+    {
+      "id": "9:5036",
+      "name": "privacy / Light",
+      "file": "privacy-light.png"
+    },
+    {
+      "id": "9:5081",
+      "name": "conversation-controls / Light",
+      "file": "conversation-controls-light.png"
+    },
+    {
+      "id": "9:5126",
+      "name": "accessibility / Light",
+      "file": "accessibility-light.png"
+    },
+    {
+      "id": "9:5171",
+      "name": "help / Light",
+      "file": "help-light.png"
+    },
+    {
+      "id": "9:5216",
+      "name": "about / Light",
+      "file": "about-light.png"
+    },
+    {
+      "id": "9:5261",
+      "name": "voice-settings / Light",
+      "file": "voice-settings-light.png"
+    },
+    {
+      "id": "9:5306",
+      "name": "notification-settings / Light",
+      "file": "notification-settings-light.png"
+    },
+    {
+      "id": "4:1867",
+      "name": "offline / Dark",
+      "file": "offline-dark.png"
+    },
+    {
+      "id": "4:5630",
+      "name": "model-status / Dark",
+      "file": "model-status-dark.png"
+    },
+    {
+      "id": "4:5675",
+      "name": "model-failure / Dark",
+      "file": "model-failure-dark.png"
+    },
+    {
+      "id": "4:5720",
+      "name": "model-progress / Dark",
+      "file": "model-progress-dark.png"
+    },
+    {
+      "id": "4:5765",
+      "name": "storage / Dark",
+      "file": "storage-dark.png"
+    },
+    {
+      "id": "5:4713",
+      "name": "offline / Light",
+      "file": "offline-light.png"
+    },
+    {
+      "id": "9:5351",
+      "name": "model-status / Light",
+      "file": "model-status-light.png"
+    },
+    {
+      "id": "9:5396",
+      "name": "model-failure / Light",
+      "file": "model-failure-light.png"
+    },
+    {
+      "id": "9:5441",
+      "name": "model-progress / Light",
+      "file": "model-progress-light.png"
+    },
+    {
+      "id": "9:5486",
+      "name": "storage / Light",
+      "file": "storage-light.png"
+    },
+    {
+      "id": "4:2277",
+      "name": "privacy-ar / Dark",
+      "file": "privacy-ar-dark.png"
+    },
+    {
+      "id": "4:2655",
+      "name": "bilingual / Dark",
+      "file": "bilingual-dark.png"
+    },
+    {
+      "id": "5:5123",
+      "name": "privacy-ar / Light",
+      "file": "privacy-ar-light.png"
+    },
+    {
+      "id": "5:5501",
+      "name": "bilingual / Light",
+      "file": "bilingual-light.png"
+    },
+    {
+      "id": "5:2020",
+      "name": "reminder-success-am / Dark",
+      "file": "reminder-success-am-dark.png"
+    },
+    {
+      "id": "5:2084",
+      "name": "tasks-am / Dark",
+      "file": "tasks-am-dark.png"
+    },
+    {
+      "id": "5:2136",
+      "name": "reminder-success-arabizi / Dark",
+      "file": "reminder-success-arabizi-dark.png"
+    },
+    {
+      "id": "5:2200",
+      "name": "tasks-arabizi / Dark",
+      "file": "tasks-arabizi-dark.png"
+    },
+    {
+      "id": "5:2252",
+      "name": "email-review-original / Dark",
+      "file": "email-review-original-dark.png"
+    },
+    {
+      "id": "5:2358",
+      "name": "voice-ar / Arabic RTL",
+      "file": "voice-ar-arabic-rtl.png"
+    },
+    {
+      "id": "5:2419",
+      "name": "transcript-ar / Arabic RTL",
+      "file": "transcript-ar-arabic-rtl.png"
+    },
+    {
+      "id": "5:2464",
+      "name": "clarify-ar / Arabic RTL",
+      "file": "clarify-ar-arabic-rtl.png"
+    },
+    {
+      "id": "5:2509",
+      "name": "review-am-ar / Arabic RTL",
+      "file": "review-am-ar-arabic-rtl.png"
+    },
+    {
+      "id": "5:2557",
+      "name": "review-pm-ar / Arabic RTL",
+      "file": "review-pm-ar-arabic-rtl.png"
+    },
+    {
+      "id": "5:2605",
+      "name": "text-ar / Arabic RTL",
+      "file": "text-ar-arabic-rtl.png"
+    },
+    {
+      "id": "5:2651",
+      "name": "study-intro-ar / Arabic RTL",
+      "file": "study-intro-ar-arabic-rtl.png"
+    },
+    {
+      "id": "5:2694",
+      "name": "memory-ar / Arabic RTL",
+      "file": "memory-ar-arabic-rtl.png"
+    },
+    {
+      "id": "5:2742",
+      "name": "offline-ar / Arabic RTL",
+      "file": "offline-ar-arabic-rtl.png"
+    },
+    {
+      "id": "5:2793",
+      "name": "tasks-ar / Arabic RTL",
+      "file": "tasks-ar-arabic-rtl.png"
+    },
+    {
+      "id": "5:2841",
+      "name": "calendar-ar / Arabic RTL",
+      "file": "calendar-ar-arabic-rtl.png"
+    },
+    {
+      "id": "9:7974",
+      "name": "reminder-success-am / Light",
+      "file": "reminder-success-am-light.png"
+    },
+    {
+      "id": "9:8038",
+      "name": "tasks-am / Light",
+      "file": "tasks-am-light.png"
+    },
+    {
+      "id": "9:8090",
+      "name": "reminder-success-arabizi / Light",
+      "file": "reminder-success-arabizi-light.png"
+    },
+    {
+      "id": "9:8154",
+      "name": "tasks-arabizi / Light",
+      "file": "tasks-arabizi-light.png"
+    },
+    {
+      "id": "9:8206",
+      "name": "email-review-original / Light",
+      "file": "email-review-original-light.png"
+    },
+    {
+      "id": "4:45",
+      "name": "home / Dark",
+      "file": "home-dark.png"
+    },
+    {
+      "id": "58:4118",
+      "name": "chats / Dark",
+      "file": "chats-dark.png"
+    },
+    {
+      "id": "58:4189",
+      "name": "main-avatar / Dark",
+      "file": "main-avatar-dark.png"
+    },
+    {
+      "id": "4:3134",
+      "name": "history / Dark",
+      "file": "history-dark.png"
+    },
+    {
+      "id": "4:2705",
+      "name": "profile / Dark",
+      "file": "profile-dark.png"
+    },
+    {
+      "id": "5:2891",
+      "name": "home / Light",
+      "file": "home-light.png"
+    },
+    {
+      "id": "58:4260",
+      "name": "chats / Light",
+      "file": "chats-light.png"
+    },
+    {
+      "id": "58:4331",
+      "name": "main-avatar / Light",
+      "file": "main-avatar-light.png"
+    },
+    {
+      "id": "5:5980",
+      "name": "history / Light",
+      "file": "history-light.png"
+    },
+    {
+      "id": "5:5551",
+      "name": "profile / Light",
+      "file": "profile-light.png"
+    },
+    {
+      "id": "5:2305",
+      "name": "home / RTL",
+      "file": "home-rtl.png"
+    },
+    {
+      "id": "58:4402",
+      "name": "chats / RTL",
+      "file": "chats-rtl.png"
+    },
+    {
+      "id": "58:4458",
+      "name": "main-avatar / RTL",
+      "file": "main-avatar-rtl.png"
+    },
+    {
+      "id": "58:4514",
+      "name": "history / RTL",
+      "file": "history-rtl.png"
+    },
+    {
+      "id": "58:4570",
+      "name": "profile / RTL",
+      "file": "profile-rtl.png"
+    }
+  ],
+  "fullContent": [
+    {
+      "id": "4:125",
+      "file": "full-content/voice-dark.png",
+      "height": 1860
+    },
+    {
+      "id": "5:2971",
+      "file": "full-content/voice-light.png",
+      "height": 1860
+    },
+    {
+      "id": "4:999",
+      "file": "full-content/calendar-dark.png",
+      "height": 2088
+    },
+    {
+      "id": "5:3845",
+      "file": "full-content/calendar-light.png",
+      "height": 2088
+    },
+    {
+      "id": "4:45",
+      "file": "full-content/home-dark.png",
+      "height": 1928
+    },
+    {
+      "id": "4:2705",
+      "file": "full-content/profile-dark.png",
+      "height": 2148
+    },
+    {
+      "id": "5:2891",
+      "file": "full-content/home-light.png",
+      "height": 1928
+    },
+    {
+      "id": "5:5551",
+      "file": "full-content/profile-light.png",
+      "height": 2148
+    },
+    {
+      "id": "5:2305",
+      "file": "full-content/home-rtl.png",
+      "height": 1928
+    },
+    {
+      "id": "58:4570",
+      "file": "full-content/profile-rtl.png",
+      "height": 2148
+    }
+  ]
+}

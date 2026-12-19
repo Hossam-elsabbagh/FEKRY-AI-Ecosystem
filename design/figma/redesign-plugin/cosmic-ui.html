@@ -1,0 +1,18 @@
+<body style="background:#080d22;color:#dbfaff;font:14px system-ui;padding:22px">
+<h2>Cosmic Crystal · Five destinations</h2><p id="status">Building the native Figma screens…</p><pre id="report"></pre>
+<button id="preview" disabled>Export primary previews</button> <button id="all" disabled>Export all app screens</button><p id="download"></p><div id="roots"></div>
+<script>
+let files=[],mode='preview';const status=document.querySelector('#status');
+document.querySelector('#preview').onclick=()=>parent.postMessage({pluginMessage:{type:'export',mode:'preview'}},'*');
+document.querySelector('#all').onclick=()=>parent.postMessage({pluginMessage:{type:'export',mode:'all'}},'*');
+const table=Array.from({length:256},(_,i)=>{let c=i;for(let j=0;j<8;j++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;return c>>>0;});
+function crc32(b){let c=0xffffffff;for(const v of b)c=table[(c^v)&255]^(c>>>8);return (c^0xffffffff)>>>0;}
+function zip(items){const parts=[],central=[];let offset=0,centralSize=0;for(const f of items){const name=new TextEncoder().encode(f.name),data=f.bytes instanceof Uint8Array?f.bytes:new Uint8Array(f.bytes),crc=crc32(data),h=new Uint8Array(30+name.length),v=new DataView(h.buffer);v.setUint32(0,0x04034b50,true);v.setUint16(4,20,true);v.setUint32(14,crc,true);v.setUint32(18,data.length,true);v.setUint32(22,data.length,true);v.setUint16(26,name.length,true);h.set(name,30);parts.push(h,data);const ch=new Uint8Array(46+name.length),cv=new DataView(ch.buffer);cv.setUint32(0,0x02014b50,true);cv.setUint16(4,20,true);cv.setUint16(6,20,true);cv.setUint32(16,crc,true);cv.setUint32(20,data.length,true);cv.setUint32(24,data.length,true);cv.setUint16(28,name.length,true);cv.setUint32(42,offset,true);ch.set(name,46);central.push(ch);centralSize+=ch.length;offset+=h.length+data.length;}const end=new Uint8Array(22),ev=new DataView(end.buffer);ev.setUint32(0,0x06054b50,true);ev.setUint16(8,items.length,true);ev.setUint16(10,items.length,true);ev.setUint32(12,centralSize,true);ev.setUint32(16,offset,true);return new Blob([...parts,...central,end],{type:'application/zip'});}
+onmessage=e=>{const m=e.data.pluginMessage;if(m.type==='status')status.textContent=m.text;
+if(m.type==='ready'){status.textContent='Native designs ready.';document.querySelector('#report').textContent=JSON.stringify({screens:m.report.screenCount,navTargets:m.report.navTargets,invalidDestinations:m.report.invalidDestinations.length},null,2);document.querySelectorAll('button').forEach(b=>b.disabled=false);for(const r of m.report.roots.filter(r=>r.theme==='Dark')){const b=document.createElement('button');b.textContent=r.route;b.style.cssText='padding:8px;margin:3px';b.onclick=()=>parent.postMessage({pluginMessage:{type:'select',id:r.id}},'*');document.querySelector('#roots').append(b);}}
+if(m.type==='start'){mode=m.mode;files=[{name:'manifest.json',bytes:new TextEncoder().encode(JSON.stringify(m.report,null,2))}];document.querySelector('#download').replaceChildren();status.textContent='Rendering 2× PNGs…';}
+if(m.type==='file'){files.push({name:m.name,bytes:new Uint8Array(m.bytes)});status.textContent='Rendered '+m.progress;}
+if(m.type==='finalreport'){files.push({name:'validation.json',bytes:new TextEncoder().encode(JSON.stringify(m.report,null,2))});}
+if(m.type==='done'){const a=document.createElement('a');a.href=URL.createObjectURL(zip(files));a.download='fekry-cosmic-'+mode+'.zip';a.textContent='Save '+(mode==='all'?'full app image package':'primary screen previews');a.style.color='#54ddeb';document.querySelector('#download').replaceChildren(a);status.textContent='Export ready: '+(files.length-1)+' PNGs at 786 × 1704.';}}
+</script>
+</body>

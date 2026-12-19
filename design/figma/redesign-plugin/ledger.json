@@ -1,0 +1,110 @@
+{
+  "sessionId": "1d50254c-99ac-435a-bdab-8b84fbb14348",
+  "fileKey": "7AEjmVOiTict31pxhtn2v6",
+  "pageId": "0:1",
+  "generatedOrb": "28:4481",
+  "avatar": {
+    "idle": "3:2",
+    "greeting": "3:19",
+    "listening": "3:36",
+    "wake-word": "3:53",
+    "processing": "3:70",
+    "planning": "3:87",
+    "clarification": "3:104",
+    "speaking": "3:121",
+    "confirmation": "3:138",
+    "executing": "3:155",
+    "success": "3:172",
+    "partial-success": "3:189",
+    "error": "3:206",
+    "offline": "3:223",
+    "microphone-disabled": "3:240",
+    "sleeping": "3:257"
+  },
+  "vars": {
+    "dark": {
+      "background": "VariableID:2:9",
+      "surface": "VariableID:2:11",
+      "elevated": "VariableID:2:13",
+      "accent": "VariableID:2:15",
+      "secondary": "VariableID:2:17",
+      "text": "VariableID:2:19",
+      "muted": "VariableID:2:21",
+      "success": "VariableID:2:23",
+      "warning": "VariableID:2:25",
+      "error": "VariableID:2:27"
+    },
+    "light": {
+      "background": "VariableID:2:30",
+      "surface": "VariableID:2:32",
+      "elevated": "VariableID:2:34",
+      "accent": "VariableID:2:36",
+      "secondary": "VariableID:2:38",
+      "text": "VariableID:2:40",
+      "muted": "VariableID:2:42",
+      "success": "VariableID:2:44",
+      "warning": "VariableID:2:46",
+      "error": "VariableID:2:48"
+    },
+    "space": {
+      "4": "VariableID:2:50",
+      "8": "VariableID:2:51",
+      "12": "VariableID:2:52",
+      "16": "VariableID:2:53",
+      "24": "VariableID:2:54",
+      "32": "VariableID:2:55",
+      "48": "VariableID:2:56"
+    },
+    "radius": {
+      "12": "VariableID:2:57",
+      "16": "VariableID:2:58",
+      "20": "VariableID:2:59",
+      "28": "VariableID:2:60"
+    }
+  },
+  "collections": {
+    "primitives": "VariableCollectionId:2:6",
+    "dark": "VariableCollectionId:2:7",
+    "light": "VariableCollectionId:2:28",
+    "metrics": "VariableCollectionId:2:49"
+  },
+  "status": "applied; final binding verification and asset export pending",
+  "direction": "Miss Minutes / TVA",
+  "palette": {
+    "dark": {
+      "background": "#211A15",
+      "surface": "#30251C",
+      "elevated": "#423225",
+      "accent": "#FFA45B",
+      "secondary": "#E6C578",
+      "text": "#FFF2D9",
+      "muted": "#D1BDA1",
+      "success": "#B9C98D",
+      "warning": "#F5CF75",
+      "error": "#FFA696"
+    },
+    "light": {
+      "background": "#F4E9D5",
+      "surface": "#FFF8EA",
+      "elevated": "#E8D9BE",
+      "accent": "#963E12",
+      "secondary": "#68501B",
+      "text": "#2B2118",
+      "muted": "#65523E",
+      "success": "#3F5A25",
+      "warning": "#76520B",
+      "error": "#A33125"
+    }
+  },
+  "generatedMissMinutes": "30:4481",
+  "observedFirstPass": {
+    "avatarStates": 16,
+    "avatarInstances": 26,
+    "screenFrames": 263,
+    "reactionsBefore": 2388,
+    "reactionsAfter": 2388,
+    "reactionChanges": 0,
+    "flowStarts": 12,
+    "pages": 1
+  }
+}
