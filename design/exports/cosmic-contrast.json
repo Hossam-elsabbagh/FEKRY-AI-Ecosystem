@@ -1,0 +1,254 @@
+[
+  {
+    "theme": "dark",
+    "fg": "text",
+    "bg": "background",
+    "ratio": 17.53
+  },
+  {
+    "theme": "dark",
+    "fg": "text",
+    "bg": "surface",
+    "ratio": 15.64
+  },
+  {
+    "theme": "dark",
+    "fg": "text",
+    "bg": "elevated",
+    "ratio": 11.86
+  },
+  {
+    "theme": "dark",
+    "fg": "muted",
+    "bg": "background",
+    "ratio": 10.36
+  },
+  {
+    "theme": "dark",
+    "fg": "muted",
+    "bg": "surface",
+    "ratio": 9.24
+  },
+  {
+    "theme": "dark",
+    "fg": "muted",
+    "bg": "elevated",
+    "ratio": 7.01
+  },
+  {
+    "theme": "dark",
+    "fg": "accent",
+    "bg": "background",
+    "ratio": 7.35
+  },
+  {
+    "theme": "dark",
+    "fg": "accent",
+    "bg": "surface",
+    "ratio": 6.56
+  },
+  {
+    "theme": "dark",
+    "fg": "accent",
+    "bg": "elevated",
+    "ratio": 4.97
+  },
+  {
+    "theme": "dark",
+    "fg": "secondary",
+    "bg": "background",
+    "ratio": 11.84
+  },
+  {
+    "theme": "dark",
+    "fg": "secondary",
+    "bg": "surface",
+    "ratio": 10.56
+  },
+  {
+    "theme": "dark",
+    "fg": "secondary",
+    "bg": "elevated",
+    "ratio": 8.01
+  },
+  {
+    "theme": "dark",
+    "fg": "success",
+    "bg": "background",
+    "ratio": 12.56
+  },
+  {
+    "theme": "dark",
+    "fg": "success",
+    "bg": "surface",
+    "ratio": 11.2
+  },
+  {
+    "theme": "dark",
+    "fg": "success",
+    "bg": "elevated",
+    "ratio": 8.49
+  },
+  {
+    "theme": "dark",
+    "fg": "warning",
+    "bg": "background",
+    "ratio": 13.29
+  },
+  {
+    "theme": "dark",
+    "fg": "warning",
+    "bg": "surface",
+    "ratio": 11.86
+  },
+  {
+    "theme": "dark",
+    "fg": "warning",
+    "bg": "elevated",
+    "ratio": 8.99
+  },
+  {
+    "theme": "dark",
+    "fg": "error",
+    "bg": "background",
+    "ratio": 9.95
+  },
+  {
+    "theme": "dark",
+    "fg": "error",
+    "bg": "surface",
+    "ratio": 8.88
+  },
+  {
+    "theme": "dark",
+    "fg": "error",
+    "bg": "elevated",
+    "ratio": 6.73
+  },
+  {
+    "theme": "light",
+    "fg": "text",
+    "bg": "background",
+    "ratio": 15.85
+  },
+  {
+    "theme": "light",
+    "fg": "text",
+    "bg": "surface",
+    "ratio": 17.54
+  },
+  {
+    "theme": "light",
+    "fg": "text",
+    "bg": "elevated",
+    "ratio": 14.19
+  },
+  {
+    "theme": "light",
+    "fg": "muted",
+    "bg": "background",
+    "ratio": 5.62
+  },
+  {
+    "theme": "light",
+    "fg": "muted",
+    "bg": "surface",
+    "ratio": 6.22
+  },
+  {
+    "theme": "light",
+    "fg": "muted",
+    "bg": "elevated",
+    "ratio": 5.03
+  },
+  {
+    "theme": "light",
+    "fg": "accent",
+    "bg": "background",
+    "ratio": 5.68
+  },
+  {
+    "theme": "light",
+    "fg": "accent",
+    "bg": "surface",
+    "ratio": 6.28
+  },
+  {
+    "theme": "light",
+    "fg": "accent",
+    "bg": "elevated",
+    "ratio": 5.08
+  },
+  {
+    "theme": "light",
+    "fg": "secondary",
+    "bg": "background",
+    "ratio": 5.82
+  },
+  {
+    "theme": "light",
+    "fg": "secondary",
+    "bg": "surface",
+    "ratio": 6.44
+  },
+  {
+    "theme": "light",
+    "fg": "secondary",
+    "bg": "elevated",
+    "ratio": 5.21
+  },
+  {
+    "theme": "light",
+    "fg": "success",
+    "bg": "background",
+    "ratio": 5.4
+  },
+  {
+    "theme": "light",
+    "fg": "success",
+    "bg": "surface",
+    "ratio": 5.98
+  },
+  {
+    "theme": "light",
+    "fg": "success",
+    "bg": "elevated",
+    "ratio": 4.84
+  },
+  {
+    "theme": "light",
+    "fg": "warning",
+    "bg": "background",
+    "ratio": 6.11
+  },
+  {
+    "theme": "light",
+    "fg": "warning",
+    "bg": "surface",
+    "ratio": 6.77
+  },
+  {
+    "theme": "light",
+    "fg": "warning",
+    "bg": "elevated",
+    "ratio": 5.47
+  },
+  {
+    "theme": "light",
+    "fg": "error",
+    "bg": "background",
+    "ratio": 5.55
+  },
+  {
+    "theme": "light",
+    "fg": "error",
+    "bg": "surface",
+    "ratio": 6.14
+  },
+  {
+    "theme": "light",
+    "fg": "error",
+    "bg": "elevated",
+    "ratio": 4.96
+  }
+]

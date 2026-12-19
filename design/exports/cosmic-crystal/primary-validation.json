@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-19",
+  "screenCount": 270,
+  "roots": [
+    {
+      "id": "4:45",
+      "name": "home / Dark",
+      "route": "home",
+      "theme": "Dark"
+    },
+    {
+      "id": "58:4118",
+      "name": "chats / Dark",
+      "route": "chats",
+      "theme": "Dark"
+    },
+    {
+      "id": "58:4189",
+      "name": "main-avatar / Dark",
+      "route": "main-avatar",
+      "theme": "Dark"
+    },
+    {
+      "id": "4:3134",
+      "name": "history / Dark",
+      "route": "history",
+      "theme": "Dark"
+    },
+    {
+      "id": "4:2705",
+      "name": "profile / Dark",
+      "route": "profile",
+      "theme": "Dark"
+    },
+    {
+      "id": "5:2891",
+      "name": "home / Light",
+      "route": "home",
+      "theme": "Light"
+    },
+    {
+      "id": "58:4260",
+      "name": "chats / Light",
+      "route": "chats",
+      "theme": "Light"
+    },
+    {
+      "id": "58:4331",
+      "name": "main-avatar / Light",
+      "route": "main-avatar",
+      "theme": "Light"
+    },
+    {
+      "id": "5:5980",
+      "name": "history / Light",
+      "route": "history",
+      "theme": "Light"
+    },
+    {
+      "id": "5:5551",
+      "name": "profile / Light",
+      "route": "profile",
+      "theme": "Light"
+    },
+    {
+      "id": "5:2305",
+      "name": "home / RTL",
+      "route": "home",
+      "theme": "RTL"
+    },
+    {
+      "id": "58:4402",
+      "name": "chats / RTL",
+      "route": "chats",
+      "theme": "RTL"
+    },
+    {
+      "id": "58:4458",
+      "name": "main-avatar / RTL",
+      "route": "main-avatar",
+      "theme": "RTL"
+    },
+    {
+      "id": "58:4514",
+      "name": "history / RTL",
+      "route": "history",
+      "theme": "RTL"
+    },
+    {
+      "id": "58:4570",
+      "name": "profile / RTL",
+      "route": "profile",
+      "theme": "RTL"
+    }
+  ],
+  "invalidDestinations": [],
+  "missingNavigation": [],
+  "navTargets": 1335,
+  "selectedTabNoOp": 15,
+  "flowStarts": 18,
+  "files": [
+    {
+      "id": "4:45",
+      "name": "home / Dark",
+      "file": "home-dark.png"
+    },
+    {
+      "id": "58:4118",
+      "name": "chats / Dark",
+      "file": "chats-dark.png"
+    },
+    {
+      "id": "58:4189",
+      "name": "main-avatar / Dark",
+      "file": "main-avatar-dark.png"
+    },
+    {
+      "id": "4:3134",
+      "name": "history / Dark",
+      "file": "history-dark.png"
+    },
+    {
+      "id": "4:2705",
+      "name": "profile / Dark",
+      "file": "profile-dark.png"
+    },
+    {
+      "id": "5:2891",
+      "name": "home / Light",
+      "file": "home-light.png"
+    },
+    {
+      "id": "58:4260",
+      "name": "chats / Light",
+      "file": "chats-light.png"
+    },
+    {
+      "id": "58:4331",
+      "name": "main-avatar / Light",
+      "file": "main-avatar-light.png"
+    },
+    {
+      "id": "5:5980",
+      "name": "history / Light",
+      "file": "history-light.png"
+    },
+    {
+      "id": "5:5551",
+      "name": "profile / Light",
+      "file": "profile-light.png"
+    },
+    {
+      "id": "5:2305",
+      "name": "home / RTL",
+      "file": "home-rtl.png"
+    },
+    {
+      "id": "58:4402",
+      "name": "chats / RTL",
+      "file": "chats-rtl.png"
+    },
+    {
+      "id": "58:4458",
+      "name": "main-avatar / RTL",
+      "file": "main-avatar-rtl.png"
+    },
+    {
+      "id": "58:4514",
+      "name": "history / RTL",
+      "file": "history-rtl.png"
+    },
+    {
+      "id": "58:4570",
+      "name": "profile / RTL",
+      "file": "profile-rtl.png"
+    }
+  ],
+  "fullContentFiles": []
+}
