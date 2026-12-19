@@ -1,0 +1,20 @@
+{
+  "press": 120,
+  "icon": 220,
+  "card": 300,
+  "navigation": 320,
+  "sheet": 360,
+  "avatar": 480,
+  "success": 700,
+  "idle": 4000,
+  "easing": [
+    0.22,
+    1,
+    0.36,
+    1
+  ],
+  "reduced": {
+    "duration": 0,
+    "continuous": false
+  }
+}

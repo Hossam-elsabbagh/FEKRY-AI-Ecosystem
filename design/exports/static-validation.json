@@ -1,0 +1,308 @@
+{
+  "screen_definitions": 120,
+  "svg_avatar_states": 16,
+  "functional_icons": 48,
+  "selected_navigation_icons": 5,
+  "flow_starting_points": 10,
+  "component_recipes": 23,
+  "broken_targets": 0,
+  "svg_parse": "pass",
+  "semantic_text_contrast": [
+    {
+      "theme": "dark",
+      "fg": "text",
+      "bg": "background",
+      "ratio": 17.31,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "text",
+      "bg": "surface",
+      "ratio": 15.38,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "text",
+      "bg": "elevated",
+      "ratio": 13.38,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "muted",
+      "bg": "background",
+      "ratio": 9.38,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "muted",
+      "bg": "surface",
+      "ratio": 8.33,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "muted",
+      "bg": "elevated",
+      "ratio": 7.25,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "accent",
+      "bg": "background",
+      "ratio": 6.96,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "accent",
+      "bg": "surface",
+      "ratio": 6.18,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "accent",
+      "bg": "elevated",
+      "ratio": 5.38,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "secondary",
+      "bg": "background",
+      "ratio": 13.09,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "secondary",
+      "bg": "surface",
+      "ratio": 11.63,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "secondary",
+      "bg": "elevated",
+      "ratio": 10.12,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "success",
+      "bg": "background",
+      "ratio": 9.03,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "success",
+      "bg": "surface",
+      "ratio": 8.02,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "success",
+      "bg": "elevated",
+      "ratio": 6.98,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "warning",
+      "bg": "background",
+      "ratio": 11.1,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "warning",
+      "bg": "surface",
+      "ratio": 9.86,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "warning",
+      "bg": "elevated",
+      "ratio": 8.58,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "error",
+      "bg": "background",
+      "ratio": 7.07,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "error",
+      "bg": "surface",
+      "ratio": 6.28,
+      "AA": true
+    },
+    {
+      "theme": "dark",
+      "fg": "error",
+      "bg": "elevated",
+      "ratio": 5.46,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "text",
+      "bg": "background",
+      "ratio": 16.64,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "text",
+      "bg": "surface",
+      "ratio": 17.77,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "text",
+      "bg": "elevated",
+      "ratio": 14.93,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "muted",
+      "bg": "background",
+      "ratio": 5.6,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "muted",
+      "bg": "surface",
+      "ratio": 5.98,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "muted",
+      "bg": "elevated",
+      "ratio": 5.02,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "accent",
+      "bg": "background",
+      "ratio": 6.63,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "accent",
+      "bg": "surface",
+      "ratio": 7.08,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "accent",
+      "bg": "elevated",
+      "ratio": 5.95,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "secondary",
+      "bg": "background",
+      "ratio": 5.75,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "secondary",
+      "bg": "surface",
+      "ratio": 6.14,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "secondary",
+      "bg": "elevated",
+      "ratio": 5.16,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "success",
+      "bg": "background",
+      "ratio": 5.5,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "success",
+      "bg": "surface",
+      "ratio": 5.87,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "success",
+      "bg": "elevated",
+      "ratio": 4.94,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "warning",
+      "bg": "background",
+      "ratio": 6.42,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "warning",
+      "bg": "surface",
+      "ratio": 6.85,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "warning",
+      "bg": "elevated",
+      "ratio": 5.76,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "error",
+      "bg": "background",
+      "ratio": 5.92,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "error",
+      "bg": "surface",
+      "ratio": 6.32,
+      "AA": true
+    },
+    {
+      "theme": "light",
+      "fg": "error",
+      "bg": "elevated",
+      "ratio": 5.31,
+      "AA": true
+    }
+  ],
+  "figma_execution": "not run",
+  "approved_srs_coverage": "unverified; standalone SRS missing"
+}
