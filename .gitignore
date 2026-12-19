@@ -65,3 +65,4 @@ __pycache__/
 FEKRY_Voice_Metadata.xlsx
 *.pem
 *.key
+*.zip
