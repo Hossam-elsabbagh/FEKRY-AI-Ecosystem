@@ -17,7 +17,7 @@ def validate():
     registry_path = MANIFESTS / "dataset_registry.json"
     entries = read(registry_path, [])
     for entry in entries:
-        if entry["download_status"] != "DOWNLOADED":
+        if entry["download_status"] not in {"DOWNLOADED", "PARTIALLY DOWNLOADED"}:
             continue
         integrity = all(
             (ROOT / file["path"]).is_file() and sha256(ROOT / file["path"]) == file["sha256"]

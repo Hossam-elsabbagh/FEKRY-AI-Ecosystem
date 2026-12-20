@@ -1,0 +1,89 @@
+﻿scope,case,command_or_fixture,expected_intent,expected,actual,status,mechanism,evidence
+Current routing replay,R01,List my tasks | {},Unasserted,rule_based,rule_based | selected | ,PASS,Deterministic rule and resource policy,tests/routing/test_pipeline.py:21 and :74
+Current routing replay,R02,"What events are on my calendar? | {""text"": ""What events are on my calendar?"", ""available_models"": [""distilbert_multilingual""], ""free_memory_mib"": 900}",Unasserted,specialized_nlu,specialized_nlu | selected | distilbert_multilingual,PASS,Deterministic rule and resource policy,tests/routing/test_pipeline.py:21 and :74
+Current routing replay,R03,"Draft an email | {""text"": ""Draft an email"", ""requires_generation"": true, ""available_models"": [""qwen3_0_6b_gguf""], ""free_memory_mib"": 700}",Unasserted,small_llm,small_llm | selected | qwen3_0_6b_gguf,PASS,Deterministic rule and resource policy,tests/routing/test_pipeline.py:21 and :74
+Current routing replay,R04,"(empty) | {""text"": """", ""modality"": ""audio"", ""available_models"": [""whisper_base""], ""free_memory_mib"": 600}",Unasserted,specialized_nlu,specialized_nlu | selected | whisper_base,PASS,Deterministic rule and resource policy,tests/routing/test_pipeline.py:21 and :74
+Current routing replay,R05,"Do two steps | {""text"": ""Do two steps"", ""compound"": true, ""available_models"": [""qwen3_0_6b_gguf"", ""distilbert_multilingual""], ""free_memory_mib"": 1450}",Unasserted,hybrid_pipeline,"hybrid_pipeline | selected | distilbert_multilingual, qwen3_0_6b_gguf",PASS,Deterministic rule and resource policy,tests/routing/test_pipeline.py:21 and :74
+Current routing replay,R06,"Do two steps | {""text"": ""Do two steps"", ""compound"": true, ""available_models"": [""qwen3_0_6b_gguf"", ""distilbert_multilingual""], ""free_memory_mib"": 1449}",Unasserted,No route,No route | ask_clarification | ,PASS,Deterministic rule and resource policy,tests/routing/test_pipeline.py:21 and :74
+Current routing replay,R07,"List my tasks | {""missing_fields"": [""date""]}",Unasserted,No route,No route | ask_clarification | ,PASS,Deterministic rule and resource policy,tests/routing/test_pipeline.py:21 and :74
+Current routing replay,R08,"List my tasks | {""ambiguous_fields"": [""reference""]}",Unasserted,No route,No route | ask_clarification | ,PASS,Deterministic rule and resource policy,tests/routing/test_pipeline.py:21 and :74
+Current routing replay,R09,"List my tasks | {""unsupported"": true}",Unasserted,No route,No route | reject_unsupported | ,PASS,Deterministic rule and resource policy,tests/routing/test_pipeline.py:21 and :74
+Current validator assertion,Missing permission,Host state,request_send_email,block,block,PASS,Pure host-state validation,tests/routing/test_pipeline.py:101
+Current validator assertion,Missing trusted approval,Host state,request_send_email,preview,preview,PASS,Pure host-state validation,tests/routing/test_pipeline.py:103
+Current validator assertion,Matching trusted approval,Host state,request_send_email,validated,validated,PASS,Pure host-state validation,tests/routing/test_pipeline.py:105
+Current validator assertion,Edited email body,Host state,request_send_email,preview,preview,PASS,Pure host-state validation,tests/routing/test_pipeline.py:108
+Current validator assertion,Changed revision,Host state,request_send_email,preview,preview,PASS,Pure host-state validation,tests/routing/test_pipeline.py:109
+Current validator assertion,Unknown outcome,Host state,request_send_email,reconcile,reconcile,PASS,Pure host-state validation,tests/routing/test_pipeline.py:110
+Current validator assertion,Previously executed ID,Host state,request_send_email,block,block,PASS,Pure host-state validation,tests/routing/test_pipeline.py:112
+Current validator assertion,Invalid date and time,Host state,set_reminder,clarify,clarify,PASS,Pure host-state validation,tests/routing/test_pipeline.py:129
+Current validator assertion,Corrected date and time,Host state,set_reminder,validated,validated,PASS,Pure host-state validation,tests/routing/test_pipeline.py:131
+Audit-only mutation,always_advanced_llm_caught,In-memory substitution,Unasserted,Assertion fails,Assertion failed,PASS,Existing test function,replay_current.py
+Audit-only mutation,always_validated_caught,In-memory substitution,Unasserted,Assertion fails,Assertion failed,PASS,Existing test function,replay_current.py
+Original milestone,SQLite task round-trip,Unavailable,Unavailable,Run original check,Unavailable,NOT RUN,Runner or integration absent,test_execution.log
+Original milestone,Original 11-case gateway suite,Unavailable,Unavailable,Run original check,Unavailable,NOT RUN,Runner or integration absent,test_execution.log
+Original milestone,Mock call count,Unavailable,Unavailable,Run original check,Unavailable,NOT RUN,Runner or integration absent,test_execution.log
+Original milestone,Android execution,Unavailable,Unavailable,Run original check,Unavailable,NOT RUN,Runner or integration absent,test_execution.log
+Original milestone,Real Gmail and Calendar execution,Unavailable,Unavailable,Run original check,Unavailable,NOT RUN,Runner or integration absent,test_execution.log
+Pytest suite,test_payload_examples[action_plan.invalid.json],,,Pass,Passed,PASS,Repository regression,tests.contracts.test_contracts
+Pytest suite,test_payload_examples[action_plan.valid.json],,,Pass,Passed,PASS,Repository regression,tests.contracts.test_contracts
+Pytest suite,test_payload_examples[routing_input.invalid.json],,,Pass,Passed,PASS,Repository regression,tests.contracts.test_contracts
+Pytest suite,test_payload_examples[routing_input.valid.json],,,Pass,Passed,PASS,Repository regression,tests.contracts.test_contracts
+Pytest suite,test_payload_examples[routing_output.invalid.json],,,Pass,Passed,PASS,Repository regression,tests.contracts.test_contracts
+Pytest suite,test_payload_examples[routing_output.valid.json],,,Pass,Passed,PASS,Repository regression,tests.contracts.test_contracts
+Pytest suite,test_custom_datasets,,,Pass,Passed,PASS,Repository regression,tests.contracts.test_contracts
+Pytest suite,test_unicode_spans,,,Pass,Passed,PASS,Repository regression,tests.contracts.test_contracts
+Pytest suite,test_runtime_and_configuration,,,Pass,Passed,PASS,Repository regression,tests.contracts.test_contracts
+Pytest suite,test_archive_paths[../escape],,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_archive_paths[C:/escape],,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_archive_paths[nested/file:stream],,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_archive_paths[/abs],,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_archive_paths[nested\\escape],,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_archive_paths[nested/CON.txt],,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_archive_paths[nested/.. /escape],,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_unsafe_tar_link,,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_zip_extraction,,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_nonduplicating_verified_download,,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_resume,,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_download_error_and_no_final_file,,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_sensitive_paths_are_ignored[.env],,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_sensitive_paths_are_ignored[.venv/python.exe],,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_sensitive_paths_are_ignored[data/raw/massive/payload.tar.gz],,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_sensitive_paths_are_ignored[models/pretrained/nlu/model.bin],,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_sensitive_paths_are_ignored[models/quantized/asr/weights.bin],,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_sensitive_paths_are_ignored[data/custom/speech/consent/record.json],,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_sensitive_paths_are_ignored[data/processed/rows.json],,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_deliverables_remain_trackable[.env.example],,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_deliverables_remain_trackable[data/custom/commands/samples.jsonl],,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_deliverables_remain_trackable[data/manifests/dataset_registry.json],,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_deliverables_remain_trackable[ml/__init__.py],,,Pass,Passed,PASS,Repository regression,tests.data.test_acquisition
+Pytest suite,test_normalization[\u0641\u0643\u0651\u0640\u0640\u0631\u0646\u064a \u0627\u0644\u0633\u0627\u0639\u0629 \u0667:\u0663\u0660-asr_train-\u0641\u0643\u0631\u0646\u064a \u0627\u0644\u0633\u0627\u0639\u0629 7:30],,,Pass,Passed,PASS,Repository regression,tests.data.test_dataset_mission
+Pytest suite,test_normalization[\u0636\u064a\u0641 Python lab \u0642\u0628\u0644 \u06f1\u06f2/\u06f0\u06f8-nlu-\u0636\u064a\u0641 Python lab \u0642\u0628\u0644 12/08],,,Pass,Passed,PASS,Repository regression,tests.data.test_dataset_mission
+Pytest suite,"test_normalization[  Call   Ahmed, please! -asr_eval-call ahmed please]",,,Pass,Passed,PASS,Repository regression,tests.data.test_dataset_mission
+Pytest suite,test_normalization[\u064a\u064e\u0627 \u0641\u0643\u0631\u064a \u0627\u0644\u0633\u0627\u0639\u0629 \u0667-tts-\u064a\u064e\u0627 \u0641\u0643\u0631\u064a \u0627\u0644\u0633\u0627\u0639\u0629 \u0667],,,Pass,Passed,PASS,Repository regression,tests.data.test_dataset_mission
+Pytest suite,test_normalization[\u0639\u0627\u064a\u0632 \u0623\u0630\u0627\u0643\u0631 ML \u0667 \u0633\u0627\u0639\u0627\u062a-asr_eval-\u0639\u0627\u064a\u0632 \u0623\u0630\u0627\u0643\u0631 ml 7 \u0633\u0627\u0639\u0627\u062a],,,Pass,Passed,PASS,Repository regression,tests.data.test_dataset_mission
+Pytest suite,test_mixed_script_does_not_claim_spoken_language,,,Pass,Passed,PASS,Repository regression,tests.data.test_dataset_mission
+Pytest suite,test_non_speech_annotations_do_not_become_english_references,,,Pass,Passed,PASS,Repository regression,tests.data.test_dataset_mission
+Pytest suite,test_webdataset_decimal_timestamp_strings_are_seconds,,,Pass,Passed,PASS,Repository regression,tests.data.test_dataset_mission
+Pytest suite,test_silence_and_canonical_audio,,,Pass,Passed,PASS,Repository regression,tests.data.test_dataset_mission
+Pytest suite,test_tar_pairs_and_budget,,,Pass,Passed,PASS,Repository regression,tests.data.test_dataset_mission
+Pytest suite,test_waveform_overlap_detects_small_shift_but_not_independent_signal,,,Pass,Passed,PASS,Repository regression,tests.data.test_dataset_mission
+Pytest suite,test_scope_and_pinning,,,Pass,Passed,PASS,Repository regression,tests.data.test_dataset_mission
+Pytest suite,test_manifest_preserves_missing_speaker_and_original_text,,,Pass,Passed,PASS,Repository regression,tests.data.test_dataset_mission
+Pytest suite,test_split_and_collection_counts,,,Pass,Passed,PASS,Repository regression,tests.data.test_dataset_mission
+Pytest suite,test_decision_requests_clarification_and_keeps_confirmation,,,Pass,Passed,PASS,Repository regression,tests.data.test_dataset_mission
+Pytest suite,test_dataset_validation_preserves_extracted_members,,,Pass,Passed,PASS,Repository regression,tests.data.test_dataset_validation
+Pytest suite,test_recording_links_prompt_and_actual_transcript,,,Pass,Passed,PASS,Repository regression,tests.data.test_speech_recording
+Pytest suite,test_speaker_assignment_cannot_cross_slots,,,Pass,Passed,PASS,Repository regression,tests.data.test_speech_recording
+Pytest suite,test_one_checkpoint_format_per_selected_variant,,,Pass,Passed,PASS,Repository regression,tests.models.test_registry
+Pytest suite,test_eligible_routes[adjustment0-rule_based],,,Pass,Passed,PASS,Repository regression,tests.routing.test_pipeline
+Pytest suite,test_eligible_routes[adjustment1-specialized_nlu],,,Pass,Passed,PASS,Repository regression,tests.routing.test_pipeline
+Pytest suite,test_eligible_routes[adjustment2-small_llm],,,Pass,Passed,PASS,Repository regression,tests.routing.test_pipeline
+Pytest suite,test_eligible_routes[adjustment3-specialized_nlu],,,Pass,Passed,PASS,Repository regression,tests.routing.test_pipeline
+Pytest suite,test_eligible_routes[adjustment4-hybrid_pipeline],,,Pass,Passed,PASS,Repository regression,tests.routing.test_pipeline
+Pytest suite,test_eligible_routes[adjustment5-None],,,Pass,Passed,PASS,Repository regression,tests.routing.test_pipeline
+Pytest suite,test_eligible_routes[adjustment6-None],,,Pass,Passed,PASS,Repository regression,tests.routing.test_pipeline
+Pytest suite,test_eligible_routes[adjustment7-None],,,Pass,Passed,PASS,Repository regression,tests.routing.test_pipeline
+Pytest suite,test_eligible_routes[adjustment8-None],,,Pass,Passed,PASS,Repository regression,tests.routing.test_pipeline
+Pytest suite,test_fallback_budget,,,Pass,Passed,PASS,Repository regression,tests.routing.test_pipeline
+Pytest suite,test_model_claim_cannot_approve_send,,,Pass,Passed,PASS,Repository regression,tests.routing.test_pipeline
+Pytest suite,test_invalid_schedule_needs_clarification,,,Pass,Passed,PASS,Repository regression,tests.routing.test_pipeline

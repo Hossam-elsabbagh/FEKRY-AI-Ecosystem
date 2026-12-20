@@ -76,7 +76,7 @@ def verify(run_tests=True):
     custom = read(ROOT / "data/manifests/custom_dataset_registry.json", [])
     blockers = []
     for row in datasets + models:
-        if row.get("download_status") in {"BLOCKED", "FAILED"}:
+        if row.get("download_status") in {"BLOCKED", "FAILED", "PARTIALLY DOWNLOADED"}:
             blockers.append(
                 {
                     "item": row["id"],

@@ -1,6 +1,6 @@
 # FEKRY seed corpus
 
-The release prepares four parts of the graduation-project corpus. The text is reproducible and synthetic. Review it with Egyptian Arabic speakers before using it as training supervision. Collect an independently authored and recorded evaluation set before reporting model accuracy.
+The release prepares reproducible synthetic text and recording plans for the graduation-project corpus. Review the text with Egyptian Arabic speakers before using it as training supervision. Collect an independently authored and recorded evaluation set before reporting model accuracy.
 
 | Collection | Delivered | Intended use |
 | --- | ---: | --- |
@@ -8,8 +8,14 @@ The release prepares four parts of the graduation-project corpus. The text is re
 | [Arabizi](../../data/custom/arabizi/synthetic.jsonl) | 2,500 paired texts | Egyptian Arabizi normalization with protected English words and preserved numeric values |
 | [Dialogue](../../data/custom/dialogue/synthetic.jsonl) | 500 scripted conversations | Missing details, corrections, cancellation, ambiguous references and confirmation |
 | [Speech collection](../../data/custom/speech/recording_prompts.jsonl) | 1,800 prompts assigned to 30 placeholder speaker slots | Audio collection with Egyptian Arabic and English text references |
+| [Planning](../../data/custom/planning/synthetic.jsonl) | 150 scenarios | Study-plan feasibility under availability, workload, and deadline constraints |
+| [Email](../../data/custom/email/synthetic.jsonl) | 200 scenarios | Drafting, editing, and send confirmation with factual constraints |
+| [Safety](../../data/custom/safety/synthetic.jsonl) | 120 cases | Expected behavior for permissions, revisions, retries, and ambiguous outcomes |
+| [Routing](../../data/custom/routing/synthetic.jsonl) | 6,000 linked rows | Route proposals from the current routing policy. Model results and resource measurements require separate runs. |
+| [OCR](../../data/custom/ocr/text_references.jsonl) | 150 references | Text, document categories, and entity spans for later image rendering or collection. Image paths are empty until assets exist. |
+| [Wake word](../../data/custom/wakeword/recording_prompts.jsonl) | 1,200 positive prompts and 36 planned negative sessions | Record 40 repetitions per slot and 12 hours of negatives. Apply the same speaker split to all sessions from each participant. |
 
-The first three collections use 300 generated scenario groups. Variants within a group share the same scenario and are correlated. Each synthetic row remains pending human review with an unassigned model split. Keep all variants, linked pairs, and dialogues for a scenario together when preparing splits. Hold out independently produced cases for final evaluation.
+Commands, Arabizi pairs, and dialogues use 300 generated scenario groups. Variants within a group share the same scenario and are correlated. Each synthetic row remains pending human review with an unassigned model split. Keep all variants, linked pairs, dialogues, and routing rows for a scenario together when preparing splits. Hold out independently produced cases for FEKRY-Bench. Have Egyptian Arabic reviewers author those cases without access to the synthetic templates, then independently verify the labels.
 
 The command distribution is 1,800 Egyptian Arabic, 1,200 English, 1,500 Arabic–English mixed and 1,500 Arabizi. The 20 supported intent types have 280 rows each and the unsupported label has 400. Of the 2,500 Arabizi pairs, 1,500 link to their command rows. The remaining 1,000 add alternate surface forms.
 
@@ -27,6 +33,7 @@ Collect extra natural speech until the measured usable duration reaches the 3–
 
 ```powershell
 & ./.venv/Scripts/python.exe -m scripts.generate_fekry_corpus
+& ./.venv/Scripts/python.exe -m scripts.generate_fekry_text
 & ./.venv/Scripts/python.exe scripts/validate_contracts.py
 & ./.venv/Scripts/python.exe -m pytest -q
 ```
