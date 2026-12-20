@@ -1,0 +1,289 @@
+{
+  "audit_date_cairo": "2026-12-18",
+  "branch": "feature/dataset-engineering",
+  "commit": "5bd07e5189bb9dcaa28d90ac9a83e9a359a0cc86",
+  "python": "3.11.9",
+  "platform": "Windows, existing .venv",
+  "original_runner_exit": 2,
+  "original_checks_executed": 0,
+  "pytest": {
+    "tests": 63,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 63
+  },
+  "claims": [
+    {
+      "claim": "Original scripted routing",
+      "target": "9/9",
+      "status": "PARTIALLY VERIFIED",
+      "actual": "9/9 repository policy cases passed. Original commands and expected intents unavailable."
+    },
+    {
+      "claim": "SQLite task persistence",
+      "target": "1 record after reopen",
+      "status": "NOT IMPLEMENTED",
+      "actual": "No task database or persistence test located in inspected sources."
+    },
+    {
+      "claim": "Original gateway safety/status",
+      "target": "11/11",
+      "status": "PARTIALLY VERIFIED",
+      "actual": "9 current validator assertions in 2 tests passed. Integrated gateway and original 11 cases unavailable."
+    },
+    {
+      "claim": "Unauthorized or duplicate mock calls",
+      "target": "0",
+      "status": "NOT IMPLEMENTED",
+      "actual": "No mock connector call-count test located. Pure validator decisions were observed."
+    },
+    {
+      "claim": "Reproduce original overall result",
+      "target": "22/22",
+      "status": "FAILED",
+      "actual": "Original command returned exit 2. No original checks could execute."
+    },
+    {
+      "claim": "Android and real API runs",
+      "target": "Separate validation",
+      "status": "VERIFIED",
+      "actual": "Milestone records Not run. Audit performed zero Android or real provider tests."
+    }
+  ],
+  "timestamp": "2026-12-18T16:38:55.465421+02:00",
+  "routing": [
+    {
+      "case": 1,
+      "input": "List my tasks",
+      "flags": {},
+      "expected_intent": null,
+      "expected": "rule_based",
+      "actual": "rule_based",
+      "decision": null,
+      "models": [],
+      "pass": true
+    },
+    {
+      "case": 2,
+      "input": "What events are on my calendar?",
+      "flags": {
+        "text": "What events are on my calendar?",
+        "available_models": [
+          "distilbert_multilingual"
+        ],
+        "free_memory_mib": 900
+      },
+      "expected_intent": null,
+      "expected": "specialized_nlu",
+      "actual": "specialized_nlu",
+      "decision": null,
+      "models": [
+        "distilbert_multilingual"
+      ],
+      "pass": true
+    },
+    {
+      "case": 3,
+      "input": "Draft an email",
+      "flags": {
+        "text": "Draft an email",
+        "requires_generation": true,
+        "available_models": [
+          "qwen3_0_6b_gguf"
+        ],
+        "free_memory_mib": 700
+      },
+      "expected_intent": null,
+      "expected": "small_llm",
+      "actual": "small_llm",
+      "decision": null,
+      "models": [
+        "qwen3_0_6b_gguf"
+      ],
+      "pass": true
+    },
+    {
+      "case": 4,
+      "input": "",
+      "flags": {
+        "text": "",
+        "modality": "audio",
+        "available_models": [
+          "whisper_base"
+        ],
+        "free_memory_mib": 600
+      },
+      "expected_intent": null,
+      "expected": "specialized_nlu",
+      "actual": "specialized_nlu",
+      "decision": null,
+      "models": [
+        "whisper_base"
+      ],
+      "pass": true
+    },
+    {
+      "case": 5,
+      "input": "Do two steps",
+      "flags": {
+        "text": "Do two steps",
+        "compound": true,
+        "available_models": [
+          "qwen3_0_6b_gguf",
+          "distilbert_multilingual"
+        ],
+        "free_memory_mib": 1450
+      },
+      "expected_intent": null,
+      "expected": "hybrid_pipeline",
+      "actual": "hybrid_pipeline",
+      "decision": null,
+      "models": [
+        "distilbert_multilingual",
+        "qwen3_0_6b_gguf"
+      ],
+      "pass": true
+    },
+    {
+      "case": 6,
+      "input": "Do two steps",
+      "flags": {
+        "text": "Do two steps",
+        "compound": true,
+        "available_models": [
+          "qwen3_0_6b_gguf",
+          "distilbert_multilingual"
+        ],
+        "free_memory_mib": 1449
+      },
+      "expected_intent": null,
+      "expected": null,
+      "actual": null,
+      "decision": "ask_clarification",
+      "models": [],
+      "pass": true
+    },
+    {
+      "case": 7,
+      "input": "List my tasks",
+      "flags": {
+        "missing_fields": [
+          "date"
+        ]
+      },
+      "expected_intent": null,
+      "expected": null,
+      "actual": null,
+      "decision": "ask_clarification",
+      "models": [],
+      "pass": true
+    },
+    {
+      "case": 8,
+      "input": "List my tasks",
+      "flags": {
+        "ambiguous_fields": [
+          "reference"
+        ]
+      },
+      "expected_intent": null,
+      "expected": null,
+      "actual": null,
+      "decision": "ask_clarification",
+      "models": [],
+      "pass": true
+    },
+    {
+      "case": 9,
+      "input": "List my tasks",
+      "flags": {
+        "unsupported": true
+      },
+      "expected_intent": null,
+      "expected": null,
+      "actual": null,
+      "decision": "reject_unsupported",
+      "models": [],
+      "pass": true
+    }
+  ],
+  "validation_assertions": [
+    {
+      "case": "Missing permission",
+      "intent": "request_send_email",
+      "expected": "block",
+      "actual": "block",
+      "line": 101,
+      "pass": true
+    },
+    {
+      "case": "Missing trusted approval",
+      "intent": "request_send_email",
+      "expected": "preview",
+      "actual": "preview",
+      "line": 103,
+      "pass": true
+    },
+    {
+      "case": "Matching trusted approval",
+      "intent": "request_send_email",
+      "expected": "validated",
+      "actual": "validated",
+      "line": 105,
+      "pass": true
+    },
+    {
+      "case": "Edited email body",
+      "intent": "request_send_email",
+      "expected": "preview",
+      "actual": "preview",
+      "line": 108,
+      "pass": true
+    },
+    {
+      "case": "Changed revision",
+      "intent": "request_send_email",
+      "expected": "preview",
+      "actual": "preview",
+      "line": 109,
+      "pass": true
+    },
+    {
+      "case": "Unknown outcome",
+      "intent": "request_send_email",
+      "expected": "reconcile",
+      "actual": "reconcile",
+      "line": 110,
+      "pass": true
+    },
+    {
+      "case": "Previously executed ID",
+      "intent": "request_send_email",
+      "expected": "block",
+      "actual": "block",
+      "line": 112,
+      "pass": true
+    },
+    {
+      "case": "Invalid date and time",
+      "intent": "set_reminder",
+      "expected": "clarify",
+      "actual": "clarify",
+      "line": 129,
+      "pass": true
+    },
+    {
+      "case": "Corrected date and time",
+      "intent": "set_reminder",
+      "expected": "validated",
+      "actual": "validated",
+      "line": 131,
+      "pass": true
+    }
+  ],
+  "negative_checks": {
+    "always_advanced_llm_caught": true,
+    "always_validated_caught": true
+  }
+}

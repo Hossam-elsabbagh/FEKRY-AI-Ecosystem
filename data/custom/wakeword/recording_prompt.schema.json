@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FEKRY Wake Word Recording Prompt",
+  "type": "object",
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "group_id": {"type": "string", "minLength": 1},
+    "source": {"const": "illustrative_synthetic"},
+    "review_status": {"const": "pending_human_review"},
+    "split": {"const": "unassigned"},
+    "speaker_slot": {"type": ["string", "null"]},
+    "label": {"enum": ["wake_word", "other_speech", "noise"]},
+    "prompt": {"type": ["string", "null"]},
+    "distance_m": {"type": ["number", "null"], "minimum": 0},
+    "speed": {"enum": ["slow", "natural", "fast", null]},
+    "background": {"type": "string", "minLength": 1},
+    "target_minutes": {"type": ["integer", "null"], "minimum": 1}
+  },
+  "required": ["id", "group_id", "source", "review_status", "split", "speaker_slot", "label", "prompt", "distance_m", "speed", "background", "target_minutes"],
+  "additionalProperties": false,
+  "if": {"properties": {"label": {"const": "wake_word"}}},
+  "then": {
+    "properties": {
+      "speaker_slot": {"pattern": "^SLOT-(0[1-9]|[12][0-9]|30)$", "type": "string"},
+      "prompt": {"const": "يا فكري"},
+      "distance_m": {"type": "number"},
+      "speed": {"type": "string"},
+      "target_minutes": {"type": "null"}
+    }
+  },
+  "else": {"properties": {"target_minutes": {"type": "integer"}}}
+}

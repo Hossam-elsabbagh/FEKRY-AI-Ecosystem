@@ -13,3 +13,13 @@ Keep the data, workbook, predictions, dashboard, and checkpoints under the ignor
 The workbook keeps expected prompts, independently checked references, and model predictions in separate columns. Use the recording ID hyperlink to listen. Enter the reference in `actual_transcript` and set `transcript_review_status` to `VERIFIED` only after listening. Reruns preserve review entries for matching source paths and hashes. The folder-derived wake labels need listening review, and the current repository does not include a trained wake detector. Score only verified references.
 
 The intent baseline uses its existing confidence threshold and slot checks for dry-run routing. A single speaker yields no speaker-independent performance estimate. No external tools or connectors are invoked.
+
+## Three-speaker preprocessing
+
+Run `.venv/Scripts/python.exe -m scripts.prepare_voice_pilot_dataset` from the repository root. The script checks the source audio checksums against the existing review manifests, then writes mono 16 kHz PCM16 derivatives under `datasets/voice_pilot/prepared/audio`. It does not trim, denoise, or replace the input recordings.
+
+`prepared/manifest.jsonl` contains every recording, including entries flagged for review. Audio paths are relative to `datasets/voice_pilot`. Each entry carries the independently reviewed reference, normalized text, audio quality measurements, wake-word label when applicable, and hashes for traceability. Wake labels are checked against the verified transcript. Quiet wake-negative clips remain eligible when the transcript and remaining quality checks agree.
+
+Exact duplicate detection compares decoded PCM. Matching duplicates with agreeing metadata contribute one clip. Conflicting metadata and strong near-duplicate candidates go to review. The near-duplicate check narrows candidates by duration and energy fingerprint, then applies aligned waveform correlation. Check results and exclusions in `prepared/summary.json` and `prepared/manual_review.csv`.
+
+`prepared/splits/asr` and `prepared/splits/wake_word` each contain train (Speaker 001), validation (Speaker 002), and test (Speaker 003) files. Excluded clips stay in the full manifest. Keep Speaker 003 outside model fitting and threshold tuning.

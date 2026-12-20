@@ -302,7 +302,7 @@ def infer(root, rows):
             )
 
 
-def export(root, speaker, rows):
+def export(root, speaker, rows, references=None):
     meta = root / "metadata"
     reports = root / "reports"
     columns = list(rows[0]) if rows else ["recording_id"]
@@ -338,6 +338,9 @@ def export(root, speaker, rows):
         for key in editable:
             if previous.get(key) is not None:
                 row[key] = previous[key]
+        if references and row["recording_id"] in references:
+            row["actual_transcript"] = references[row["recording_id"]]
+            row["transcript_review_status"] = "VERIFIED"
         sheet.append(
             [
                 json.dumps(row[key], ensure_ascii=False)
@@ -574,9 +577,30 @@ def main():
     parser.add_argument("--ffmpeg", default="ffmpeg")
     parser.add_argument("--ffprobe", default="ffprobe")
     parser.add_argument("--prepare-only", action="store_true")
+    parser.add_argument("--import-references", type=Path)
     args = parser.parse_args()
     for folder in ("metadata", "reports", "experiments", "quarantine"):
         (args.root / folder).mkdir(parents=True, exist_ok=True)
+    if args.import_references:
+        from scripts.voice_pilot_review import import_references
+
+        metadata = args.root / "metadata/metadata.jsonl"
+        rows = [
+            row
+            for line in metadata.read_text(encoding="utf-8").splitlines()
+            if (row := json.loads(line))["speaker_id"] == args.speaker
+        ]
+        references = import_references(args.import_references, rows)
+        if not references:
+            raise SystemExit("No verified references in the review file")
+        for row in rows:
+            if (
+                row["recording_id"] in references
+                and file_hash(args.root / row["processed_path"]) != row["processed_hash"]
+            ):
+                raise SystemExit(f"Audio changed: {row['recording_id']}")
+        print(json.dumps(export(args.root, args.speaker, rows, references), indent=2))
+        return
     rows = gather(args.root, args.speaker, args.ffmpeg, args.ffprobe)
     if not rows:
         raise SystemExit("No MP4 recordings found")

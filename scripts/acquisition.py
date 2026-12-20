@@ -268,6 +268,7 @@ def acquire_locked(kind):
             "files": [item for item in old.get("files", []) if "path" in item],
             "download_status": old.get("download_status", "NOT STARTED"),
             "downloaded_at": old.get("downloaded_at"),
+            "detail": old.get("detail"),
             "bytes": old.get("bytes", 0),
             "actual_record_count": old.get("actual_record_count"),
             "splits": old.get("splits"),
@@ -323,7 +324,8 @@ def acquire_locked(kind):
                 downloaded_at=row["downloaded_at"] or datetime.now(UTC).isoformat(),
             )
         except PermissionError as error:
-            row.update(download_status="BLOCKED", detail=str(error))
+            status = "PARTIALLY DOWNLOADED" if kind == "datasets" and row["files"] else "BLOCKED"
+            row.update(download_status=status, detail=str(error))
             failed |= bool(selected)
         except (
             OSError,
@@ -333,7 +335,8 @@ def acquire_locked(kind):
             tarfile.TarError,
             zipfile.BadZipFile,
         ) as error:
-            row.update(download_status="FAILED", detail=str(error))
+            status = "PARTIALLY DOWNLOADED" if kind == "datasets" and row["files"] else "FAILED"
+            row.update(download_status=status, detail=str(error))
             failed = True
         row["bytes"] = sum(item["bytes"] for item in row["files"])
         print(f"{entry['id']} {row['download_status']} {row.get('detail') or ''}", flush=True)

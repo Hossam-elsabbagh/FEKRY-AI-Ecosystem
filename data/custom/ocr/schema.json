@@ -36,7 +36,7 @@
       ]
     },
     "image_path": {
-      "type": "string",
+      "type": ["string", "null"],
       "minLength": 1
     },
     "category": {
@@ -132,5 +132,13 @@
     "entities",
     "user_review_required"
   ],
-  "additionalProperties": false
+  "additionalProperties": false,
+  "if": {"properties": {"image_path": {"type": "null"}}},
+  "then": {
+    "properties": {
+      "source": {"const": "illustrative_synthetic"},
+      "review_status": {"const": "pending_human_review"},
+      "split": {"const": "unassigned"}
+    }
+  }
 }

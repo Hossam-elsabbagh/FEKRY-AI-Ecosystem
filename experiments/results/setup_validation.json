@@ -6,11 +6,11 @@
     "DS-01": "INSPECTED",
     "DS-02": "NOT INSPECTED",
     "DS-03": "INSPECTED WITH FLAGS",
-    "DS-04": "NOT INSPECTED",
+    "DS-04": "INSPECTED WITH FLAGS",
     "DS-05": "NOT INSPECTED",
     "DS-06": "NOT INSPECTED"
   },
-  "datasets_downloaded": 2,
+  "datasets_downloaded": 3,
   "models_downloaded": 8,
   "essential_models_registered": 8,
   "model_validation_status": {
@@ -50,21 +50,21 @@
     "skipped": 0
   },
   "disk_usage": {
-    "workspace_bytes": 5962271475,
-    "drive_free_bytes": 820432896,
+    "workspace_bytes": 6859602159,
+    "drive_free_bytes": 134043111424,
     "directories": {
       "ml": 25831,
-      "data": 65715429,
+      "data": 960138453,
       "models": 3695940187,
       "contracts": 50265,
       "configs": 31021,
-      "scripts": 156318,
-      "experiments": 47192,
-      "docs": 54146,
+      "scripts": 157540,
+      "experiments": 36487,
+      "docs": 45200,
       "tests": 64581,
       ".venv": 1932046147,
-      ".cache": 261904668,
-      ".git": 923585,
+      ".cache": 264726501,
+      ".git": 1027841,
       ".github": 874,
       ".vscode": 2313
     }
@@ -74,11 +74,6 @@
       "item": "DS-02",
       "priority": "high",
       "detail": "Publisher registration forms require personal details and license acceptance"
-    },
-    {
-      "item": "DS-04",
-      "priority": "high",
-      "detail": "Hugging Face gated, requires personally authorized access"
     },
     {
       "item": "DS-05",
@@ -95,10 +90,5 @@
       "priority": "optional",
       "detail": "Hugging Face gated, review publisher terms and request approved access"
     }
-  ],
-  "dashboard_validation": {
-    "chrome_offline_dom": "PASSED",
-    "tests_displayed": 46,
-    "model_inference_passes": 8
-  }
+  ]
 }
