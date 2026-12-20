@@ -1,0 +1,736 @@
+[
+  {
+    "id": "M08",
+    "key": "tessdata_fast",
+    "name": "Tesseract Arabic and English fast data",
+    "family": "ocr",
+    "source": "https://github.com/tesseract-ocr/tessdata_fast",
+    "revision": "87416418657359cb625c412a48b6e1d6d41c29bd",
+    "license": "Apache-2.0",
+    "local_path": "models/pretrained/ocr",
+    "files": [
+      {
+        "path": "models/pretrained/ocr/ara.traineddata",
+        "bytes": 1432056,
+        "sha256": "e3206d3dc87fd50c24a0fb9f01838615911d25168f4e64415244b67d2bb3e729",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/ocr/eng.traineddata",
+        "bytes": 4113088,
+        "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/ocr/LICENSE",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/ocr/README.md",
+        "bytes": 4353,
+        "sha256": "22fee9835bff02fb7013aa9786a2144ae3d4c219083089375985a62808e7215e",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      }
+    ],
+    "format": "traineddata",
+    "priority": "essential",
+    "routes": [
+      "specialized_nlu"
+    ],
+    "purpose": "Arabic and English OCR",
+    "access": "Public",
+    "quantization": "integer",
+    "future_deployment_format": "traineddata",
+    "limitations": "Requires a compatible Tesseract executable.",
+    "download_status": "DOWNLOADED",
+    "downloaded_at": "2026-12-05T12:26:09.340867+00:00",
+    "bytes": 5560855,
+    "actual_record_count": null,
+    "splits": null,
+    "validation_status": "PASSED",
+    "detail": null,
+    "load_test_status": "PASSED",
+    "inference_test_status": "PASSED"
+  },
+  {
+    "id": "M07",
+    "key": "whisper_cpp_q5",
+    "name": "Whisper Tiny and Base Q5_1",
+    "family": "asr",
+    "source": "https://huggingface.co/ggerganov/whisper.cpp",
+    "hf_model": "ggerganov/whisper.cpp",
+    "revision": "5359861c739e955e79d9a303bcbc70fb988958b1",
+    "license": "MIT",
+    "local_path": "models/quantized/asr",
+    "files": [
+      {
+        "path": "models/quantized/asr/README.md",
+        "bytes": 3196,
+        "sha256": "21fd967098804f33fc84e803fb0e5ab7666d71801f4027cf28a65e7af09c1758",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/quantized/asr/ggml-tiny-q5_1.bin",
+        "bytes": 32152673,
+        "sha256": "818710568da3ca15689e31a743197b520007872ff9576237bda97bd1b469c3d7",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "818710568da3ca15689e31a743197b520007872ff9576237bda97bd1b469c3d7"
+      },
+      {
+        "path": "models/quantized/asr/ggml-base-q5_1.bin",
+        "bytes": 59707625,
+        "sha256": "422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898"
+      }
+    ],
+    "format": "GGML",
+    "priority": "essential",
+    "routes": [
+      "specialized_nlu"
+    ],
+    "purpose": "Quantized ASR",
+    "access": "Public",
+    "quantization": "Q5_1",
+    "future_deployment_format": "whisper.cpp GGML",
+    "limitations": "Upstream checkpoint. FEKRY task accuracy and mobile feasibility remain unmeasured.",
+    "download_status": "DOWNLOADED",
+    "downloaded_at": "2026-12-05T12:29:17.775017+00:00",
+    "bytes": 91863494,
+    "actual_record_count": null,
+    "splits": null,
+    "validation_status": "PASSED",
+    "detail": null,
+    "load_test_status": "PASSED",
+    "inference_test_status": "PASSED"
+  },
+  {
+    "id": "M03",
+    "key": "whisper_tiny",
+    "name": "Whisper Tiny multilingual",
+    "family": "asr",
+    "source": "https://huggingface.co/openai/whisper-tiny",
+    "hf_model": "openai/whisper-tiny",
+    "revision": "169d4a4341b33bc18d8881c4b69c2e104e1cc0af",
+    "license": "Apache-2.0",
+    "local_path": "models/pretrained/asr/whisper-tiny",
+    "files": [
+      {
+        "path": "models/pretrained/asr/whisper-tiny/config.json",
+        "bytes": 1983,
+        "sha256": "ffdccec4f3211f4c63310f2b7098f309fe70f3952cedc5e4d11e43f5b2379b98",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-tiny/special_tokens_map.json",
+        "bytes": 2194,
+        "sha256": "e67ae3a0aaa99abcd9f187138e12db1f65c16a14761c50ef10eef2c174a7a691",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-tiny/generation_config.json",
+        "bytes": 3747,
+        "sha256": "a5d5325911f16e74001a72fa13d6e208eee51548f994646de1f4b4cc8b35b512",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-tiny/README.md",
+        "bytes": 19787,
+        "sha256": "57a3bbbbf1e79369e4d1ced790812a1723b43a256c1b43fc70cc2f3339ae9881",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-tiny/added_tokens.json",
+        "bytes": 34604,
+        "sha256": "9715fd2243b6f06a5858b5e32950d2853f73dd5bc201aafcf76f5082a2d8acd1",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-tiny/normalizer.json",
+        "bytes": 52666,
+        "sha256": "bf1c507dc8724ca9cf9903640dacfb69dae2f00edee4f21ceba106a7392f26dd",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-tiny/preprocessor_config.json",
+        "bytes": 184990,
+        "sha256": "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-tiny/tokenizer_config.json",
+        "bytes": 282683,
+        "sha256": "2a4c4281cf9f51ac6ccc406fdc711a087afe6530f671fa7b80953edc498275ce",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-tiny/merges.txt",
+        "bytes": 493869,
+        "sha256": "2df2990a395e35e8dfbc7511e08c12d56018d8d04691e0133e5d63b21e154dc6",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-tiny/vocab.json",
+        "bytes": 835550,
+        "sha256": "8f680bba319e01a653d2e8a5dbc17a9157179e0576e6ce74ce0c06356c6e24f9",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-tiny/tokenizer.json",
+        "bytes": 2480466,
+        "sha256": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-tiny/model.safetensors",
+        "bytes": 151061672,
+        "sha256": "7ebd0e69e78190ffe1438491fa05cc1f5c1aa3a4c4db3bc1723adbb551ea2395",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "7ebd0e69e78190ffe1438491fa05cc1f5c1aa3a4c4db3bc1723adbb551ea2395"
+      }
+    ],
+    "format": "safetensors",
+    "priority": "essential",
+    "routes": [
+      "specialized_nlu"
+    ],
+    "purpose": "Multilingual ASR",
+    "access": "Public",
+    "quantization": null,
+    "future_deployment_format": "ONNX or native format pending benchmarks",
+    "limitations": "Upstream checkpoint. FEKRY task accuracy and mobile feasibility remain unmeasured.",
+    "download_status": "DOWNLOADED",
+    "downloaded_at": "2026-12-05T12:30:08.540105+00:00",
+    "bytes": 155454211,
+    "actual_record_count": null,
+    "splits": null,
+    "validation_status": "PASSED",
+    "detail": null,
+    "load_test_status": "PASSED",
+    "inference_test_status": "PASSED"
+  },
+  {
+    "id": "M04",
+    "key": "whisper_base",
+    "name": "Whisper Base multilingual",
+    "family": "asr",
+    "source": "https://huggingface.co/openai/whisper-base",
+    "hf_model": "openai/whisper-base",
+    "revision": "e37978b90ca9030d5170a5c07aadb050351a65bb",
+    "license": "Apache-2.0",
+    "local_path": "models/pretrained/asr/whisper-base",
+    "files": [
+      {
+        "path": "models/pretrained/asr/whisper-base/config.json",
+        "bytes": 1983,
+        "sha256": "a153c53883a6799b6f056b4a8d1a515c9926d03994682ba88a7616618d7da0c1",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-base/special_tokens_map.json",
+        "bytes": 2194,
+        "sha256": "e67ae3a0aaa99abcd9f187138e12db1f65c16a14761c50ef10eef2c174a7a691",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-base/generation_config.json",
+        "bytes": 3807,
+        "sha256": "444b3f636d2fff89dd9ecf549e2a085b61f7ff0fa0246d4628bac6a3b8cc9ba4",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-base/README.md",
+        "bytes": 19811,
+        "sha256": "72895b74a093b6a84ded3eecb5d9c8ebaa2d271d16d37ee0fb0115b6fe62c36c",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-base/added_tokens.json",
+        "bytes": 34604,
+        "sha256": "9715fd2243b6f06a5858b5e32950d2853f73dd5bc201aafcf76f5082a2d8acd1",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-base/normalizer.json",
+        "bytes": 52666,
+        "sha256": "bf1c507dc8724ca9cf9903640dacfb69dae2f00edee4f21ceba106a7392f26dd",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-base/preprocessor_config.json",
+        "bytes": 184990,
+        "sha256": "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-base/tokenizer_config.json",
+        "bytes": 282683,
+        "sha256": "2a4c4281cf9f51ac6ccc406fdc711a087afe6530f671fa7b80953edc498275ce",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-base/merges.txt",
+        "bytes": 493869,
+        "sha256": "2df2990a395e35e8dfbc7511e08c12d56018d8d04691e0133e5d63b21e154dc6",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-base/vocab.json",
+        "bytes": 835550,
+        "sha256": "8f680bba319e01a653d2e8a5dbc17a9157179e0576e6ce74ce0c06356c6e24f9",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-base/tokenizer.json",
+        "bytes": 2480466,
+        "sha256": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/asr/whisper-base/model.safetensors",
+        "bytes": 290403936,
+        "sha256": "07cadb9f25677c8d50df603e66a98fbd842cce45047139baeb16e6219a1e807b",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "07cadb9f25677c8d50df603e66a98fbd842cce45047139baeb16e6219a1e807b"
+      }
+    ],
+    "format": "safetensors",
+    "priority": "essential",
+    "routes": [
+      "specialized_nlu"
+    ],
+    "purpose": "Multilingual ASR comparison",
+    "access": "Public",
+    "quantization": null,
+    "future_deployment_format": "ONNX or native format pending benchmarks",
+    "limitations": "Upstream checkpoint. FEKRY task accuracy and mobile feasibility remain unmeasured.",
+    "download_status": "DOWNLOADED",
+    "downloaded_at": "2026-12-05T12:31:43.822230+00:00",
+    "bytes": 294796559,
+    "actual_record_count": null,
+    "splits": null,
+    "validation_status": "PASSED",
+    "detail": null,
+    "load_test_status": "PASSED",
+    "inference_test_status": "PASSED"
+  },
+  {
+    "id": "M06",
+    "key": "qwen3_0_6b_gguf",
+    "name": "Qwen3-0.6B GGUF",
+    "family": "llm",
+    "source": "https://huggingface.co/ggml-org/Qwen3-0.6B-GGUF",
+    "hf_model": "ggml-org/Qwen3-0.6B-GGUF",
+    "revision": "afe8ad3577aa22500b3cd1c880f153b3b0e1cae8",
+    "license": "Apache-2.0",
+    "local_path": "models/quantized/llm",
+    "files": [
+      {
+        "path": "models/quantized/llm/.src_sha",
+        "bytes": 49,
+        "sha256": "28f0fc255f8a2587eea6c64572f649f00a0fe46f368661331dc3d291c3cd2e79",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/quantized/llm/README.md",
+        "bytes": 406,
+        "sha256": "f5c4763420b919dae90259601230e421bd2b4931a1c7f223735f404106bd2897",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/quantized/llm/Qwen3-0.6B-Q4_0.gguf",
+        "bytes": 428970080,
+        "sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "da2572f16c06133561ce56accaa822216f2391ef4d37fba427801cd6736417d4"
+      }
+    ],
+    "format": "GGUF",
+    "priority": "essential",
+    "routes": [
+      "small_llm",
+      "hybrid_pipeline"
+    ],
+    "purpose": "Quantized generation",
+    "access": "Public",
+    "quantization": "Q4_0",
+    "future_deployment_format": "GGUF",
+    "limitations": "Publisher repository has Q4_0 and no Q4_K_M at the pinned revision.",
+    "download_status": "DOWNLOADED",
+    "downloaded_at": "2026-12-05T12:33:53.341890+00:00",
+    "bytes": 428970535,
+    "actual_record_count": null,
+    "splits": null,
+    "validation_status": "PASSED",
+    "detail": null,
+    "load_test_status": "PASSED",
+    "inference_test_status": "PASSED"
+  },
+  {
+    "id": "M01",
+    "key": "distilbert_multilingual",
+    "name": "Multilingual DistilBERT",
+    "family": "nlu",
+    "source": "https://huggingface.co/distilbert/distilbert-base-multilingual-cased",
+    "hf_model": "distilbert/distilbert-base-multilingual-cased",
+    "revision": "45c032ab32cc946ad88a166f7cb282f58c753c2e",
+    "license": "Apache-2.0",
+    "local_path": "models/pretrained/nlu/distilbert-multilingual",
+    "files": [
+      {
+        "path": "models/pretrained/nlu/distilbert-multilingual/tokenizer_config.json",
+        "bytes": 49,
+        "sha256": "0f6d13e6f4da6f9e24f22ada6bc3be571123d858d7c0c05a8a7cd55a9c23c2e8",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/nlu/distilbert-multilingual/config.json",
+        "bytes": 466,
+        "sha256": "67ab80c9a476e7c2d189cd03f95d297b04bd1d90e99765323af155ab6308960e",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/nlu/distilbert-multilingual/README.md",
+        "bytes": 7316,
+        "sha256": "5e6b3a60b4ee7b458dd5a0beda20f66988c6a3d4d993dab3d2fcb90a2c52f558",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/nlu/distilbert-multilingual/vocab.txt",
+        "bytes": 995526,
+        "sha256": "fe0fda7c425b48c516fc8f160d594c8022a0808447475c1a7c6d6479763f310c",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/nlu/distilbert-multilingual/tokenizer.json",
+        "bytes": 1961828,
+        "sha256": "f4a4d5bf7301717e261fafbe26e1eb967f6ba4cb3ae0ab7a29f4642ec229f386",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/nlu/distilbert-multilingual/model.safetensors",
+        "bytes": 541795680,
+        "sha256": "fcf002be901b9ad708e0df430b8d18deaa4b3fe3519e24e9017a5ee17ca2c228",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "fcf002be901b9ad708e0df430b8d18deaa4b3fe3519e24e9017a5ee17ca2c228"
+      }
+    ],
+    "format": "safetensors",
+    "priority": "essential",
+    "routes": [
+      "specialized_nlu",
+      "hybrid_pipeline"
+    ],
+    "purpose": "Multilingual encoder for future intent and slot heads",
+    "access": "Public",
+    "quantization": null,
+    "future_deployment_format": "ONNX or native format pending benchmarks",
+    "limitations": "Upstream checkpoint. FEKRY task accuracy and mobile feasibility remain unmeasured.",
+    "download_status": "DOWNLOADED",
+    "downloaded_at": "2026-12-05T12:36:50.658006+00:00",
+    "bytes": 544760865,
+    "actual_record_count": null,
+    "splits": null,
+    "validation_status": "PASSED",
+    "detail": null,
+    "load_test_status": "PASSED",
+    "inference_test_status": "PASSED"
+  },
+  {
+    "id": "M02",
+    "key": "marbertv2",
+    "name": "MARBERTv2",
+    "family": "nlu",
+    "source": "https://huggingface.co/UBC-NLP/MARBERTv2",
+    "hf_model": "UBC-NLP/MARBERTv2",
+    "revision": "fe88db9db8ccdb0c4e1627495f405c44a5f89066",
+    "license": null,
+    "local_path": "models/pretrained/nlu/marbertv2",
+    "files": [
+      {
+        "path": "models/pretrained/nlu/marbertv2/special_tokens_map.json",
+        "bytes": 112,
+        "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/nlu/marbertv2/tokenizer_config.json",
+        "bytes": 439,
+        "sha256": "87a121bcbb979c889669471360e2621c0f3fdf8cc4c20facd9db82a3c04bae78",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/nlu/marbertv2/config.json",
+        "bytes": 757,
+        "sha256": "f3c6e81f15e54f7aa3f6f01c2a122323b140f9eb26fd60b372aa65cd5f29c977",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/nlu/marbertv2/README.md",
+        "bytes": 4040,
+        "sha256": "592240061219fbff2aa55ff29c36008dc8d822e7059601fa471d5c5c99723ea8",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/nlu/marbertv2/vocab.txt",
+        "bytes": 1099714,
+        "sha256": "4cbe17fdb035ba4afb5eb9889657b0f9895e2c6bd26574409cf9f8bdf75e2542",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/nlu/marbertv2/pytorch_model.bin",
+        "bytes": 654190940,
+        "sha256": "5d34aca06d9ec233e8483478faec43cea7c819d1ea4f83fc99d9c8067dcf8bab",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "5d34aca06d9ec233e8483478faec43cea7c819d1ea4f83fc99d9c8067dcf8bab"
+      }
+    ],
+    "format": "pytorch",
+    "priority": "essential",
+    "routes": [
+      "specialized_nlu"
+    ],
+    "purpose": "Dialectal Arabic encoder",
+    "access": "Public research checkpoint. Explicit weight license not identified in publisher repositories.",
+    "quantization": null,
+    "future_deployment_format": "ONNX or native format pending benchmarks",
+    "limitations": "Publisher describes public scientific use. Confirm weight license before redistribution. Requires PyTorch weights-only loading.",
+    "download_status": "DOWNLOADED",
+    "downloaded_at": "2026-12-05T12:40:11.761580+00:00",
+    "bytes": 655296002,
+    "actual_record_count": null,
+    "splits": null,
+    "validation_status": "PASSED",
+    "detail": null,
+    "load_test_status": "PASSED",
+    "inference_test_status": "PASSED"
+  },
+  {
+    "id": "M05",
+    "key": "qwen3_0_6b",
+    "name": "Qwen3-0.6B",
+    "family": "llm",
+    "source": "https://huggingface.co/Qwen/Qwen3-0.6B",
+    "hf_model": "Qwen/Qwen3-0.6B",
+    "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "license": "Apache-2.0",
+    "local_path": "models/pretrained/llm/qwen3-0.6b",
+    "files": [
+      {
+        "path": "models/pretrained/llm/qwen3-0.6b/generation_config.json",
+        "bytes": 239,
+        "sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/llm/qwen3-0.6b/config.json",
+        "bytes": 726,
+        "sha256": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/llm/qwen3-0.6b/tokenizer_config.json",
+        "bytes": 9732,
+        "sha256": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/llm/qwen3-0.6b/LICENSE",
+        "bytes": 11343,
+        "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/llm/qwen3-0.6b/README.md",
+        "bytes": 13965,
+        "sha256": "1ab64a26fcb3b461423b89a433a8c858f1bf8d4086f979cbb3ff878d47cf20e9",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/llm/qwen3-0.6b/merges.txt",
+        "bytes": 1671853,
+        "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/llm/qwen3-0.6b/vocab.json",
+        "bytes": 2776833,
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "models/pretrained/llm/qwen3-0.6b/tokenizer.json",
+        "bytes": 11422654,
+        "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+      },
+      {
+        "path": "models/pretrained/llm/qwen3-0.6b/model.safetensors",
+        "bytes": 1503300328,
+        "sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b"
+      }
+    ],
+    "format": "safetensors",
+    "priority": "essential",
+    "routes": [
+      "small_llm"
+    ],
+    "purpose": "Local generation and extraction",
+    "access": "Public",
+    "quantization": null,
+    "future_deployment_format": "GGUF",
+    "limitations": "Upstream checkpoint. FEKRY task accuracy and mobile feasibility remain unmeasured.",
+    "download_status": "DOWNLOADED",
+    "downloaded_at": "2026-12-05T12:47:54.759208+00:00",
+    "bytes": 1519207673,
+    "actual_record_count": null,
+    "splits": null,
+    "validation_status": "PASSED",
+    "detail": null,
+    "load_test_status": "PASSED",
+    "inference_test_status": "PASSED"
+  },
+  {
+    "id": "M09",
+    "key": "qwen3_1_7b",
+    "name": "Qwen3-1.7B",
+    "family": "llm",
+    "source": "https://huggingface.co/Qwen/Qwen3-1.7B",
+    "hf_model": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "license": "Apache-2.0",
+    "local_path": "models/pretrained/llm/qwen3-1.7b",
+    "files": [],
+    "format": "safetensors",
+    "priority": "optional",
+    "routes": [
+      "advanced_llm"
+    ],
+    "purpose": "Optional higher-capacity generation",
+    "access": "Public",
+    "quantization": null,
+    "future_deployment_format": "GGUF",
+    "limitations": "Upstream checkpoint. FEKRY task accuracy and mobile feasibility remain unmeasured.",
+    "download_status": "NOT STARTED",
+    "downloaded_at": null,
+    "bytes": 0,
+    "actual_record_count": null,
+    "splits": null,
+    "validation_status": "NOT RUN",
+    "load_test_status": "NOT RUN",
+    "inference_test_status": "NOT RUN"
+  },
+  {
+    "id": "M10",
+    "key": "nilechat_3b",
+    "name": "NileChat-3B",
+    "family": "llm",
+    "source": "https://huggingface.co/UBC-NLP/NileChat-3B",
+    "hf_model": "UBC-NLP/NileChat-3B",
+    "revision": "af10fe47f6fb389097fba9904c9892ba65a5854b",
+    "license": "Qwen Research License (publisher tag: qwen-research)",
+    "local_path": "models/pretrained/llm/nilechat-3b",
+    "files": [],
+    "format": "safetensors",
+    "priority": "optional",
+    "routes": [
+      "advanced_llm"
+    ],
+    "purpose": "Optional Egyptian Arabic generation",
+    "access": "Hugging Face gated, review publisher terms and request approved access",
+    "quantization": null,
+    "future_deployment_format": "GGUF",
+    "limitations": "Upstream checkpoint. FEKRY task accuracy and mobile feasibility remain unmeasured.",
+    "manual_only": true,
+    "download_status": "BLOCKED",
+    "downloaded_at": null,
+    "bytes": 0,
+    "actual_record_count": null,
+    "splits": null,
+    "validation_status": "NOT RUN",
+    "detail": "Hugging Face gated, review publisher terms and request approved access",
+    "load_test_status": "NOT RUN",
+    "inference_test_status": "NOT RUN"
+  },
+  {
+    "id": "M11",
+    "key": "whisper_small",
+    "name": "Whisper Small multilingual",
+    "family": "asr",
+    "source": "https://huggingface.co/openai/whisper-small",
+    "hf_model": "openai/whisper-small",
+    "revision": "973afd24965f72e36ca33b3055d56a652f456b4d",
+    "license": "Apache-2.0",
+    "local_path": "models/pretrained/asr/whisper-small",
+    "files": [],
+    "format": "safetensors",
+    "priority": "optional",
+    "routes": [
+      "specialized_nlu"
+    ],
+    "purpose": "Optional higher-capacity ASR",
+    "access": "Public",
+    "quantization": null,
+    "future_deployment_format": "ONNX or native format pending benchmarks",
+    "limitations": "Upstream checkpoint. FEKRY task accuracy and mobile feasibility remain unmeasured.",
+    "download_status": "NOT STARTED",
+    "downloaded_at": null,
+    "bytes": 0,
+    "actual_record_count": null,
+    "splits": null,
+    "validation_status": "NOT RUN",
+    "load_test_status": "NOT RUN",
+    "inference_test_status": "NOT RUN"
+  }
+]

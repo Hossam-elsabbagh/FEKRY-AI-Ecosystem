@@ -1,0 +1,146 @@
+{
+  "create_task": {
+    "required_fields": [
+      "task_title"
+    ],
+    "permission": null,
+    "confirmation_required": false
+  },
+  "list_tasks": {
+    "required_fields": [],
+    "permission": null,
+    "confirmation_required": false
+  },
+  "update_task": {
+    "required_fields": [
+      "reference"
+    ],
+    "permission": null,
+    "confirmation_required": false
+  },
+  "complete_task": {
+    "required_fields": [
+      "reference"
+    ],
+    "permission": null,
+    "confirmation_required": false
+  },
+  "set_reminder": {
+    "required_fields": [
+      "task_title",
+      "date_expression",
+      "time_expression"
+    ],
+    "permission": null,
+    "confirmation_required": false
+  },
+  "update_reminder": {
+    "required_fields": [
+      "reference"
+    ],
+    "permission": null,
+    "confirmation_required": false
+  },
+  "check_availability": {
+    "required_fields": [
+      "availability_period"
+    ],
+    "permission": "calendar",
+    "confirmation_required": false
+  },
+  "create_event": {
+    "required_fields": [
+      "event_title",
+      "date_expression",
+      "time_expression"
+    ],
+    "permission": "calendar",
+    "confirmation_required": true
+  },
+  "reschedule_event": {
+    "required_fields": [
+      "reference",
+      "date_expression",
+      "time_expression"
+    ],
+    "permission": "calendar",
+    "confirmation_required": true
+  },
+  "generate_study_plan": {
+    "required_fields": [
+      "subject"
+    ],
+    "permission": null,
+    "confirmation_required": false
+  },
+  "modify_study_plan": {
+    "required_fields": [
+      "reference"
+    ],
+    "permission": null,
+    "confirmation_required": false
+  },
+  "draft_email": {
+    "required_fields": [
+      "email_subject"
+    ],
+    "permission": null,
+    "confirmation_required": false
+  },
+  "edit_email": {
+    "required_fields": [
+      "reference"
+    ],
+    "permission": null,
+    "confirmation_required": false
+  },
+  "request_send_email": {
+    "required_fields": [
+      "recipient_email",
+      "email_subject",
+      "email_body"
+    ],
+    "permission": "gmail",
+    "confirmation_required": true
+  },
+  "save_preference": {
+    "required_fields": [
+      "preference_key",
+      "preference_value"
+    ],
+    "permission": null,
+    "confirmation_required": false
+  },
+  "get_preferences": {
+    "required_fields": [],
+    "permission": null,
+    "confirmation_required": false
+  },
+  "update_preference": {
+    "required_fields": [
+      "preference_key",
+      "preference_value"
+    ],
+    "permission": null,
+    "confirmation_required": false
+  },
+  "delete_preference": {
+    "required_fields": [
+      "preference_key"
+    ],
+    "permission": null,
+    "confirmation_required": true
+  },
+  "disable_memory": {
+    "required_fields": [],
+    "permission": null,
+    "confirmation_required": true
+  },
+  "disconnect_account": {
+    "required_fields": [
+      "account_type"
+    ],
+    "permission": null,
+    "confirmation_required": true
+  }
+}

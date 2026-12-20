@@ -1,0 +1,147 @@
+[
+  {
+    "id": "M08",
+    "key": "tessdata_fast",
+    "integrity": "PASSED",
+    "load": "PASSED",
+    "inference": "PASSED",
+    "native_version": "5.5.3.20260724",
+    "ocr_samples": {
+      "eng": {
+        "status": "PASSED",
+        "text": "FEKRY OCR"
+      },
+      "ara": {
+        "status": "PASSED",
+        "text": "مرحبا بكم"
+      }
+    },
+    "inference_ms": 1267.44,
+    "timing_scope": "OCR smoke including Arabic sample rendering on Windows"
+  },
+  {
+    "id": "M07",
+    "key": "whisper_cpp_q5",
+    "integrity": "PASSED",
+    "load": "PASSED",
+    "inference": "PASSED",
+    "native_executable": "whisper-cli.exe",
+    "native_results": [
+      {
+        "file": "ggml-tiny-q5_1.bin",
+        "output_characters": 108,
+        "end_to_end_ms": 1429.43
+      },
+      {
+        "file": "ggml-base-q5_1.bin",
+        "output_characters": 107,
+        "end_to_end_ms": 2337.08
+      }
+    ],
+    "inference_ms": 3766.51,
+    "timing_scope": "Native subprocess runtime including model load"
+  },
+  {
+    "id": "M03",
+    "key": "whisper_tiny",
+    "integrity": "PASSED",
+    "load": "PASSED",
+    "inference": "PASSED",
+    "processor": "PASSED",
+    "output_characters": 105,
+    "sample": "whisper.cpp JFK public demonstration audio; no WER measured",
+    "inference_ms": 1065.61,
+    "process_peak_working_set_bytes": 656318464
+  },
+  {
+    "id": "M04",
+    "key": "whisper_base",
+    "integrity": "PASSED",
+    "load": "PASSED",
+    "inference": "PASSED",
+    "processor": "PASSED",
+    "output_characters": 107,
+    "sample": "whisper.cpp JFK public demonstration audio; no WER measured",
+    "inference_ms": 1877.41,
+    "process_peak_working_set_bytes": 810082304
+  },
+  {
+    "id": "M06",
+    "key": "qwen3_0_6b_gguf",
+    "integrity": "PASSED",
+    "load": "PASSED",
+    "inference": "PASSED",
+    "native_executable": "llama-completion.exe",
+    "native_results": [
+      {
+        "file": "Qwen3-0.6B-Q4_0.gguf",
+        "output_characters": 33,
+        "end_to_end_ms": 1133.95
+      }
+    ],
+    "inference_ms": 1133.95,
+    "timing_scope": "Native subprocess runtime including model load"
+  },
+  {
+    "id": "M01",
+    "key": "distilbert_multilingual",
+    "integrity": "PASSED",
+    "load": "PASSED",
+    "inference": "PASSED",
+    "tokenizer": "PASSED",
+    "output_shape": [
+      1,
+      11,
+      768
+    ],
+    "inference_ms": 165.78,
+    "process_peak_working_set_bytes": 641421312
+  },
+  {
+    "id": "M02",
+    "key": "marbertv2",
+    "integrity": "PASSED",
+    "load": "PASSED",
+    "inference": "PASSED",
+    "tokenizer": "PASSED",
+    "output_shape": [
+      1,
+      7,
+      768
+    ],
+    "inference_ms": 178.9,
+    "process_peak_working_set_bytes": 1123725312
+  },
+  {
+    "id": "M05",
+    "key": "qwen3_0_6b",
+    "integrity": "PASSED",
+    "load": "PASSED",
+    "inference": "PASSED",
+    "tokenizer": "PASSED",
+    "output_characters": 6,
+    "inference_ms": 2006.89,
+    "process_peak_working_set_bytes": 1679007744
+  },
+  {
+    "id": "M09",
+    "key": "qwen3_1_7b",
+    "integrity": "NOT RUN",
+    "load": "NOT RUN",
+    "inference": "NOT RUN"
+  },
+  {
+    "id": "M10",
+    "key": "nilechat_3b",
+    "integrity": "NOT RUN",
+    "load": "NOT RUN",
+    "inference": "NOT RUN"
+  },
+  {
+    "id": "M11",
+    "key": "whisper_small",
+    "integrity": "NOT RUN",
+    "load": "NOT RUN",
+    "inference": "NOT RUN"
+  }
+]

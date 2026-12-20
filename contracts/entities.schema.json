@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "entities",
+  "type": "array",
+  "items": {
+    "enum": [
+      "task_title",
+      "event_title",
+      "date_expression",
+      "time_expression",
+      "deadline",
+      "duration",
+      "session_count",
+      "subject",
+      "topic",
+      "priority",
+      "reminder_offset",
+      "recipient_name",
+      "recipient_email",
+      "email_subject",
+      "email_body",
+      "email_tone",
+      "reference",
+      "preference_key",
+      "preference_value",
+      "availability_period",
+      "account_type"
+    ]
+  },
+  "uniqueItems": true,
+  "minItems": 21
+}

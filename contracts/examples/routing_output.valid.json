@@ -1,0 +1,10 @@
+{
+  "selected_route": "rule_based",
+  "selected_models": [],
+  "fallback_routes": [],
+  "requires_generation": false,
+  "requires_context": false,
+  "maximum_escalations": 1,
+  "selection_reason": "Recognized task query",
+  "decision": null
+}

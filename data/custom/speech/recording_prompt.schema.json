@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FEKRY planned recording prompt",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^PROMPT-SYN-CMD-FEKRY-"
+    },
+    "group_id": {
+      "type": "string",
+      "pattern": "^FEKRY-"
+    },
+    "speaker_slot": {
+      "type": "string",
+      "pattern": "^SLOT-(0[1-9]|[12][0-9]|30)$"
+    },
+    "collection_split": {
+      "enum": [
+        "train",
+        "validation",
+        "test"
+      ]
+    },
+    "collection_status": {
+      "const": "pending_recording"
+    },
+    "linked_command_id": {
+      "type": "string",
+      "pattern": "^SYN-CMD-FEKRY-"
+    },
+    "spoken_form": {
+      "enum": [
+        "egyptian_arabic",
+        "english",
+        "arabic_english_mixed"
+      ]
+    },
+    "prompt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "egyptian_arabic_reference": {
+      "type": "string",
+      "minLength": 1
+    },
+    "english_reference": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "group_id",
+    "speaker_slot",
+    "collection_split",
+    "collection_status",
+    "linked_command_id",
+    "spoken_form",
+    "prompt",
+    "egyptian_arabic_reference",
+    "english_reference"
+  ],
+  "additionalProperties": false
+}

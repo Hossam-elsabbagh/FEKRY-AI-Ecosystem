@@ -1,0 +1,21 @@
+# Dataset access
+
+- **GigaSpeech 3** · `PARTIALLY_DOWNLOADED`. Confirm the publisherâ€™s research terms and retain weak labels. [Publisher](https://huggingface.co/datasets/speechcolab/gigaspeech3)
+- **Egyptian Arabic ASR Clean** · `LICENSE_REVIEW_REQUIRED`. The publisher identifies this as a compilation and points to dataset_source for provenance. Review each upstream grant before use. Preserve original splits and do not assume speaker separation. [Publisher](https://huggingface.co/datasets/MAdel121/arabic-egy-cleaned)
+- **EGYSpeak** · `LICENSE_REVIEW_REQUIRED`. The Hub release advertises CC BY 4.0 and cites fadisarwat/egyptian-arabic-lines on Kaggle. The source recording grant is still unverified. Preserve generated transcript provenance and metadata. [Publisher](https://huggingface.co/datasets/MohamedGomaa30/EGYSpeak)
+- **ArzEn and ArzEn-ST** · `REQUIRES_MANUAL_ACCESS`. Import publisher-authorized files. ArzEn-ST translations reuse the original audio. [Publisher](https://sites.google.com/view/arzen-corpus/resources)
+- **MGB-3 Egyptian Arabic** · `LICENSE_REVIEW_REQUIRED`. Confirm original challenge data terms and preserve official evaluation splits. [Publisher](https://huggingface.co/datasets/MohamedRashad/MGB-3-Arabic)
+- **Lahgtna V2** · `LICENSE_REVIEW_REQUIRED`. Verify upstream rights and filter language=eg before retaining samples. [Publisher](https://huggingface.co/datasets/oddadmix/dialectal-arabic-lahgtna-v2)
+- **MagicHub Egyptian Conversational Speech** · `REQUIRES_MANUAL_ACCESS`. Use the publisher download process and keep CC BY-NC-ND 4.0 evaluation audio unmodified. [Publisher](https://magichub.com/datasets/egyptian-arabic-conversational-speech-corpus/)
+- **Casablanca** · `EVALUATION_ONLY`. Verify gated access, permitted uses and the Egypt file tree. Preserve official splits. [Publisher](https://huggingface.co/datasets/UBC-NLP/Casablanca)
+- **BOLT Egyptian Arabic Telephone Speech** · `REQUIRES_MANUAL_ACCESS`. Confirm Zewail City institutional access and exact corpus terms. Preserve original 8 kHz audio, channel metadata and partitions. [Publisher](https://catalog.ldc.upenn.edu/LDC2025S09)
+- **Egyptian Wake Words and Voice Commands** · `REQUIRES_MANUAL_ACCESS`. Commercial access. Confirm phrases and terms through an authorized agreement. [Publisher](https://www.futurebeeai.com/dataset/wake-words-and-commands-dataset/wake-words-and-commands-arabic-egypt)
+- **NileTTS** · `LICENSE_REVIEW_REQUIRED`. The card advertises Apache 2.0. The paper identifies Gemini and Claude text and NotebookLM audio; confirm the upstream usage scope before TTS training. Keep synthetic audio separate. [Publisher](https://huggingface.co/datasets/ahmedez10/egyptian-arabic-tts-dataset)
+- **Masri Single Speaker** · `LICENSE_REVIEW_REQUIRED`. The card names a narrator and 247 public YouTube source episodes. Verify recording rights and consent for the intended voice use before training. [Publisher](https://huggingface.co/datasets/ehabnegm/100-hour-Egyptian-dataset-single-speaker)
+- **Masri Multispeaker** · `LICENSE_REVIEW_REQUIRED`. Verify speaker consent, source rights and overlap with other Masri releases. [Publisher](https://huggingface.co/datasets/Ab00D/egyptian-multispeaker-tts)
+- **Masri Enhanced** · `LICENSE_REVIEW_REQUIRED`. Verify source rights, retain quality tiers and check original/derived overlap. [Publisher](https://huggingface.co/datasets/ehabnegm/masri-100h-egyptian-tts-enhanced)
+- **Egyptian Voice Commands** · `DOWNLOADED`. Check actual modality and map only supported intent labels. [Publisher](https://huggingface.co/datasets/Kandil7/egyptian-voice-commands)
+- **GigaSpeechBench** · `EVALUATION_ONLY`. Select the official dialect-specific evaluation packaging after detection. [Publisher](https://huggingface.co/datasets/speechcolab/GigaSpeechBench)
+- **FEKRY Custom Dataset** · `REQUIRES_MANUAL_ACCESS`. Consent-based collection pending [Publisher](local:data/custom)
+
+A public source confirming Zewail City access to BOLT LDC2025S09 was not found. The previous LDC2017T07 request covers a separate SMS/chat release. [LDC catalog](https://catalog.ldc.upenn.edu/LDC2025S09)

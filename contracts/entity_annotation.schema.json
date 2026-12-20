@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "entity_annotation",
+  "type": "object",
+  "properties": {
+    "type": {
+      "enum": [
+        "task_title",
+        "event_title",
+        "date_expression",
+        "time_expression",
+        "deadline",
+        "duration",
+        "session_count",
+        "subject",
+        "topic",
+        "priority",
+        "reminder_offset",
+        "recipient_name",
+        "recipient_email",
+        "email_subject",
+        "email_body",
+        "email_tone",
+        "reference",
+        "preference_key",
+        "preference_value",
+        "availability_period",
+        "account_type"
+      ]
+    },
+    "start": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "end": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "type",
+    "start",
+    "end",
+    "text"
+  ],
+  "additionalProperties": false
+}

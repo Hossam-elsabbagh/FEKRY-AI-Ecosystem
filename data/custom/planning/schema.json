@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FEKRY-Planning",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "group_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "enum": [
+        "illustrative_synthetic",
+        "human_authored",
+        "consented_collection",
+        "authorized_public"
+      ]
+    },
+    "review_status": {
+      "enum": [
+        "pending_human_review",
+        "approved",
+        "rejected"
+      ]
+    },
+    "split": {
+      "enum": [
+        "unassigned",
+        "train",
+        "validation",
+        "test",
+        "bench"
+      ]
+    },
+    "subjects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "subject": {
+            "type": "string",
+            "minLength": 1
+          },
+          "deadline": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "workload_minutes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "session_minutes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "priority": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "subject",
+          "deadline",
+          "workload_minutes",
+          "session_minutes",
+          "priority"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "availability": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "busy": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "preferred_periods": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "hard_constraints": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "soft_constraints": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "timezone": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expected_feasible": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "id",
+    "group_id",
+    "source",
+    "review_status",
+    "split",
+    "subjects",
+    "availability",
+    "busy",
+    "preferred_periods",
+    "hard_constraints",
+    "soft_constraints",
+    "timezone",
+    "expected_feasible"
+  ],
+  "additionalProperties": false
+}

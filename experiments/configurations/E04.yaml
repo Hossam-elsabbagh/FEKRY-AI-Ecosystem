@@ -1,0 +1,17 @@
+{
+  "id": "E04",
+  "name": "Speech recognition",
+  "candidates": [
+    "Whisper Tiny",
+    "Whisper Base",
+    "Whisper Small optional"
+  ],
+  "metrics": [
+    "wer",
+    "cer",
+    "latency",
+    "peak_ram"
+  ],
+  "dataset": "FEKRY-Bench",
+  "status": "NOT RUN"
+}

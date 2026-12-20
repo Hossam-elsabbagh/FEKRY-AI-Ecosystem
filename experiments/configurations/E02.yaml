@@ -1,0 +1,15 @@
+{
+  "id": "E02",
+  "name": "Entity extraction",
+  "candidates": [
+    "regex",
+    "dictionary",
+    "transformer token classification"
+  ],
+  "metrics": [
+    "slot_span_f1",
+    "normalized_slot_accuracy"
+  ],
+  "dataset": "FEKRY-Bench",
+  "status": "NOT RUN"
+}

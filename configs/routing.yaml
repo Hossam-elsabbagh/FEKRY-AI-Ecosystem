@@ -1,0 +1,21 @@
+maximum_escalations: 1
+timeout_ms: 2000
+route_models:
+  rule_based: []
+  lightweight_ml: [intent_tfidf]
+  specialized_nlu: [distilbert_multilingual, marbertv2]
+  small_llm: [qwen3_0_6b_gguf, qwen3_0_6b]
+  advanced_llm: [qwen3_1_7b, nilechat_3b]
+  hybrid_pipeline: [distilbert_multilingual, qwen3_0_6b_gguf]
+minimum_free_mib:
+  intent_tfidf: 32
+  distilbert_multilingual: 800
+  marbertv2: 1300
+  qwen3_0_6b_gguf: 650
+  qwen3_0_6b: 1800
+  qwen3_1_7b: 3600
+  nilechat_3b: 6500
+  whisper_tiny: 350
+  whisper_base: 550
+  tessdata_fast: 80
+confidence_thresholds: {}

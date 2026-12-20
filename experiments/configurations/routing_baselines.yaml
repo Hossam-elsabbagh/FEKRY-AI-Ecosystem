@@ -1,0 +1,6 @@
+status: NOT RUN
+candidates: [specialized_only, llm_only, deterministic_rules, learned_cascade]
+estimators: [logistic_regression, decision_tree, linear_svm, random_forest, multinomial_naive_bayes]
+label_protocol: least_cost_correct_eligible_route
+features: character_tfidf_plus_runtime_metadata
+measure_load_time: true

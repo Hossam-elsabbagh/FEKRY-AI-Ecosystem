@@ -1,0 +1,227 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FEKRY-Routing",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "group_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "enum": [
+        "illustrative_synthetic",
+        "human_authored",
+        "consented_collection",
+        "authorized_public"
+      ]
+    },
+    "review_status": {
+      "enum": [
+        "pending_human_review",
+        "approved",
+        "rejected"
+      ]
+    },
+    "split": {
+      "enum": [
+        "unassigned",
+        "train",
+        "validation",
+        "test",
+        "bench"
+      ]
+    },
+    "linked_command_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "linked_conversation_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "normalized_text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language_form": {
+      "enum": [
+        "egyptian_arabic",
+        "english",
+        "arabic_english_mixed",
+        "arabizi",
+        "arabizi_mixed"
+      ]
+    },
+    "conversation_state": {
+      "type": "object"
+    },
+    "candidate_intent": {
+      "enum": [
+        "create_task",
+        "list_tasks",
+        "update_task",
+        "complete_task",
+        "set_reminder",
+        "update_reminder",
+        "check_availability",
+        "create_event",
+        "reschedule_event",
+        "generate_study_plan",
+        "modify_study_plan",
+        "draft_email",
+        "edit_email",
+        "request_send_email",
+        "save_preference",
+        "get_preferences",
+        "update_preference",
+        "delete_preference",
+        "disable_memory",
+        "disconnect_account",
+        "unsupported_request"
+      ]
+    },
+    "requires_generation": {
+      "type": "boolean"
+    },
+    "requires_context": {
+      "type": "boolean"
+    },
+    "requires_planning": {
+      "type": "boolean"
+    },
+    "candidate_routes": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "rule_based",
+          "lightweight_ml",
+          "specialized_nlu",
+          "small_llm",
+          "advanced_llm",
+          "hybrid_pipeline"
+        ]
+      }
+    },
+    "proposed_route": {
+      "enum": [
+        "rule_based",
+        "lightweight_ml",
+        "specialized_nlu",
+        "small_llm",
+        "advanced_llm",
+        "hybrid_pipeline"
+      ]
+    },
+    "expected_decision": {
+      "enum": [
+        "accept_result",
+        "ask_clarification",
+        "escalate_model",
+        "reject_unsupported"
+      ]
+    },
+    "candidate_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "model_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "correct": {
+            "type": "boolean"
+          },
+          "available": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "model_id",
+          "correct",
+          "available"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "measurements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "model_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "latency_ms": {
+            "type": "number",
+            "minimum": 0
+          },
+          "peak_memory_mib": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "model_id",
+          "latency_ms",
+          "peak_memory_mib"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "available_models": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "validated_route": {
+      "enum": [
+        "rule_based",
+        "lightweight_ml",
+        "specialized_nlu",
+        "small_llm",
+        "advanced_llm",
+        "hybrid_pipeline",
+        null
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "group_id",
+    "source",
+    "review_status",
+    "split",
+    "linked_command_id",
+    "linked_conversation_id",
+    "text",
+    "normalized_text",
+    "language_form",
+    "conversation_state",
+    "candidate_intent",
+    "requires_generation",
+    "requires_context",
+    "requires_planning",
+    "candidate_routes",
+    "proposed_route",
+    "expected_decision",
+    "candidate_results",
+    "measurements",
+    "available_models",
+    "validated_route"
+  ],
+  "additionalProperties": false
+}

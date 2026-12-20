@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "routing_input",
+  "type": "object",
+  "properties": {
+    "modality": {
+      "enum": [
+        "text",
+        "audio",
+        "image"
+      ]
+    },
+    "text": {
+      "type": "string"
+    },
+    "normalized_text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "language_form": {
+      "enum": [
+        "egyptian_arabic",
+        "english",
+        "arabic_english_mixed",
+        "arabizi",
+        "arabizi_mixed",
+        null
+      ]
+    },
+    "available_models": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "tessdata_fast",
+          "whisper_cpp_q5",
+          "whisper_tiny",
+          "whisper_base",
+          "qwen3_0_6b_gguf",
+          "distilbert_multilingual",
+          "marbertv2",
+          "qwen3_0_6b",
+          "qwen3_1_7b",
+          "nilechat_3b",
+          "whisper_small",
+          "intent_tfidf"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "loaded_models": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "tessdata_fast",
+          "whisper_cpp_q5",
+          "whisper_tiny",
+          "whisper_base",
+          "qwen3_0_6b_gguf",
+          "distilbert_multilingual",
+          "marbertv2",
+          "qwen3_0_6b",
+          "qwen3_1_7b",
+          "nilechat_3b",
+          "whisper_small",
+          "intent_tfidf"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "free_memory_mib": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "requires_generation": {
+      "type": "boolean"
+    },
+    "requires_context": {
+      "type": "boolean"
+    },
+    "compound": {
+      "type": "boolean"
+    },
+    "pending_action": {
+      "type": "boolean"
+    },
+    "unsupported": {
+      "type": "boolean"
+    },
+    "missing_fields": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "ambiguous_fields": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "dialogue_act": {
+      "enum": [
+        "new_request",
+        "provide_information",
+        "correct_information",
+        "confirm",
+        "cancel"
+      ]
+    }
+  },
+  "required": [
+    "normalized_text",
+    "language_form"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "modality": {
+            "const": "text"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  ]
+}

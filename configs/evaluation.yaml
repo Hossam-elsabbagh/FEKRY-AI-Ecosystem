@@ -1,0 +1,12 @@
+benchmark: FEKRY-Bench
+status: NOT RUN
+metrics:
+  nlu: [accuracy, macro_f1, precision, recall]
+  slots: [slot_span_f1, normalized_slot_accuracy]
+  speech: [wer, cer, false_activations_per_hour]
+  routing: [routing_accuracy, incorrect_routing_rate, unnecessary_escalation_rate, llm_invocation_rate]
+  systems: [median_latency_ms, p95_latency_ms, peak_ram_mib, storage_bytes, workflow_success]
+protocol:
+  group_disjoint: true
+  frozen_final_benchmark: true
+  measure_cold_and_warm_loads: true

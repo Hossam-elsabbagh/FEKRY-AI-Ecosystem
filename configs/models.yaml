@@ -1,0 +1,496 @@
+{
+  "models": [
+    {
+      "id": "M08",
+      "key": "tessdata_fast",
+      "name": "Tesseract Arabic and English fast data",
+      "family": "ocr",
+      "source": "https://github.com/tesseract-ocr/tessdata_fast",
+      "revision": "87416418657359cb625c412a48b6e1d6d41c29bd",
+      "license": "Apache-2.0",
+      "local_path": "models/pretrained/ocr",
+      "files": [
+        {
+          "name": "ara.traineddata",
+          "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/ara.traineddata"
+        },
+        {
+          "name": "eng.traineddata",
+          "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/eng.traineddata"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/LICENSE"
+        },
+        {
+          "name": "README.md",
+          "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/README.md"
+        }
+      ],
+      "format": "traineddata",
+      "priority": "essential",
+      "routes": [
+        "specialized_nlu"
+      ],
+      "purpose": "Arabic and English OCR",
+      "access": "Public",
+      "quantization": "integer",
+      "future_deployment_format": "traineddata",
+      "limitations": "Requires a compatible Tesseract executable."
+    },
+    {
+      "id": "M07",
+      "key": "whisper_cpp_q5",
+      "name": "Whisper Tiny and Base Q5_1",
+      "family": "asr",
+      "source": "https://huggingface.co/ggerganov/whisper.cpp",
+      "hf_model": "ggerganov/whisper.cpp",
+      "revision": "5359861c739e955e79d9a303bcbc70fb988958b1",
+      "license": "MIT",
+      "local_path": "models/quantized/asr",
+      "files": [
+        {
+          "name": "README.md"
+        },
+        {
+          "name": "ggml-tiny-q5_1.bin"
+        },
+        {
+          "name": "ggml-base-q5_1.bin"
+        }
+      ],
+      "format": "GGML",
+      "priority": "essential",
+      "routes": [
+        "specialized_nlu"
+      ],
+      "purpose": "Quantized ASR",
+      "access": "Public",
+      "quantization": "Q5_1",
+      "future_deployment_format": "whisper.cpp GGML",
+      "limitations": "Upstream checkpoint. FEKRY task accuracy and mobile feasibility remain unmeasured."
+    },
+    {
+      "id": "M03",
+      "key": "whisper_tiny",
+      "name": "Whisper Tiny multilingual",
+      "family": "asr",
+      "source": "https://huggingface.co/openai/whisper-tiny",
+      "hf_model": "openai/whisper-tiny",
+      "revision": "169d4a4341b33bc18d8881c4b69c2e104e1cc0af",
+      "license": "Apache-2.0",
+      "local_path": "models/pretrained/asr/whisper-tiny",
+      "files": [
+        {
+          "name": "README.md"
+        },
+        {
+          "name": "added_tokens.json"
+        },
+        {
+          "name": "config.json"
+        },
+        {
+          "name": "generation_config.json"
+        },
+        {
+          "name": "merges.txt"
+        },
+        {
+          "name": "model.safetensors"
+        },
+        {
+          "name": "normalizer.json"
+        },
+        {
+          "name": "preprocessor_config.json"
+        },
+        {
+          "name": "special_tokens_map.json"
+        },
+        {
+          "name": "tokenizer.json"
+        },
+        {
+          "name": "tokenizer_config.json"
+        },
+        {
+          "name": "vocab.json"
+        }
+      ],
+      "format": "safetensors",
+      "priority": "essential",
+      "routes": [
+        "specialized_nlu"
+      ],
+      "purpose": "Multilingual ASR",
+      "access": "Public",
+      "quantization": null,
+      "future_deployment_format": "ONNX or native format pending benchmarks",
+      "limitations": "Upstream checkpoint. FEKRY task accuracy and mobile feasibility remain unmeasured."
+    },
+    {
+      "id": "M04",
+      "key": "whisper_base",
+      "name": "Whisper Base multilingual",
+      "family": "asr",
+      "source": "https://huggingface.co/openai/whisper-base",
+      "hf_model": "openai/whisper-base",
+      "revision": "e37978b90ca9030d5170a5c07aadb050351a65bb",
+      "license": "Apache-2.0",
+      "local_path": "models/pretrained/asr/whisper-base",
+      "files": [
+        {
+          "name": "README.md"
+        },
+        {
+          "name": "added_tokens.json"
+        },
+        {
+          "name": "config.json"
+        },
+        {
+          "name": "generation_config.json"
+        },
+        {
+          "name": "merges.txt"
+        },
+        {
+          "name": "model.safetensors"
+        },
+        {
+          "name": "normalizer.json"
+        },
+        {
+          "name": "preprocessor_config.json"
+        },
+        {
+          "name": "special_tokens_map.json"
+        },
+        {
+          "name": "tokenizer.json"
+        },
+        {
+          "name": "tokenizer_config.json"
+        },
+        {
+          "name": "vocab.json"
+        }
+      ],
+      "format": "safetensors",
+      "priority": "essential",
+      "routes": [
+        "specialized_nlu"
+      ],
+      "purpose": "Multilingual ASR comparison",
+      "access": "Public",
+      "quantization": null,
+      "future_deployment_format": "ONNX or native format pending benchmarks",
+      "limitations": "Upstream checkpoint. FEKRY task accuracy and mobile feasibility remain unmeasured."
+    },
+    {
+      "id": "M06",
+      "key": "qwen3_0_6b_gguf",
+      "name": "Qwen3-0.6B GGUF",
+      "family": "llm",
+      "source": "https://huggingface.co/ggml-org/Qwen3-0.6B-GGUF",
+      "hf_model": "ggml-org/Qwen3-0.6B-GGUF",
+      "revision": "afe8ad3577aa22500b3cd1c880f153b3b0e1cae8",
+      "license": "Apache-2.0",
+      "local_path": "models/quantized/llm",
+      "files": [
+        {
+          "name": "README.md"
+        },
+        {
+          "name": ".src_sha"
+        },
+        {
+          "name": "Qwen3-0.6B-Q4_0.gguf"
+        }
+      ],
+      "format": "GGUF",
+      "priority": "essential",
+      "routes": [
+        "small_llm",
+        "hybrid_pipeline"
+      ],
+      "purpose": "Quantized generation",
+      "access": "Public",
+      "quantization": "Q4_0",
+      "future_deployment_format": "GGUF",
+      "limitations": "Publisher repository has Q4_0 and no Q4_K_M at the pinned revision."
+    },
+    {
+      "id": "M01",
+      "key": "distilbert_multilingual",
+      "name": "Multilingual DistilBERT",
+      "family": "nlu",
+      "source": "https://huggingface.co/distilbert/distilbert-base-multilingual-cased",
+      "hf_model": "distilbert/distilbert-base-multilingual-cased",
+      "revision": "45c032ab32cc946ad88a166f7cb282f58c753c2e",
+      "license": "Apache-2.0",
+      "local_path": "models/pretrained/nlu/distilbert-multilingual",
+      "files": [
+        {
+          "name": "README.md"
+        },
+        {
+          "name": "config.json"
+        },
+        {
+          "name": "model.safetensors"
+        },
+        {
+          "name": "tokenizer.json"
+        },
+        {
+          "name": "tokenizer_config.json"
+        },
+        {
+          "name": "vocab.txt"
+        }
+      ],
+      "format": "safetensors",
+      "priority": "essential",
+      "routes": [
+        "specialized_nlu",
+        "hybrid_pipeline"
+      ],
+      "purpose": "Multilingual encoder for future intent and slot heads",
+      "access": "Public",
+      "quantization": null,
+      "future_deployment_format": "ONNX or native format pending benchmarks",
+      "limitations": "Upstream checkpoint. FEKRY task accuracy and mobile feasibility remain unmeasured."
+    },
+    {
+      "id": "M02",
+      "key": "marbertv2",
+      "name": "MARBERTv2",
+      "family": "nlu",
+      "source": "https://huggingface.co/UBC-NLP/MARBERTv2",
+      "hf_model": "UBC-NLP/MARBERTv2",
+      "revision": "fe88db9db8ccdb0c4e1627495f405c44a5f89066",
+      "license": null,
+      "local_path": "models/pretrained/nlu/marbertv2",
+      "files": [
+        {
+          "name": "README.md"
+        },
+        {
+          "name": "config.json"
+        },
+        {
+          "name": "pytorch_model.bin"
+        },
+        {
+          "name": "special_tokens_map.json"
+        },
+        {
+          "name": "tokenizer_config.json"
+        },
+        {
+          "name": "vocab.txt"
+        }
+      ],
+      "format": "pytorch",
+      "priority": "essential",
+      "routes": [
+        "specialized_nlu"
+      ],
+      "purpose": "Dialectal Arabic encoder",
+      "access": "Public research checkpoint. Explicit weight license not identified in publisher repositories.",
+      "quantization": null,
+      "future_deployment_format": "ONNX or native format pending benchmarks",
+      "limitations": "Publisher describes public scientific use. Confirm weight license before redistribution. Requires PyTorch weights-only loading."
+    },
+    {
+      "id": "M05",
+      "key": "qwen3_0_6b",
+      "name": "Qwen3-0.6B",
+      "family": "llm",
+      "source": "https://huggingface.co/Qwen/Qwen3-0.6B",
+      "hf_model": "Qwen/Qwen3-0.6B",
+      "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+      "license": "Apache-2.0",
+      "local_path": "models/pretrained/llm/qwen3-0.6b",
+      "files": [
+        {
+          "name": "README.md"
+        },
+        {
+          "name": "LICENSE"
+        },
+        {
+          "name": "config.json"
+        },
+        {
+          "name": "generation_config.json"
+        },
+        {
+          "name": "merges.txt"
+        },
+        {
+          "name": "model.safetensors"
+        },
+        {
+          "name": "tokenizer.json"
+        },
+        {
+          "name": "tokenizer_config.json"
+        },
+        {
+          "name": "vocab.json"
+        }
+      ],
+      "format": "safetensors",
+      "priority": "essential",
+      "routes": [
+        "small_llm"
+      ],
+      "purpose": "Local generation and extraction",
+      "access": "Public",
+      "quantization": null,
+      "future_deployment_format": "GGUF",
+      "limitations": "Upstream checkpoint. FEKRY task accuracy and mobile feasibility remain unmeasured."
+    },
+    {
+      "id": "M09",
+      "key": "qwen3_1_7b",
+      "name": "Qwen3-1.7B",
+      "family": "llm",
+      "source": "https://huggingface.co/Qwen/Qwen3-1.7B",
+      "hf_model": "Qwen/Qwen3-1.7B",
+      "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+      "license": "Apache-2.0",
+      "local_path": "models/pretrained/llm/qwen3-1.7b",
+      "files": [
+        {
+          "name": "README.md"
+        },
+        {
+          "name": "LICENSE"
+        },
+        {
+          "name": "config.json"
+        },
+        {
+          "name": "generation_config.json"
+        },
+        {
+          "name": "merges.txt"
+        },
+        {
+          "name": "model-00001-of-00002.safetensors"
+        },
+        {
+          "name": "model-00002-of-00002.safetensors"
+        },
+        {
+          "name": "model.safetensors.index.json"
+        },
+        {
+          "name": "tokenizer.json"
+        },
+        {
+          "name": "tokenizer_config.json"
+        },
+        {
+          "name": "vocab.json"
+        }
+      ],
+      "format": "safetensors",
+      "priority": "optional",
+      "routes": [
+        "advanced_llm"
+      ],
+      "purpose": "Optional higher-capacity generation",
+      "access": "Public",
+      "quantization": null,
+      "future_deployment_format": "GGUF",
+      "limitations": "Upstream checkpoint. FEKRY task accuracy and mobile feasibility remain unmeasured."
+    },
+    {
+      "id": "M10",
+      "key": "nilechat_3b",
+      "name": "NileChat-3B",
+      "family": "llm",
+      "source": "https://huggingface.co/UBC-NLP/NileChat-3B",
+      "hf_model": "UBC-NLP/NileChat-3B",
+      "revision": "af10fe47f6fb389097fba9904c9892ba65a5854b",
+      "license": "Qwen Research License (publisher tag: qwen-research)",
+      "local_path": "models/pretrained/llm/nilechat-3b",
+      "files": [],
+      "format": "safetensors",
+      "priority": "optional",
+      "routes": [
+        "advanced_llm"
+      ],
+      "purpose": "Optional Egyptian Arabic generation",
+      "access": "Hugging Face gated, review publisher terms and request approved access",
+      "quantization": null,
+      "future_deployment_format": "GGUF",
+      "limitations": "Upstream checkpoint. FEKRY task accuracy and mobile feasibility remain unmeasured.",
+      "manual_only": true
+    },
+    {
+      "id": "M11",
+      "key": "whisper_small",
+      "name": "Whisper Small multilingual",
+      "family": "asr",
+      "source": "https://huggingface.co/openai/whisper-small",
+      "hf_model": "openai/whisper-small",
+      "revision": "973afd24965f72e36ca33b3055d56a652f456b4d",
+      "license": "Apache-2.0",
+      "local_path": "models/pretrained/asr/whisper-small",
+      "files": [
+        {
+          "name": "README.md"
+        },
+        {
+          "name": "added_tokens.json"
+        },
+        {
+          "name": "config.json"
+        },
+        {
+          "name": "generation_config.json"
+        },
+        {
+          "name": "merges.txt"
+        },
+        {
+          "name": "model.safetensors"
+        },
+        {
+          "name": "normalizer.json"
+        },
+        {
+          "name": "preprocessor_config.json"
+        },
+        {
+          "name": "special_tokens_map.json"
+        },
+        {
+          "name": "tokenizer.json"
+        },
+        {
+          "name": "tokenizer_config.json"
+        },
+        {
+          "name": "vocab.json"
+        }
+      ],
+      "format": "safetensors",
+      "priority": "optional",
+      "routes": [
+        "specialized_nlu"
+      ],
+      "purpose": "Optional higher-capacity ASR",
+      "access": "Public",
+      "quantization": null,
+      "future_deployment_format": "ONNX or native format pending benchmarks",
+      "limitations": "Upstream checkpoint. FEKRY task accuracy and mobile feasibility remain unmeasured."
+    }
+  ]
+}

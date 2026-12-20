@@ -1,0 +1,72 @@
+email|ar|اكتبلي مسودة ميل عن {item} قبل {when}|خلّي عندي ميل جاهز للمراجعة يخص {item} وميعاده {when}|محتاج أصيغ رسالة بخصوص {item} علشان أراجعها {when}
+email|mix|جهز draft عن {item} قبل {when}|لما أفتح Gmail {when} عايز ألاقي مسودة عن {item}|محتاج نص email أراجعه {when} بخصوص {item}
+email|az|ektebly mosawadet mail 3an {item} abl {when}|5ally 3andy mail gahz lel morag3a 3an {item} {when}|me7tag asegh resala 3an {item} 3ashan arage3ha {when}
+email|en|Draft an email about {item} for {when}|Put together a message on {item} that I can review {when}|I need a draft concerning {item}, ready for my review {when}
+reminders|ar|فكرني بـ{item} {when}|متخلينيش أنسى {item} لما ييجي {when}|لما ييجي {when} ابقى نبهني على {item}
+reminders|mix|اعملي reminder لـ{item} {when}|عايز notification {when} عشان {item}|حط {item} عندك كتذكير في الschedule بتاع {when}
+reminders|az|fakarny be {item} {when}|mat5alenish ansa {item} lama yegy {when}|lama yegy {when} nabbahny 3ala {item}
+reminders|en|Remind me about {item} {when}|I don't want to forget {item} on {when}, so give me a reminder|When {when} comes around, give me a nudge about {item}
+youtube|ar|دورلي على فيديو عن {item} عشان أشوفه {when}|عايز ألاقي شرح مصور لـ{item} أتفرج عليه {when}|هتلاقيلي فيديو يتكلم عن {item} أتفرج عليه {when}؟
+youtube|mix|اعمل search على YouTube عن {item} عشان أتفرج {when}|هاتلي video عن {item} من يوتيوب لفرجة {when}|عندي وقت {when}، ممكن تدور على tutorial عن {item} على يوتيوب؟
+youtube|az|dawar 3ala video 3an {item} 3ashan ashoofeih {when}|3ayez ala2y shar7 mosawar le {item} atfarag 3aleih {when}|momken tela2eely video beyetkalem 3an {item} lel forget {when}
+youtube|en|Search for a YouTube video about {item} to watch {when}|Find a video explaining {item} for my viewing on {when}|I have time {when}; could you look up a YouTube tutorial on {item}?
+music|ar|شغلي أغنية {item} {when}|نفسي أسمع {item} لما ييجي {when}|حطلي {item} أول ما أبدأ أسمع {when}
+music|mix|عايز song اسمها {item} على Spotify {when}|اعمل play لـ{item} من سبوتيفاي {when}|عندي وقت أسمع music {when}، شغللي {item}
+music|az|shaghaly oghneyet {item} {when}|nefsy asma3 {item} lama yegy {when}|7otly {item} awel ma abda2 asma3 {when}
+music|en|Play the song {item} on Spotify {when}|I'd like to listen to {item} when {when} comes around|Start the music session on {when} with {item}
+messages|ar|اكتبلي رسالة عن {item} أراجعها {when}|عايز مسودة رسالة قصيرة بخصوص {item} قبل {when}|جهز صيغة رسالة أقول فيها كلام عن {item} لما ييجي {when}
+messages|mix|اكتبلي SMS عن {item} أراجعها {when}|جهز message قصيرة بخصوص {item} قبل {when}|خليني أشوف draft الرسالة عن {item} {when}
+messages|az|ektebly resala 3an {item} arage3ha {when}|3ayez mosawadet resala 2osayara be5osos {item} abl {when}|gahhez seeghet resala 3an {item} lama yegy {when}
+messages|en|Compose a text about {item} for me to review {when}|Put together a short SMS on {item} before {when}|I want to preview a text message on {item} when {when} comes around
+calls|ar|اتصل بـ{item} {when}|لما ييجي {when} اعمللي مكالمة مع {item}|عايز أكلم {item} في التليفون {when}
+calls|mix|اعمل call لـ{item} {when}|{when} عايز أكلم {item} من الcontacts|ممكن تدق لـ{item} من الphone {when}؟
+calls|az|ettesel be {item} {when}|lama yegy {when} e3melly mokalma ma3 {item}|3ayez akallem {item} fel telephone {when}
+calls|en|Call {item} {when}|When {when} comes around, get {item} on the phone|Could you dial {item} from my contacts {when}?
+alarms|ar|اضبط منبه لـ{item} {when}|صحيني علشان {item} {when}|عايز منبه يرن {when} عشان {item}
+alarms|mix|اعمل alarm عشان {item} {when}|{when} عايز wake-up alarm لـ{item}|ظبطلي تنبيه في الclock {when} بسبب {item}
+alarms|az|ezbot monabbeh le {item} {when}|sa77eeny 3ashan {item} {when}|3ayez monabbeh yeren {when} 3ashan {item}
+alarms|en|Set an alarm for {item} on {when}|Wake me up for {item} when {when} comes around|I need my alarm to go off {when} because of {item}
+weather|ar|الجو في {item} عامل إيه {when}؟|عايز أعرف توقعات الجو لـ{item} لما ييجي {when}|{when}، الطقس في {item} هيبقى شكله إيه؟
+weather|mix|إيه الweather في {item} {when}؟|هات توقعات الforecast بتاع {item} لـ{when}|محتاج weather update عن {item} لما ييجي {when}
+weather|az|el gaw fe {item} 3amel eh {when}|3ayez a3raf tawa2o3at el gaw le {item} lama yegy {when}|{when} el ta2s fe {item} hayeb2a shaklo eh
+weather|en|What's the forecast for {item} on {when}?|Can you look up how the weather in {item} is shaping up for {when}?|When I'm in {item} on {when}, what weather should I expect?
+calendar|ar|حط {item} في التقويم {when}|ضيفلي ميعاد {item} لما ييجي {when}|{when} عندي {item}، سجله في الجدول
+calendar|mix|حط event لـ{item} في calendar {when}|اعمل calendar entry لـ{item} لما ييجي {when}|{when} عندي {item}، ثبته في الcalendar
+calendar|az|7ot {item} fel ta2weem {when}|deefly me3ad {item} lama yegy {when}|{when} 3andy {item} sagelo fel gadwal
+calendar|en|Add {item} to my calendar for {when}|Put a calendar entry for {item} on {when}|I'm doing {item} on {when}; block it out on my calendar
+tasks|ar|ضيف مهمة {item} لـ{when}|اكتب {item} ضمن الحاجات اللي ورايا {when}|لما أبص على المهام بتاعة {when} عايز ألاقي {item}
+tasks|mix|ضيف task اسمها {item} لـ{when}|حط {item} في الto-do list بتاعة {when}|عايز أشوف {item} في الtasks لما ييجي {when}
+tasks|az|deef mohemmet {item} le {when}|ekteb {item} demn el 7agat elly waraya {when}|lama abos 3al maham beta3et {when} 3ayez ala2y {item}
+tasks|en|Add a task called {item} for {when}|Put {item} on my to-do list for {when}|I want {item} to show up when I check my tasks on {when}
+study|ar|اعملي خطة مذاكرة لـ{item} ابتديها {when}|رتبلي مذاكرة {item} من أول {when}|عايز أقسم مذاكرة {item} على كام قعدة من {when}
+study|mix|اعملي study plan لـ{item} أبدأ {when}|نظم الstudy sessions لمادة {item} ابتداء من {when}|من {when} محتاج schedule مذاكرة لـ{item}
+study|az|e3melly 5etet moz akra le {item} abtedeha {when}|ratebly mozakret {item} men awel {when}|3ayez a2asem mozakret {item} 3ala kam 2a3da men {when}
+study|en|Make me a study plan for {item} starting {when}|Help me schedule study sessions for {item} from {when}|Break up my {item} studying into sessions starting on {when}
+memory|ar|افتكر إني بفضل {item} من {when}|خلي في بالك تفضيلي لـ{item} لما ييجي {when}|سجل عندك إن اختياري هو {item} ابتداء من {when}
+memory|mix|اعمل save للتفضيل بتاعي، {item} من {when}|خلي {item} في الpreferences بتاعتي من {when}|سجل {item} كـdefault preference بتاعتي من {when}
+memory|az|efteker enny bafaddal {item} men {when}|5ally fe balak tafdeely le {item} lama yegy {when}|sagel 3andak en e5teyary howa {item} ebtedaa men {when}
+memory|en|Remember that I prefer {item} starting {when}|Keep my preference for {item} in mind from {when}|Save {item} as my preference effective {when}
+conversation|ar|ممكن تشرحلي أساسيات {item} لو هبدأ أقراه {when}؟|لو هاقرأ عن {item} {when} تنصحني أفهم إيه الأول؟|قولي فكرة سهلة أبدأ بيها عن {item} قبل {when}
+conversation|mix|ممكن تديني overview عن {item} قبل مذاكرة {when}؟|عايز quick explanation عن {item} عشان أبدأ {when}|منين أبدأ لو هدور على basics بتاعة {item} {when}؟
+conversation|az|momken teshra7ly asasiyat {item} law habda2 a2ra 3anno {when}|law ha2ra 3an {item} {when} tensa7ny afham eh el awel|olly fekra sahla abda2 beeha 3an {item} abl {when}
+conversation|en|Could you explain the basics of {item} before I study it on {when}?|If I'm reading up on {item} on {when}, what should I understand first?|Give me a simple starting point for learning {item} before {when}
+device|ar|علي صوت {item} {when}|عايز صوت {item} أعلى لما ييجي {when}|لما أستخدم {item} {when} زودلي صوت التطبيق
+device|mix|علي الvolume بتاع {item} {when}|زود الصوت في الapp {item} لما ييجي {when}|{when} وأنا فاتح {item}، محتاج volume أعلى
+device|az|3ally soot {item} {when}|3ayez soot {item} a3la lama yegy {when}|lama asta5dem {item} {when} zawedly soot el app
+device|en|Turn up the volume in {item} on {when}|I want {item} to be louder when {when} comes around|When I'm using {item} on {when}, raise the app volume
+multi_step|ar|ضيف {item} للمهام {when} وبعدين فكرني بيها|اكتب {item} في قائمة {when} ولما تخلص اعملي تذكير|لما تحط {item} ضمن مهام {when} ابقى نبهني عليها كمان
+multi_step|mix|ضيف task لـ{item} {when} وبعدين اعمل reminder|أول حاجة حط {item} في الto-do list بتاعة {when}، وبعدها اعمل تذكير|لما تخلص إضافة task {item} لـ{when} ابعتلي notification تذكرني
+multi_step|az|deef {item} lel maham {when} w ba3deen fakarny beeha|ekteb {item} fe 2aymet {when} w lama te5las e3melly tazkeer|lama te7ot {item} demn maham {when} eb2a nabbahny 3aleiha kaman
+multi_step|en|Add {item} to my tasks for {when} and then set a reminder for it|Put {item} on my list for {when}; once it's there, remind me about it|When you've added {item} to my tasks for {when}, create a reminder too
+context|ar|لا، خليها {when}|قصدي غير الميعاد لـ{when}|معلش، ينفع تبقى {when}؟
+context|mix|لا، انقل الreminder لـ{when}|قصدي خلي الdate {when}|معلش اعمل update ليها لـ{when}
+context|az|la2 5aleeha {when}|2asdy ghayar el me3ad le {when}|ma3lesh yenfa3 teb2a {when}
+context|en|No, move it to {when}|I meant change the date to {when}|Could you make it {when} instead?
+ambiguous|ar|فكرني بـ{item} الساعة {when}|نبهني لما الساعة تبقى {when} عشان {item}|عايز تذكير لـ{item} عند {when} بالظبط
+ambiguous|mix|ظبط reminder لـ{item} الساعة {when}|عايز notification الساعة {when} بخصوص {item}|خلي {item} في الreminder list على {when}
+ambiguous|az|fakarny be {item} el sa3a {when}|nabbahny lama el sa3a teb2a {when} 3ashan {item}|3ayez tazkeer le {item} 3and {when} belzabt
+ambiguous|en|Remind me about {item} at {when}|Give me a reminder for {item} when the clock hits {when}|Nudge me about {item} at exactly {when}
+unsupported|ar|ادفع من حسابي رسوم {item} {when}|عايزك تحول فلوس عشان {item} في {when}|خلّصلي الدفع بتاع {item} من البنك قبل {when}
+unsupported|mix|اعمل bank transfer عشان {item} {when}|ادفع payment بتاعة {item} من حسابي {when}|محتاج تدفع fees بتاعة {item} من البنك قبل {when}
+unsupported|az|edfa3 men 7esaby rosoom {item} {when}|3ayzak te7awel feloos 3ashan {item} fe {when}|5allasly el daf3 beta3 {item} men el bank abl {when}
+unsupported|en|Pay the fee for {item} from my bank account on {when}|Transfer money from my account for {item} on {when}|I need you to settle the payment for {item} from my bank before {when}

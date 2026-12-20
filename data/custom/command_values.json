@@ -1,0 +1,608 @@
+{
+  "activity": [
+    [
+      "مراجعة الجبر",
+      "algebra review",
+      "morag3et el gabr"
+    ],
+    [
+      "تسليم تقرير الفيزياء",
+      "physics report submission",
+      "tasleem ta2reer el fizya"
+    ],
+    [
+      "قراءة فصل قواعد البيانات",
+      "database chapter reading",
+      "2erayet fasl 2awa3ed el bayanat"
+    ],
+    [
+      "حل تمارين التفاضل",
+      "calculus exercises",
+      "7al tamareen el tafadol"
+    ],
+    [
+      "تحضير عرض الشبكات",
+      "networking presentation prep",
+      "ta7deer 3ard el shabakat"
+    ],
+    [
+      "ترتيب ملاحظات الإحصاء",
+      "statistics notes cleanup",
+      "tarteeb molahazat el e7sa"
+    ],
+    [
+      "مراجعة برمجة بايثون",
+      "Python programming review",
+      "morag3et barmaget Python"
+    ],
+    [
+      "مناقشة واجب الذكاء الاصطناعي",
+      "AI homework discussion",
+      "mona2ashet wageb el zaka2 el estena3y"
+    ],
+    [
+      "تجربة معمل الإلكترونيات",
+      "electronics lab experiment",
+      "tagrebet ma3mal el elektroniyat"
+    ],
+    [
+      "تسليم واجب الخوارزميات",
+      "algorithms assignment submission",
+      "tasleem wageb el 5awarezmeyat"
+    ],
+    [
+      "مراجعة حساب المثلثات",
+      "trigonometry review",
+      "morag3et 7esab el mosallasat"
+    ],
+    [
+      "قراءة في أمن المعلومات",
+      "information security reading",
+      "2eraya fe amn el ma3lomat"
+    ],
+    [
+      "مراجعة الاقتصاد",
+      "economics review",
+      "morag3et el e2tesad"
+    ],
+    [
+      "مراجعة هندسة البرمجيات",
+      "software engineering review",
+      "morag3et handaset el baramgeyat"
+    ]
+  ],
+  "subject": [
+    [
+      "الجبر",
+      "algebra",
+      "el gabr"
+    ],
+    [
+      "الفيزياء",
+      "physics",
+      "el fizya"
+    ],
+    [
+      "قواعد البيانات",
+      "databases",
+      "2awa3ed el bayanat"
+    ],
+    [
+      "التفاضل",
+      "calculus",
+      "el tafadol"
+    ],
+    [
+      "الشبكات",
+      "networking",
+      "el shabakat"
+    ],
+    [
+      "الإحصاء",
+      "statistics",
+      "el e7sa"
+    ],
+    [
+      "برمجة بايثون",
+      "Python programming",
+      "barmaget Python"
+    ],
+    [
+      "الذكاء الاصطناعي",
+      "AI",
+      "el zaka2 el estena3y"
+    ],
+    [
+      "الإلكترونيات",
+      "electronics",
+      "el elektroniyat"
+    ],
+    [
+      "الخوارزميات",
+      "algorithms",
+      "el 5awarezmeyat"
+    ],
+    [
+      "حساب المثلثات",
+      "trigonometry",
+      "7esab el mosallasat"
+    ],
+    [
+      "أمن المعلومات",
+      "information security",
+      "amn el ma3lomat"
+    ],
+    [
+      "الاقتصاد",
+      "economics",
+      "el e2tesad"
+    ],
+    [
+      "هندسة البرمجيات",
+      "software engineering",
+      "handaset el baramgeyat"
+    ]
+  ],
+  "period": [
+    [
+      "النهارده",
+      "today",
+      "elnaharda"
+    ],
+    [
+      "بكرة",
+      "tomorrow",
+      "bokra"
+    ],
+    [
+      "بعد بكرة",
+      "the day after tomorrow",
+      "ba3d bokra"
+    ],
+    [
+      "الأسبوع ده",
+      "this week",
+      "el osboo3 dah"
+    ],
+    [
+      "الأسبوع الجاي",
+      "next week",
+      "el osboo3 el gay"
+    ],
+    [
+      "ويك إند الأسبوع ده",
+      "this weekend",
+      "weekend el osboo3 dah"
+    ],
+    [
+      "من الأحد للتلات",
+      "from Sunday to Tuesday",
+      "men el a7ad lel talat"
+    ],
+    [
+      "من الأربع للخميس",
+      "from Wednesday to Thursday",
+      "men el arba3 lel 5amees"
+    ],
+    [
+      "صباح الحد",
+      "Sunday morning",
+      "saba7 el 7ad"
+    ],
+    [
+      "بعد ضهر الاتنين",
+      "Monday afternoon",
+      "ba3d dohr el etneen"
+    ],
+    [
+      "التلات بالليل",
+      "Tuesday evening",
+      "el talat belleil"
+    ],
+    [
+      "قبل الضهر يوم الأربع",
+      "before noon Wednesday",
+      "2abl el dohr yom el arba3"
+    ],
+    [
+      "الخميس الصبح",
+      "Thursday morning",
+      "el 5amees el sob7"
+    ],
+    [
+      "الجمعة بعد الضهر",
+      "Friday afternoon",
+      "el gom3a ba3d el dohr"
+    ]
+  ],
+  "preference": [
+    [
+      "وقت المذاكرة",
+      "study time",
+      "wa2t el mozakra"
+    ],
+    [
+      "مدة الجلسة",
+      "session length",
+      "moddet el galsa"
+    ],
+    [
+      "شكل التاريخ",
+      "date format",
+      "shakl el taree5"
+    ],
+    [
+      "لغة الرد",
+      "response language",
+      "loghet el rad"
+    ],
+    [
+      "وقت التنبيه",
+      "reminder time",
+      "wa2t el tanbeeh"
+    ],
+    [
+      "نوع الشرح",
+      "explanation style",
+      "no3 el shar7"
+    ],
+    [
+      "ترتيب المهام",
+      "task ordering",
+      "tarteeb el maham"
+    ],
+    [
+      "بداية الأسبوع",
+      "start of week",
+      "bedayet el osboo3"
+    ],
+    [
+      "تنسيق الساعات",
+      "clock format",
+      "tansee2 el sa3at"
+    ],
+    [
+      "طول الرد",
+      "answer length",
+      "tool el rad"
+    ],
+    [
+      "الوقت بين الجلسات",
+      "break length",
+      "el wa2t been el galasat"
+    ],
+    [
+      "الوضع الليلي",
+      "dark mode",
+      "el wad3 el leily"
+    ],
+    [
+      "عدد جلسات المذاكرة",
+      "study session count",
+      "3adad galasat el mozakra"
+    ],
+    [
+      "المكان المعتاد للمذاكرة",
+      "usual study place",
+      "el makan el mo3tad lel mozakra"
+    ]
+  ],
+  "value": [
+    [
+      "الصبح",
+      "morning",
+      "el sob7"
+    ],
+    [
+      "30 دقيقة",
+      "30 minutes",
+      "30 de2ee2a"
+    ],
+    [
+      "يوم ثم شهر",
+      "day then month",
+      "yom somma shahr"
+    ],
+    [
+      "المصري",
+      "Egyptian Arabic",
+      "el masry"
+    ],
+    [
+      "قبل الموعد بساعة",
+      "one hour early",
+      "2abl el ma3ad be sa3a"
+    ],
+    [
+      "أمثلة قصيرة",
+      "short examples",
+      "amsela 2osayara"
+    ],
+    [
+      "حسب الأولوية",
+      "by priority",
+      "7asab el awlaweya"
+    ],
+    [
+      "السبت",
+      "Saturday",
+      "el sabt"
+    ],
+    [
+      "نظام 24 ساعة",
+      "24-hour clock",
+      "nezam 24 sa3a"
+    ],
+    [
+      "مختصر",
+      "concise",
+      "mo5tasar"
+    ],
+    [
+      "10 دقايق",
+      "10 minutes",
+      "10 da2aye2"
+    ],
+    [
+      "مفعّل",
+      "on",
+      "mofa33al"
+    ],
+    [
+      "3 جلسات",
+      "3 sessions",
+      "3 galasat"
+    ],
+    [
+      "المكتبة",
+      "library",
+      "el maktaba"
+    ]
+  ],
+  "provider": [
+    [
+      "Gmail الشخصي",
+      "personal Gmail",
+      "Gmail el sha5sy"
+    ],
+    [
+      "Gmail الشغل",
+      "work Gmail",
+      "Gmail el sho3'l"
+    ],
+    [
+      "Gmail الجامعة",
+      "university Gmail",
+      "Gmail el gam3a"
+    ],
+    [
+      "Gmail الفريق",
+      "team Gmail",
+      "Gmail el faree2"
+    ],
+    [
+      "Gmail التدريب",
+      "internship Gmail",
+      "Gmail el tadreeb"
+    ],
+    [
+      "Gmail الاحتياطي",
+      "backup Gmail",
+      "Gmail el e7teya6y"
+    ],
+    [
+      "Gmail المشروع",
+      "project Gmail",
+      "Gmail el mashroo3"
+    ],
+    [
+      "Google Calendar الشخصي",
+      "personal Google Calendar",
+      "Google Calendar el sha5sy"
+    ],
+    [
+      "Google Calendar الشغل",
+      "work Google Calendar",
+      "Google Calendar el sho3'l"
+    ],
+    [
+      "Google Calendar الجامعة",
+      "university Google Calendar",
+      "Google Calendar el gam3a"
+    ],
+    [
+      "Google Calendar الفريق",
+      "team Google Calendar",
+      "Google Calendar el faree2"
+    ],
+    [
+      "Google Calendar التدريب",
+      "internship Google Calendar",
+      "Google Calendar el tadreeb"
+    ],
+    [
+      "Google Calendar الاحتياطي",
+      "backup Google Calendar",
+      "Google Calendar el e7teya6y"
+    ],
+    [
+      "Google Calendar المشروع",
+      "project Google Calendar",
+      "Google Calendar el mashroo3"
+    ]
+  ],
+  "privacy": [
+    [
+      "عايز أبدأ من جديد",
+      "I want a fresh start",
+      "3ayez abda men gedeed"
+    ],
+    [
+      "بستخدم جهاز مشترك",
+      "I use a shared device",
+      "basta5dem gehaz moshtarak"
+    ],
+    [
+      "مش عايز تخصيص",
+      "I do not want personalization",
+      "mesh 3ayez ta5sees"
+    ],
+    [
+      "ده حساب تجريبي",
+      "this is a test account",
+      "dah 7esab tagreeby"
+    ],
+    [
+      "باستعير الجهاز",
+      "I am borrowing this device",
+      "basta3eer el gehaz"
+    ],
+    [
+      "محتاج خصوصية أكتر",
+      "I need more privacy",
+      "me7tag 5osooseya aktar"
+    ],
+    [
+      "هستخدم المساعد مرة واحدة",
+      "I will use the assistant once",
+      "hastakhdem el mosa3ed marra wa7da"
+    ],
+    [
+      "بجرّب إعدادات الخصوصية",
+      "I am testing the privacy settings",
+      "bagarrab e3dadat el 5osooseya"
+    ],
+    [
+      "ده وضع العرض",
+      "this is a demo",
+      "dah wad3 el 3ard"
+    ],
+    [
+      "مش عايز حفظ تفضيلاتي",
+      "I do not want my preferences saved",
+      "mesh 3ayez 7efz tafdeelaty"
+    ],
+    [
+      "هشارك الجهاز مع حد",
+      "I will share the device",
+      "hasharek el gehaz ma3 7ad"
+    ],
+    [
+      "عايز أستخدمه من غير تخصيص",
+      "I want to use it without personalization",
+      "3ayez astakhdemo men 3'eer ta5sees"
+    ],
+    [
+      "بعمل اختبار مؤقت",
+      "I am running a temporary test",
+      "ba3mel e5tebar moa2at"
+    ],
+    [
+      "الملف ده للعرض بس",
+      "this profile is for demonstration only",
+      "el malaf dah lel 3ard bas"
+    ]
+  ],
+  "unsupported": [
+    [
+      "تشغيل أغنية",
+      "playing a song",
+      "tash3'eel o3'neya"
+    ],
+    [
+      "طلب تاكسي",
+      "booking a taxi",
+      "talab taksy"
+    ],
+    [
+      "توقع حالة الجو",
+      "checking the weather forecast",
+      "tawa22o3 7alet el gaw"
+    ],
+    [
+      "رفع صوت الجهاز",
+      "raising the device volume",
+      "raf3 soot el gehaz"
+    ],
+    [
+      "تشغيل التكييف",
+      "switching on the air conditioner",
+      "tash3'eel el takyeef"
+    ],
+    [
+      "طلب وجبة توصيل",
+      "ordering food delivery",
+      "talab wagbet tawseel"
+    ],
+    [
+      "تغيير خلفية الشاشة",
+      "changing the wallpaper",
+      "ta3'yeer 5alfeyet el shasha"
+    ],
+    [
+      "استخراج تذكرة طيران",
+      "booking a flight ticket",
+      "este5rag tazkaret teayaran"
+    ],
+    [
+      "لعب شطرنج",
+      "playing chess",
+      "le3b shatarang"
+    ],
+    [
+      "تحويل عملة",
+      "performing a currency conversion",
+      "ta7weel 3omla"
+    ],
+    [
+      "حجز فندق",
+      "booking a hotel",
+      "7agz fondo2"
+    ],
+    [
+      "تعديل صورة شخصية",
+      "editing a profile picture",
+      "ta3deel soora sha5seya"
+    ],
+    [
+      "فتح الكاميرا",
+      "opening the camera",
+      "fat7 el camera"
+    ],
+    [
+      "تشغيل مسلسل",
+      "playing a series",
+      "tash3'eel mosalsal"
+    ],
+    [
+      "معرفة نتيجة مباراة",
+      "looking up a match score",
+      "ma3refet nateget mobara"
+    ],
+    [
+      "توصيل سماعة بلوتوث",
+      "connecting Bluetooth headphones",
+      "tawseel sama3et Bluetooth"
+    ],
+    [
+      "تغيير سطوع الشاشة",
+      "changing screen brightness",
+      "ta3'yeer sotoo3 el shasha"
+    ],
+    [
+      "طباعة صورة",
+      "printing an image",
+      "teba3et soora"
+    ],
+    [
+      "قص فيديو",
+      "trimming a video",
+      "2as video"
+    ],
+    [
+      "تشغيل خريطة الطريق",
+      "starting turn-by-turn navigation",
+      "tash3'eel 5areetet el taree2"
+    ]
+  ]
+}

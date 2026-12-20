@@ -1,0 +1,380 @@
+{
+  "create_task": {
+    "ar": [
+      "ضيف مهمة {task_title}",
+      "اكتب {task_title} في المهام"
+    ],
+    "en": [
+      "Add a task called {task_title}",
+      "Put {task_title} on my task list"
+    ],
+    "mix": [
+      "ضيف task اسمها {task_title}",
+      "حط {task_title} في task list"
+    ],
+    "az": [
+      "deef mohemmet {task_title}",
+      "ekteb {task_title} fel maham"
+    ]
+  },
+  "list_tasks": {
+    "ar": [
+      "وريني المهام بتاعة {availability_period}",
+      "إيه المهام اللي عليا {availability_period}؟"
+    ],
+    "en": [
+      "Show my tasks for {availability_period}",
+      "What tasks do I have {availability_period}?"
+    ],
+    "mix": [
+      "وريني الـtasks بتاعة {availability_period}",
+      "إيه اللي على task list {availability_period}؟"
+    ],
+    "az": [
+      "wareeny el maham beta3et {availability_period}",
+      "eh el maham elly 3alaya {availability_period}?"
+    ]
+  },
+  "update_task": {
+    "ar": [
+      "خلّي مهمة {task_ref} أول حاجة في القائمة",
+      "عدّل أولوية مهمة {task_ref} وخليها عالية"
+    ],
+    "en": [
+      "Move the task {task_ref} to the top of my list",
+      "Set the priority of {task_ref} to high"
+    ],
+    "mix": [
+      "طلّع task {task_ref} فوق في الـlist",
+      "خلّي priority مهمة {task_ref} عالية"
+    ],
+    "az": [
+      "khally mohemmet {task_ref} awel 7aga fel 2ayma",
+      "3adel awlaweyet mohemmet {task_ref} we khaleha 3alya"
+    ]
+  },
+  "complete_task": {
+    "ar": [
+      "علّم مهمة {task_ref} إنها خلصت",
+      "شيل {task_ref} من المهام اللي لسه مخلصتش"
+    ],
+    "en": [
+      "Mark the task {task_ref} as done",
+      "Check off {task_ref}"
+    ],
+    "mix": [
+      "اعمل mark as done لمهمة {task_ref}",
+      "خلّي task {task_ref} completed"
+    ],
+    "az": [
+      "3allem mohemmet {task_ref} enaha 5elset",
+      "sheel {task_ref} men el maham elly lesa ma5elsetsh"
+    ]
+  },
+  "set_reminder": {
+    "ar": [
+      "فكّرني بمهمة {task_title} {date_expression} الساعة {time_expression}",
+      "اعملي تذكير لمهمة {task_title} {date_expression} الساعة {time_expression}"
+    ],
+    "en": [
+      "Remind me about {task_title} on {date_expression} at {time_expression}",
+      "Set a reminder for {task_title} on {date_expression} at {time_expression}"
+    ],
+    "mix": [
+      "اعملي reminder لمهمة {task_title} {date_expression} الساعة {time_expression}",
+      "حط reminder علشان {task_title} {date_expression} الساعة {time_expression}"
+    ],
+    "az": [
+      "fakarny be mohemmet {task_title} {date_expression} el sa3a {time_expression}",
+      "e3melly tazkeer le mohemmet {task_title} {date_expression} el sa3a {time_expression}"
+    ]
+  },
+  "update_reminder": {
+    "ar": [
+      "غيّر ميعاد تذكير {reminder_ref} للساعة {time_expression}",
+      "خلّي تذكير {reminder_ref} الساعة {time_expression} بدل معاده"
+    ],
+    "en": [
+      "Move the reminder for {reminder_ref} to {time_expression}",
+      "Change the time of my {reminder_ref} reminder to {time_expression}"
+    ],
+    "mix": [
+      "غيّر الـreminder بتاع {reminder_ref} للساعة {time_expression}",
+      "عدّل time الـreminder بتاع {reminder_ref} للساعة {time_expression}"
+    ],
+    "az": [
+      "3'ayar me3ad tazkeer {reminder_ref} lel sa3a {time_expression}",
+      "khally tazkeer {reminder_ref} el sa3a {time_expression} badal ma3ado"
+    ]
+  },
+  "check_availability": {
+    "ar": [
+      "شوف أنا فاضي إمتى {availability_period}",
+      "بص على التقويم وقولي إمتى عندي وقت {availability_period}"
+    ],
+    "en": [
+      "Check when I am free {availability_period}",
+      "Look for open time on my calendar for {availability_period}"
+    ],
+    "mix": [
+      "شوف الـcalendar وقولي أنا فاضي إمتى {availability_period}",
+      "إيه الـavailable slots {availability_period}؟"
+    ],
+    "az": [
+      "shoof ana fady emta {availability_period}",
+      "bos 3al ta2weem we 2olly emta 3andy wa2t {availability_period}"
+    ]
+  },
+  "create_event": {
+    "ar": [
+      "حط {event_title} في التقويم {date_expression} الساعة {time_expression}",
+      "اعملي ميعاد بعنوان {event_title} {date_expression} الساعة {time_expression}"
+    ],
+    "en": [
+      "Add {event_title} to my calendar on {date_expression} at {time_expression}",
+      "Create an event called {event_title} on {date_expression} at {time_expression}"
+    ],
+    "mix": [
+      "حط event بعنوان {event_title} في الـcalendar {date_expression} الساعة {time_expression}",
+      "اعملي calendar event باسم {event_title} {date_expression} الساعة {time_expression}"
+    ],
+    "az": [
+      "7ot {event_title} fel ta2weem {date_expression} el sa3a {time_expression}",
+      "e3melly me3ad be 3onwan {event_title} {date_expression} el sa3a {time_expression}"
+    ]
+  },
+  "reschedule_event": {
+    "ar": [
+      "انقل ميعاد {event_ref} لـ{date_expression} الساعة {time_expression}",
+      "غيّر معاد {event_ref} وخليه {date_expression} الساعة {time_expression}"
+    ],
+    "en": [
+      "Reschedule {event_ref} to {date_expression} at {time_expression}",
+      "Move the event {event_ref} to {date_expression} at {time_expression}"
+    ],
+    "mix": [
+      "اعملي reschedule لميعاد {event_ref} لـ{date_expression} الساعة {time_expression}",
+      "غيّر الـtime بتاع event {event_ref} لـ{date_expression} الساعة {time_expression}"
+    ],
+    "az": [
+      "en2ol me3ad {event_ref} le {date_expression} el sa3a {time_expression}",
+      "3'ayar ma3ad {event_ref} we khalee {date_expression} el sa3a {time_expression}"
+    ]
+  },
+  "generate_study_plan": {
+    "ar": [
+      "اعملي خطة مذاكرة لـ{subject}",
+      "قسّملي مذاكرة {subject} على الأسبوع"
+    ],
+    "en": [
+      "Make a study plan for {subject}",
+      "Break down my revision for {subject} over a week"
+    ],
+    "mix": [
+      "اعملي study plan لـ{subject}",
+      "قسّملي revision بتاع {subject} على الأسبوع"
+    ],
+    "az": [
+      "e3melly 5ottet mozakra le {subject}",
+      "2assemly mozakret {subject} 3al osboo3"
+    ]
+  },
+  "modify_study_plan": {
+    "ar": [
+      "عدّل خطة {plan_ref} وخلّي الجلسات أقصر",
+      "وزّع خطة {plan_ref} من جديد على أيام الأسبوع"
+    ],
+    "en": [
+      "Shorten the sessions in my {plan_ref} plan",
+      "Restructure the {plan_ref} plan across the week"
+    ],
+    "mix": [
+      "قلّل مدة الـsessions في study plan {plan_ref}",
+      "وزّع الـstudy plan بتاع {plan_ref} تاني خلال الأسبوع"
+    ],
+    "az": [
+      "3adel 5ottet {plan_ref} we khally el galasat a2sar",
+      "wazza3 5ottet {plan_ref} men gedeed 3ala ayam el osboo3"
+    ]
+  },
+  "draft_email": {
+    "ar": [
+      "اكتبلي مسودة إيميل بعنوان {email_subject}",
+      "حضّر مسودة رسالة موضوعها {email_subject}"
+    ],
+    "en": [
+      "Draft me an email titled {email_subject}",
+      "Write an email draft about {email_subject}"
+    ],
+    "mix": [
+      "اعملي draft لإيميل بعنوان {email_subject}",
+      "جهّز email draft عن {email_subject}"
+    ],
+    "az": [
+      "ektebly mesawwedet email be 3onwan {email_subject}",
+      "7addar mesawwedet resala mawdoo3ha {email_subject}"
+    ]
+  },
+  "edit_email": {
+    "ar": [
+      "خلّي مسودة {email_ref} أقصر",
+      "عدّل مسودة {email_ref} وخلي الأسلوب رسمي"
+    ],
+    "en": [
+      "Shorten the email draft {email_ref}",
+      "Edit the draft {email_ref} to sound formal"
+    ],
+    "mix": [
+      "قصّر email draft {email_ref}",
+      "خلّي الـtone بتاع draft {email_ref} formal"
+    ],
+    "az": [
+      "khally mesawwedet {email_ref} a2sar",
+      "3adel mesawwedet {email_ref} we khally el osloob rasmy"
+    ]
+  },
+  "request_send_email": {
+    "ar": [
+      "ابعت إيميل لـ{recipient_email} بعنوان «{email_subject}» ونصه «{email_body}»",
+      "عايز أبعت لـ{recipient_email} رسالة بعنوان «{email_subject}» وفيها «{email_body}»"
+    ],
+    "en": [
+      "Send an email to {recipient_email} with subject “{email_subject}” and body “{email_body}”",
+      "Email {recipient_email} under the subject “{email_subject}” with the message “{email_body}”"
+    ],
+    "mix": [
+      "ابعت email لـ{recipient_email} والـsubject «{email_subject}» والـbody «{email_body}»",
+      "عايز أعمل send لإيميل لـ{recipient_email} بعنوان «{email_subject}» ونص «{email_body}»"
+    ],
+    "az": [
+      "eb3at email le {recipient_email} be 3onwan «{email_subject}» we nasso «{email_body}»",
+      "3ayez ab3at le {recipient_email} resala be 3onwan «{email_subject}» we feeha «{email_body}»"
+    ]
+  },
+  "save_preference": {
+    "ar": [
+      "احفظ إن تفضيلي في {preference_key} هو {preference_value}",
+      "افتكر من هنا ورايح إن {preference_key} يبقى {preference_value}"
+    ],
+    "en": [
+      "Save my preference for {preference_key} as {preference_value}",
+      "Remember that I prefer {preference_value} for {preference_key}"
+    ],
+    "mix": [
+      "احفظ preference {preference_key} على {preference_value}",
+      "سجّل إن setting {preference_key} عندي {preference_value}"
+    ],
+    "az": [
+      "e7faz en tafdeely fe {preference_key} howa {preference_value}",
+      "eftaker men hena we raye7 en {preference_key} yeb2a {preference_value}"
+    ]
+  },
+  "get_preferences": {
+    "ar": [
+      "قولي إيه اللي محفوظ عندك لتفضيل {preference_key}",
+      "وريني اختياري المحفوظ لـ{preference_key}"
+    ],
+    "en": [
+      "Tell me my saved preference for {preference_key}",
+      "Show the saved setting for {preference_key}"
+    ],
+    "mix": [
+      "وريني الـpreference المحفوظ لـ{preference_key}",
+      "إيه الـsaved setting بتاع {preference_key}؟"
+    ],
+    "az": [
+      "2olly eh elly ma7fooz 3andak le tafdeel {preference_key}",
+      "wareeny e5teyary el ma7fooz le {preference_key}"
+    ]
+  },
+  "update_preference": {
+    "ar": [
+      "غيّر تفضيل {preference_key} لـ{preference_value}",
+      "حدّث اللي محفوظ في {preference_key} وخليه {preference_value}"
+    ],
+    "en": [
+      "Change my {preference_key} preference to {preference_value}",
+      "Update my saved {preference_key} setting to {preference_value}"
+    ],
+    "mix": [
+      "غيّر preference {preference_key} لـ{preference_value}",
+      "اعمل update لـsetting {preference_key} وخليه {preference_value}"
+    ],
+    "az": [
+      "3'ayar tafdeel {preference_key} le {preference_value}",
+      "7addes elly ma7fooz fe {preference_key} we khalee {preference_value}"
+    ]
+  },
+  "delete_preference": {
+    "ar": [
+      "امسح تفضيل {preference_key} من الحاجات المحفوظة",
+      "ما تحتفظش تاني باختياري بتاع {preference_key}"
+    ],
+    "en": [
+      "Delete my saved preference for {preference_key}",
+      "Forget my saved setting for {preference_key}"
+    ],
+    "mix": [
+      "امسح الـpreference بتاع {preference_key}",
+      "اعمل remove للـsaved setting بتاع {preference_key}"
+    ],
+    "az": [
+      "emsa7 tafdeel {preference_key} men el 7agat el ma7fooza",
+      "mat7tafizesh tany be e5teyary beta3 {preference_key}"
+    ]
+  },
+  "disable_memory": {
+    "ar": [
+      "اقفل خاصية الذاكرة عشان {memory_reason}",
+      "مش عايز المساعد يفتكر حاجات عشان {memory_reason}"
+    ],
+    "en": [
+      "Turn memory off because {memory_reason}",
+      "Stop remembering things because {memory_reason}"
+    ],
+    "mix": [
+      "اقفل الـmemory عشان {memory_reason}",
+      "اعمل disable للـmemory عشان {memory_reason}"
+    ],
+    "az": [
+      "e2fel 5aseyet el zakera 3ashan {memory_reason}",
+      "mesh 3ayez el mosa3ed yeftaker 7agat 3ashan {memory_reason}"
+    ]
+  },
+  "disconnect_account": {
+    "ar": [
+      "افصل حساب {account_type} عن فكري",
+      "شيل الربط بين فكري وحساب {account_type}"
+    ],
+    "en": [
+      "Disconnect my {account_type} account from FEKRY",
+      "Unlink the {account_type} account"
+    ],
+    "mix": [
+      "اعمل disconnect لحساب {account_type}",
+      "افصل الـintegration بتاعة {account_type} عن فكري"
+    ],
+    "az": [
+      "efsel 7esab {account_type} 3an fekry",
+      "sheel el rabt been fekry we 7esab {account_type}"
+    ]
+  },
+  "unsupported_request": {
+    "ar": [
+      "عايزك تعمل {topic}",
+      "ممكن تساعدني في {topic}؟"
+    ],
+    "en": [
+      "Do {topic} for me",
+      "Can you help me with {topic}?"
+    ],
+    "mix": [
+      "اعملي request لـ{topic}",
+      "ممكن تعمل service {topic}؟"
+    ],
+    "az": [
+      "3ayezak te3mel {topic}",
+      "momken tesa3edny fe {topic}?"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "release",
+    "source_file",
+    "row",
+    "arabic_text",
+    "english_text"
+  ],
+  "properties": {
+    "dataset_id": {
+      "type": "string"
+    },
+    "release": {
+      "type": "string"
+    },
+    "source_file": {
+      "type": "string"
+    },
+    "row": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "arabic_text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "english_text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "split": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

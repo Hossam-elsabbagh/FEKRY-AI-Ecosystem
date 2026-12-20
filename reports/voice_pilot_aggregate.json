@@ -1,0 +1,48 @@
+{
+  "original_mp4": 210,
+  "converted_wav": 210,
+  "failed": 0,
+  "renamed": 210,
+  "counts": {
+    "ASR": 60,
+    "Wake_Word_Positive": 50,
+    "Wake_Word_Negative": 100
+  },
+  "missing": 0,
+  "completion_pct": 100.0,
+  "metadata_rows": 210,
+  "audio_seconds": 506.0266874999992,
+  "duplicates": 0,
+  "quality": {
+    "ACCEPTED": 202,
+    "NEEDS_REVIEW": 8
+  },
+  "manual_review": 210,
+  "verified_transcripts": 0,
+  "asr": {
+    "tiny": {
+      "predictions": 60,
+      "median_seconds": 1.7856239000102505,
+      "p95_seconds": 4.039595660025951,
+      "realtime_factor": 0.5745491048163083,
+      "scored": 0,
+      "wer": null,
+      "cer": null
+    },
+    "base": {
+      "predictions": 60,
+      "median_seconds": 3.3227179999812506,
+      "p95_seconds": 7.619900745031191,
+      "realtime_factor": 1.0977081227628933,
+      "scored": 0,
+      "wer": null,
+      "cer": null
+    }
+  },
+  "wake_word_metrics": null,
+  "decisions": 60,
+  "decision_accuracy": null,
+  "routing_median_ms": 0.9892999660223722,
+  "training": null,
+  "inference_device": "CPU"
+}

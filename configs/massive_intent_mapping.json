@@ -1,0 +1,25 @@
+{
+  "status": "proposed_review_required",
+  "direct_candidates": {
+    "calendar_set": "create_event",
+    "email_sendemail": "request_send_email"
+  },
+  "manual_review": {
+    "calendar_query": "Distinguish availability from general calendar questions.",
+    "calendar_remove": "Deletion is outside the 21-intent taxonomy.",
+    "alarm_set": "Device alarms require independent semantics.",
+    "lists_createoradd": "Generic lists do not imply FEKRY tasks.",
+    "lists_query": "Generic lists do not imply FEKRY tasks.",
+    "email_query": "Mailbox search is outside the taxonomy.",
+    "email_querycontact": "Contact lookup is outside the taxonomy."
+  },
+  "unsupported_scenes": [
+    "play",
+    "weather",
+    "music",
+    "iot",
+    "audio",
+    "recommendation"
+  ],
+  "unmapped": "manual_review"
+}

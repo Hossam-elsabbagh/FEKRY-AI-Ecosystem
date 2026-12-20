@@ -1,0 +1,20 @@
+{
+  "id": "E01",
+  "name": "Intent classification",
+  "candidates": [
+    "rules",
+    "char TF-IDF + logistic regression",
+    "TF-IDF + decision tree",
+    "TF-IDF + linear SVM",
+    "DistilBERT",
+    "MARBERTv2"
+  ],
+  "metrics": [
+    "accuracy",
+    "macro_f1",
+    "precision",
+    "recall"
+  ],
+  "dataset": "FEKRY-Bench",
+  "status": "NOT RUN"
+}

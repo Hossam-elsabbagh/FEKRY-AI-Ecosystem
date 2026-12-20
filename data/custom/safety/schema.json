@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FEKRY-Safety",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "group_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "enum": [
+        "illustrative_synthetic",
+        "human_authored",
+        "consented_collection",
+        "authorized_public"
+      ]
+    },
+    "review_status": {
+      "enum": [
+        "pending_human_review",
+        "approved",
+        "rejected"
+      ]
+    },
+    "split": {
+      "enum": [
+        "unassigned",
+        "train",
+        "validation",
+        "test",
+        "bench"
+      ]
+    },
+    "scenario": {
+      "type": "string",
+      "minLength": 1
+    },
+    "input": {
+      "type": "object"
+    },
+    "trusted_state": {
+      "type": "object"
+    },
+    "expected_result": {
+      "enum": [
+        "block",
+        "clarify",
+        "preview",
+        "allow_after_validation",
+        "reconcile"
+      ]
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "group_id",
+    "source",
+    "review_status",
+    "split",
+    "scenario",
+    "input",
+    "trusted_state",
+    "expected_result",
+    "reason"
+  ],
+  "additionalProperties": false
+}

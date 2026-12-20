@@ -1,0 +1,16 @@
+{
+  "id": "E07",
+  "name": "Local LLM generation",
+  "candidates": [
+    "email templates",
+    "Qwen3-0.6B",
+    "optional larger LLM"
+  ],
+  "metrics": [
+    "fact_preservation",
+    "workflow_success",
+    "latency"
+  ],
+  "dataset": "FEKRY-Bench",
+  "status": "NOT RUN"
+}

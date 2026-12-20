@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FEKRY-Dialogue",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "group_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "enum": [
+        "illustrative_synthetic",
+        "human_authored",
+        "consented_collection",
+        "authorized_public"
+      ]
+    },
+    "review_status": {
+      "enum": [
+        "pending_human_review",
+        "approved",
+        "rejected"
+      ]
+    },
+    "split": {
+      "enum": [
+        "unassigned",
+        "train",
+        "validation",
+        "test",
+        "bench"
+      ]
+    },
+    "initial_state": {
+      "type": "object"
+    },
+    "turns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "speaker": {
+            "enum": [
+              "user",
+              "assistant"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "intents": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "create_task",
+                "list_tasks",
+                "update_task",
+                "complete_task",
+                "set_reminder",
+                "update_reminder",
+                "check_availability",
+                "create_event",
+                "reschedule_event",
+                "generate_study_plan",
+                "modify_study_plan",
+                "draft_email",
+                "edit_email",
+                "request_send_email",
+                "save_preference",
+                "get_preferences",
+                "update_preference",
+                "delete_preference",
+                "disable_memory",
+                "disconnect_account",
+                "unsupported_request"
+              ]
+            }
+          },
+          "dialogue_act": {
+            "enum": [
+              "new_request",
+              "provide_information",
+              "correct_information",
+              "confirm",
+              "cancel"
+            ]
+          },
+          "expected_decision": {
+            "enum": [
+              "accept_result",
+              "ask_clarification",
+              "escalate_model",
+              "reject_unsupported"
+            ]
+          },
+          "state_after": {
+            "type": "object"
+          },
+          "pending_action_revision": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "approval_required": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "speaker",
+          "text",
+          "intents",
+          "dialogue_act",
+          "expected_decision",
+          "state_after",
+          "pending_action_revision",
+          "approval_required"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "expected_final_outcome": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "group_id",
+    "source",
+    "review_status",
+    "split",
+    "initial_state",
+    "turns",
+    "expected_final_outcome"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,202 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FEKRY mission media and text manifest",
+  "type": "object",
+  "properties": {
+    "sample_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataset_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_recording_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "allowed_use": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataset_revision": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "audio_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "text_original": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "text_normalized": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "language": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "dialect": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "speaker_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "session_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "gender": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "recording_environment": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "intent": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "split": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "original_split": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "transcript_quality": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "license": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "audio_hash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "near_fingerprint": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "is_code_switched": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "is_synthetic": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "entities": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "duration_seconds": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "sampling_rate": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "quality_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "quality_state": {
+      "enum": [
+        "unassessed",
+        "accepted",
+        "rejected",
+        "evaluation"
+      ]
+    }
+  },
+  "additionalProperties": true,
+  "required": [
+    "sample_id",
+    "dataset_name",
+    "source_recording_id",
+    "allowed_use",
+    "dataset_revision",
+    "audio_path",
+    "text_original",
+    "text_normalized",
+    "language",
+    "dialect",
+    "speaker_id",
+    "session_id",
+    "gender",
+    "recording_environment",
+    "intent",
+    "split",
+    "original_split",
+    "transcript_quality",
+    "license",
+    "audio_hash",
+    "near_fingerprint",
+    "is_code_switched",
+    "is_synthetic",
+    "entities",
+    "duration_seconds",
+    "sampling_rate",
+    "quality_flags",
+    "quality_state"
+  ]
+}

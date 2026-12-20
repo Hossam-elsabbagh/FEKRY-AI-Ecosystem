@@ -1,0 +1,146 @@
+{
+  "gigaspeech3": {
+    "status": "PARTIALLY_DOWNLOADED",
+    "pairs": 1147,
+    "audio_hours": 5.026752777777773,
+    "target_met": true,
+    "transferred_bytes": 0,
+    "index": "data/raw/mission/gigaspeech3/4e7b87a9df6071fca74db5c04c7c8172e82ca881/pilot/index-42-5.json"
+  },
+  "asr-clean": {
+    "status": "LICENSE_REVIEW_REQUIRED",
+    "detail": "Verify each upstream source and keep original splits and dataset_source."
+  },
+  "egyspeak": {
+    "status": "LICENSE_REVIEW_REQUIRED",
+    "detail": "Verify original Kaggle terms and preserve generated transcript provenance."
+  },
+  "arzen": {
+    "status": "REQUIRES_MANUAL_ACCESS",
+    "detail": "Import publisher-authorized files. ArzEn-ST translations reuse the original audio."
+  },
+  "mgb3": {
+    "status": "LICENSE_REVIEW_REQUIRED",
+    "detail": "Confirm original challenge data terms and preserve official evaluation splits."
+  },
+  "lahgtna": {
+    "status": "LICENSE_REVIEW_REQUIRED",
+    "detail": "Verify upstream rights and filter language=eg before retaining samples."
+  },
+  "magichub": {
+    "status": "REQUIRES_MANUAL_ACCESS",
+    "detail": "Use the publisher download process and keep CC BY-NC-ND 4.0 evaluation audio unmodified."
+  },
+  "casablanca": {
+    "status": "EVALUATION_ONLY",
+    "bytes": 1157255309,
+    "files": [
+      {
+        "path": "data/raw/mission/casablanca/8951b1b88e28c1107142ced57967b8d16350951d/Egypt/test-00000-of-00002.parquet",
+        "bytes": 289913994,
+        "sha256": "a133382997ca5eb487ae899787b797d849e3e79ffacbaf1bc7dff00c098b1138",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "a133382997ca5eb487ae899787b797d849e3e79ffacbaf1bc7dff00c098b1138"
+      },
+      {
+        "path": "data/raw/mission/casablanca/8951b1b88e28c1107142ced57967b8d16350951d/Egypt/test-00001-of-00002.parquet",
+        "bytes": 295365512,
+        "sha256": "87468ddd042711818058d7cb112ae269d03ed4a82089ea1714be5ee601ed4928",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "87468ddd042711818058d7cb112ae269d03ed4a82089ea1714be5ee601ed4928"
+      },
+      {
+        "path": "data/raw/mission/casablanca/8951b1b88e28c1107142ced57967b8d16350951d/Egypt/validation-00000-of-00002.parquet",
+        "bytes": 284718756,
+        "sha256": "312205473f151fd99292994b5c50edfd7c09ba336e8f1ce815d88900337ad817",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "312205473f151fd99292994b5c50edfd7c09ba336e8f1ce815d88900337ad817"
+      },
+      {
+        "path": "data/raw/mission/casablanca/8951b1b88e28c1107142ced57967b8d16350951d/Egypt/validation-00001-of-00002.parquet",
+        "bytes": 287257047,
+        "sha256": "b6b53b952248d27ca5d8850397d34f33bc51b0bcb94a96a5d9ca3d43e1520ac1",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "b6b53b952248d27ca5d8850397d34f33bc51b0bcb94a96a5d9ca3d43e1520ac1"
+      }
+    ]
+  },
+  "bolt-speech": {
+    "status": "REQUIRES_MANUAL_ACCESS",
+    "detail": "Confirm Zewail City institutional access and exact corpus terms. Preserve original 8 kHz audio, channel metadata and partitions."
+  },
+  "futurebee": {
+    "status": "REQUIRES_MANUAL_ACCESS",
+    "detail": "Commercial access. Confirm phrases and terms through an authorized agreement."
+  },
+  "niletts": {
+    "status": "LICENSE_REVIEW_REQUIRED",
+    "detail": "Verify passage and synthetic voice terms. Keep synthetic audio separate."
+  },
+  "masri-single": {
+    "status": "LICENSE_REVIEW_REQUIRED",
+    "detail": "Verify upstream recordings and consent for the intended voice use."
+  },
+  "masri-multi": {
+    "status": "LICENSE_REVIEW_REQUIRED",
+    "detail": "Verify speaker consent, source rights and overlap with other Masri releases."
+  },
+  "masri-enhanced": {
+    "status": "LICENSE_REVIEW_REQUIRED",
+    "detail": "Verify source rights, retain quality tiers and check original/derived overlap."
+  },
+  "voice-commands": {
+    "status": "DOWNLOADED",
+    "bytes": 282556,
+    "files": [
+      {
+        "path": "data/raw/mission/voice-commands/0a5b0eb0a1387c0ffb35182de73cd1ba48c6e7cf/egyptian_voice_commands/eval.jsonl",
+        "bytes": 16974,
+        "sha256": "29c896ca0e1f26263a63cc3670342b1080610d7eaa0800062c097ff9e870b5e0",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "data/raw/mission/voice-commands/0a5b0eb0a1387c0ffb35182de73cd1ba48c6e7cf/egyptian_voice_commands/test.jsonl",
+        "bytes": 35921,
+        "sha256": "834380de7595bd4a41680c3294baf2d04afdac2b621a5c471fe7e7afa15d9dbf",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      },
+      {
+        "path": "data/raw/mission/voice-commands/0a5b0eb0a1387c0ffb35182de73cd1ba48c6e7cf/egyptian_voice_commands/train.jsonl",
+        "bytes": 229661,
+        "sha256": "c9d2e6fc6a5d606d11129eb2006fd57b99381c289b86c292a1775dfbb2ec5e3b",
+        "integrity": "local_sha256",
+        "publisher_sha256": null
+      }
+    ]
+  },
+  "gigaspeechbench": {
+    "status": "EVALUATION_ONLY",
+    "bytes": 2749900800,
+    "files": [
+      {
+        "path": "data/raw/mission/gigaspeechbench/55ce5222f21f314759f5bfe8212eff34cd730aa2/Low-Resource-Languages/data/EGY/test/00000.tar",
+        "bytes": 996280320,
+        "sha256": "a28c38274007c51bd9bf3810103f873a3e4ff9289978cf5b136b198d6622e617",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "a28c38274007c51bd9bf3810103f873a3e4ff9289978cf5b136b198d6622e617"
+      },
+      {
+        "path": "data/raw/mission/gigaspeechbench/55ce5222f21f314759f5bfe8212eff34cd730aa2/Low-Resource-Languages/data/EGY/test/00001.tar",
+        "bytes": 953016320,
+        "sha256": "4eafaade75a772f0a9851569798d2582851442e73d608249a2b396613c64e029",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "4eafaade75a772f0a9851569798d2582851442e73d608249a2b396613c64e029"
+      },
+      {
+        "path": "data/raw/mission/gigaspeechbench/55ce5222f21f314759f5bfe8212eff34cd730aa2/Low-Resource-Languages/data/EGY/test/00002.tar",
+        "bytes": 800604160,
+        "sha256": "857af6362a9c85ee6a9163cb3489988c3387e1ea2a1e137b98a08bb858030e2d",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "857af6362a9c85ee6a9163cb3489988c3387e1ea2a1e137b98a08bb858030e2d"
+      }
+    ]
+  }
+}

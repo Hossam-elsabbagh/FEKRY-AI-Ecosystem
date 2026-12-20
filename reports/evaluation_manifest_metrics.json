@@ -1,0 +1,23 @@
+{
+  "casablanca": {
+    "path": "data/processed/mission/manifests/casablanca.jsonl",
+    "counts": {
+      "evaluation": 1692
+    },
+    "audio_hours": 2.0251349269337386
+  },
+  "asr_evaluation": {
+    "path": "data/processed/mission/manifests/asr_evaluation.jsonl",
+    "counts": {
+      "evaluation": 19439
+    },
+    "audio_hours": 22.18658270471163
+  },
+  "gigaspeechbench": {
+    "path": "data/processed/mission/manifests/gigaspeechbench.jsonl",
+    "counts": {
+      "evaluation": 17747
+    },
+    "audio_hours": 20.16144777777789
+  }
+}

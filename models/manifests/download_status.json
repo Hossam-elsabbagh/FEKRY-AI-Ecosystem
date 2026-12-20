@@ -1,0 +1,90 @@
+[
+  {
+    "id": "M08",
+    "key": "tessdata_fast",
+    "download_status": "DOWNLOADED",
+    "detail": null,
+    "bytes": 5560855,
+    "downloaded_at": "2026-12-05T12:26:09.340867+00:00"
+  },
+  {
+    "id": "M07",
+    "key": "whisper_cpp_q5",
+    "download_status": "DOWNLOADED",
+    "detail": null,
+    "bytes": 91863494,
+    "downloaded_at": "2026-12-05T12:29:17.775017+00:00"
+  },
+  {
+    "id": "M03",
+    "key": "whisper_tiny",
+    "download_status": "DOWNLOADED",
+    "detail": null,
+    "bytes": 155454211,
+    "downloaded_at": "2026-12-05T12:30:08.540105+00:00"
+  },
+  {
+    "id": "M04",
+    "key": "whisper_base",
+    "download_status": "DOWNLOADED",
+    "detail": null,
+    "bytes": 294796559,
+    "downloaded_at": "2026-12-05T12:31:43.822230+00:00"
+  },
+  {
+    "id": "M06",
+    "key": "qwen3_0_6b_gguf",
+    "download_status": "DOWNLOADED",
+    "detail": null,
+    "bytes": 428970535,
+    "downloaded_at": "2026-12-05T12:33:53.341890+00:00"
+  },
+  {
+    "id": "M01",
+    "key": "distilbert_multilingual",
+    "download_status": "DOWNLOADED",
+    "detail": null,
+    "bytes": 544760865,
+    "downloaded_at": "2026-12-05T12:36:50.658006+00:00"
+  },
+  {
+    "id": "M02",
+    "key": "marbertv2",
+    "download_status": "DOWNLOADED",
+    "detail": null,
+    "bytes": 655296002,
+    "downloaded_at": "2026-12-05T12:40:11.761580+00:00"
+  },
+  {
+    "id": "M05",
+    "key": "qwen3_0_6b",
+    "download_status": "DOWNLOADED",
+    "detail": null,
+    "bytes": 1519207673,
+    "downloaded_at": "2026-12-05T12:47:54.759208+00:00"
+  },
+  {
+    "id": "M09",
+    "key": "qwen3_1_7b",
+    "download_status": "NOT STARTED",
+    "detail": null,
+    "bytes": 0,
+    "downloaded_at": null
+  },
+  {
+    "id": "M10",
+    "key": "nilechat_3b",
+    "download_status": "BLOCKED",
+    "detail": "Hugging Face gated, review publisher terms and request approved access",
+    "bytes": 0,
+    "downloaded_at": null
+  },
+  {
+    "id": "M11",
+    "key": "whisper_small",
+    "download_status": "NOT STARTED",
+    "detail": null,
+    "bytes": 0,
+    "downloaded_at": null
+  }
+]

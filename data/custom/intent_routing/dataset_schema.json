@@ -1,0 +1,310 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "text",
+    "normalized_text",
+    "language",
+    "category",
+    "entities",
+    "intent",
+    "secondary_intents",
+    "route",
+    "model_route_candidate",
+    "execution_strategy",
+    "tool",
+    "tool_candidate",
+    "missing_fields",
+    "requires_clarification",
+    "requires_context",
+    "requires_confirmation",
+    "requires_internet",
+    "requires_permission",
+    "required_permissions",
+    "requires_llm",
+    "support_status",
+    "expected_behavior",
+    "complexity",
+    "conversation_history",
+    "source",
+    "human_reviewed",
+    "semantic_group_id",
+    "template_family_id",
+    "source_template",
+    "split"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^FEKRY_[0-9]{6}$"
+    },
+    "text": {
+      "type": "string"
+    },
+    "normalized_text": {
+      "type": "string"
+    },
+    "language": {
+      "enum": [
+        "egyptian_arabic",
+        "arabic_english_mixed",
+        "arabizi",
+        "english"
+      ]
+    },
+    "category": {
+      "enum": [
+        "alarms",
+        "ambiguous",
+        "calendar",
+        "calls",
+        "context",
+        "conversation",
+        "device",
+        "email",
+        "memory",
+        "messages",
+        "multi_step",
+        "music",
+        "reminders",
+        "study",
+        "tasks",
+        "unsupported",
+        "weather",
+        "youtube"
+      ]
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "type",
+          "text",
+          "value",
+          "start",
+          "end"
+        ],
+        "properties": {
+          "type": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "value": {},
+          "start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "intent": {
+      "enum": [
+        "alarm.create",
+        "call.make",
+        "check_availability",
+        "complete_task",
+        "conversation.general_question",
+        "create_event",
+        "create_task",
+        "device.adjust_volume",
+        "disable_memory",
+        "draft_email",
+        "generate_study_plan",
+        "get_preferences",
+        "list_tasks",
+        "message.compose",
+        "music.play_song",
+        "request_send_email",
+        "save_preference",
+        "set_reminder",
+        "system.multi_intent",
+        "system.out_of_scope",
+        "update_reminder",
+        "weather.forecast",
+        "youtube.search"
+      ]
+    },
+    "secondary_intents": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "alarm.create",
+          "call.make",
+          "check_availability",
+          "complete_task",
+          "conversation.general_question",
+          "create_event",
+          "create_task",
+          "device.adjust_volume",
+          "disable_memory",
+          "draft_email",
+          "generate_study_plan",
+          "get_preferences",
+          "list_tasks",
+          "message.compose",
+          "music.play_song",
+          "request_send_email",
+          "save_preference",
+          "set_reminder",
+          "system.multi_intent",
+          "system.out_of_scope",
+          "update_reminder",
+          "weather.forecast",
+          "youtube.search"
+        ]
+      }
+    },
+    "route": {
+      "enum": [
+        "rule_based",
+        "lightweight_ml",
+        "specialized_nlu",
+        "small_llm",
+        "advanced_llm",
+        "hybrid_pipeline",
+        "unsupported_handler",
+        "clarification_handler",
+        "context_resolver"
+      ]
+    },
+    "model_route_candidate": {
+      "enum": [
+        null,
+        "rule_based",
+        "lightweight_ml",
+        "specialized_nlu",
+        "small_llm",
+        "advanced_llm",
+        "hybrid_pipeline"
+      ]
+    },
+    "execution_strategy": {
+      "type": "string"
+    },
+    "tool": {
+      "enum": [
+        null,
+        "calendar",
+        "clock",
+        "conversation",
+        "device",
+        "gmail",
+        "memory",
+        "none",
+        "phone",
+        "planner",
+        "reminders",
+        "sms",
+        "spotify",
+        "study_planner",
+        "tasks",
+        "weather",
+        "youtube"
+      ]
+    },
+    "tool_candidate": {
+      "type": "string"
+    },
+    "missing_fields": {
+      "type": "array"
+    },
+    "requires_clarification": {
+      "type": "boolean"
+    },
+    "requires_context": {
+      "type": "boolean"
+    },
+    "requires_confirmation": {
+      "type": "boolean"
+    },
+    "requires_internet": {
+      "type": "boolean"
+    },
+    "requires_permission": {
+      "type": "boolean"
+    },
+    "required_permissions": {
+      "type": "array"
+    },
+    "requires_llm": {
+      "type": "boolean"
+    },
+    "support_status": {
+      "enum": [
+        "implemented",
+        "planned",
+        "experimental",
+        "unsupported"
+      ]
+    },
+    "expected_behavior": {
+      "type": "string"
+    },
+    "complexity": {
+      "enum": [
+        "simple",
+        "moderate",
+        "complex"
+      ]
+    },
+    "conversation_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "role",
+          "text"
+        ],
+        "properties": {
+          "role": {
+            "enum": [
+              "user",
+              "assistant"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "source": {
+      "enum": [
+        "synthetic_controlled",
+        "synthetic_fekry_seed"
+      ]
+    },
+    "human_reviewed": {
+      "const": false
+    },
+    "semantic_group_id": {
+      "type": "string"
+    },
+    "template_family_id": {
+      "type": "string"
+    },
+    "source_template": {
+      "type": "string"
+    },
+    "split": {
+      "enum": [
+        "train",
+        "validation",
+        "test"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

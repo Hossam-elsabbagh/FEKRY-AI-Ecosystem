@@ -1,0 +1,19 @@
+# category|quota|intent|status|tool|item type
+email|2500|draft_email|planned|gmail|activity
+reminders|2500|set_reminder|planned|reminders|activity
+youtube|1500|youtube.search|unsupported|youtube|media
+music|1500|music.play_song|unsupported|spotify|media
+messages|1800|message.compose|unsupported|sms|activity
+calls|1800|call.make|unsupported|phone|person
+alarms|2000|alarm.create|unsupported|clock|activity
+weather|1200|weather.forecast|unsupported|weather|city
+calendar|2500|create_event|planned|calendar|activity
+tasks|2200|create_task|planned|tasks|activity
+study|1800|generate_study_plan|planned|study_planner|subject
+memory|1200|save_preference|planned|memory|preference
+conversation|1000|conversation.general_question|experimental|conversation|subject
+device|1500|device.adjust_volume|unsupported|device|app
+multi_step|2000|system.multi_intent|experimental|planner|activity
+context|1000|update_reminder|experimental|reminders|activity
+ambiguous|800|set_reminder|experimental|reminders|activity
+unsupported|1200|system.out_of_scope|unsupported|none|activity

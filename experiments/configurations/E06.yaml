@@ -1,0 +1,15 @@
+{
+  "id": "E06",
+  "name": "Dialogue policy",
+  "candidates": [
+    "state machine",
+    "decision tree",
+    "logistic regression"
+  ],
+  "metrics": [
+    "macro_f1",
+    "workflow_success"
+  ],
+  "dataset": "FEKRY-Bench",
+  "status": "NOT RUN"
+}

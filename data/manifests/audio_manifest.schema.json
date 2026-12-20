@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "utterance_id",
+    "audio_path",
+    "transcript",
+    "speaker_id",
+    "session_id",
+    "split"
+  ],
+  "properties": {
+    "dataset_id": {
+      "type": "string"
+    },
+    "utterance_id": {
+      "type": "string"
+    },
+    "audio_path": {
+      "type": "string"
+    },
+    "transcript": {
+      "type": "string"
+    },
+    "speaker_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "session_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "split": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sample_rate_hz": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "duration_seconds": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "additionalProperties": false
+}

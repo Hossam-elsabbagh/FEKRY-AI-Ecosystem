@@ -1,0 +1,1010 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "action_requirements",
+  "type": "object",
+  "properties": {
+    "create_task": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "list_tasks": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "update_task": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "complete_task": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "set_reminder": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "update_reminder": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "check_availability": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "create_event": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "reschedule_event": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "generate_study_plan": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "modify_study_plan": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "draft_email": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "edit_email": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "request_send_email": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "save_preference": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "get_preferences": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "update_preference": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "delete_preference": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "disable_memory": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    },
+    "disconnect_account": {
+      "type": "object",
+      "properties": {
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          }
+        },
+        "permission": {
+          "enum": [
+            "calendar",
+            "gmail",
+            null
+          ]
+        },
+        "confirmation_required": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "required_fields",
+        "permission",
+        "confirmation_required"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "create_task",
+    "list_tasks",
+    "update_task",
+    "complete_task",
+    "set_reminder",
+    "update_reminder",
+    "check_availability",
+    "create_event",
+    "reschedule_event",
+    "generate_study_plan",
+    "modify_study_plan",
+    "draft_email",
+    "edit_email",
+    "request_send_email",
+    "save_preference",
+    "get_preferences",
+    "update_preference",
+    "delete_preference",
+    "disable_memory",
+    "disconnect_account"
+  ],
+  "additionalProperties": false
+}

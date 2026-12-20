@@ -1,0 +1,4 @@
+python: '3.11'
+torch_index: https://download.pytorch.org/whl/cpu
+cache_directory: .cache
+minimum_free_bytes: 300000000

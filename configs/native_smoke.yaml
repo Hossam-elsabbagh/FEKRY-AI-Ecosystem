@@ -1,0 +1,27 @@
+{
+  "llama_cpp": {
+    "release": "b13006",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13006/llama-b13006-bin-win-cpu-x64.zip",
+    "bytes": 25610817,
+    "sha256": "65349e81a6a5e17b6ec56fcde583a2e7434d837366f39e5dd462911f3729df1a"
+  },
+  "whisper_cpp": {
+    "release": "b5907",
+    "url": "https://github.com/ggml-org/whisper.cpp/releases/download/b5907/whisper-bin-x64.zip",
+    "bytes": 9168428,
+    "sha256": "ecca07b277d943e9b9f4712856a144b857271a6b333104e511e1988e80db582b"
+  },
+  "speech_sample": {
+    "revision": "197887742188b0ca0368e350b6815e57a80e1375",
+    "url": "https://raw.githubusercontent.com/ggml-org/whisper.cpp/197887742188b0ca0368e350b6815e57a80e1375/samples/jfk.wav",
+    "bytes": 352078,
+    "sha256": "59dfb9a4acb36fe2a2affc14bacbee2920ff435cb13cc314a08c13f66ba7860e",
+    "git_blob_sha1": "3184d372cd2f8b804d3a540c70ec50d927b335d2"
+  },
+  "tesseract": {
+    "release": "5.5.3.20260724",
+    "url": "https://github.com/tesseract-ocr/tesseract/releases/download/5.5.3/tesseract-ocr-w64-setup-5.5.3.20260724.exe",
+    "bytes": 26573224,
+    "sha256": "bee9e3434bd94fd65387d9be28cd467a41f61b1275383b55b0f59a1331270ae4"
+  }
+}

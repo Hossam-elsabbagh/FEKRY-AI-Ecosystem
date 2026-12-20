@@ -1,0 +1,73 @@
+{
+  "dataset": "gigaspeechbench",
+  "revision": "55ce5222f21f314759f5bfe8212eff34cd730aa2",
+  "split": "test",
+  "seed": 42,
+  "hardware": "desktop CPU",
+  "backend": "whisper.cpp Q5_1, cold start per clip",
+  "selection": "Stable hash by spoken reference script. Arabic language prompt fixed for all Egyptian clips.",
+  "sample_ids": [
+    "d85a0f650a2d18c8a54a5865497e22d59987e571f539b58b9cac0b5a24c7eb70",
+    "b0a4d146ebbfd7fadefd07d626beb7bb38c3e881caa8d5e95fce30ac21c5f4f1",
+    "ea7b64bdf1ef6fbc5aeabc0df24574f5858e511b5a7c51fa7da602f77415d128",
+    "9f8ba70c2a0ad661e8172baab99a86081742dd04dd20dfc8dee82cd59b7060a8",
+    "b3fa4472d86c0ac6ef34140c0b1e062376416f9a92e5e10d6e2148be5b226a57",
+    "4f9e856c818f58ff69b50058ccbc1988cc770d3e86712ea91b36d48824c3dcae",
+    "30de5653b7ec445a83beac8422be64838463bbf4b66bd7a2161d41f594a033e9",
+    "1ff8c5808782b04f08953a6f202af031b10f345203b7191c99c5d383218339b8",
+    "6a9c765712cc716b8c7e5f95be3ca43943b549f01d4b55ecc536bb28d57dcc96",
+    "5c06d65fcb781966b4e85313d86eedee35d112197ee5cdf5beb06fa3511ee983",
+    "a82e5a2d98575ae4add28fe54e27688b9458d9b6dec1a75b7f4d5712a6905157",
+    "7043510869e90ed350ff55b507c9cb05b03384274495eeb914c5d249c3006ece"
+  ],
+  "models": {
+    "whisper-tiny": {
+      "metrics": {
+        "all": {
+          "clips": 12,
+          "wer": 1.0,
+          "cer": 0.6231647634584013
+        },
+        "arabic": {
+          "clips": 6,
+          "wer": 0.9285714285714286,
+          "cer": 0.6774193548387096
+        },
+        "arabic_latin": {
+          "clips": 6,
+          "wer": 1.0204081632653061,
+          "cer": 0.6094069529652352
+        }
+      },
+      "median_seconds": 2.7985242499853484,
+      "p95_seconds": 13.368822984996944,
+      "realtime_factor": 0.9181560466950812,
+      "max_observed_rss_bytes": 159490048,
+      "weights_bytes": 32152673
+    },
+    "whisper-base": {
+      "metrics": {
+        "all": {
+          "clips": 12,
+          "wer": 0.9365079365079365,
+          "cer": 0.6052202283849919
+        },
+        "arabic": {
+          "clips": 6,
+          "wer": 0.9642857142857143,
+          "cer": 0.6532258064516129
+        },
+        "arabic_latin": {
+          "clips": 6,
+          "wer": 0.9285714285714286,
+          "cer": 0.5930470347648262
+        }
+      },
+      "median_seconds": 2.5768122499866877,
+      "p95_seconds": 9.95975256001402,
+      "realtime_factor": 0.9060938014557054,
+      "max_observed_rss_bytes": 238215168,
+      "weights_bytes": 59707625
+    }
+  }
+}

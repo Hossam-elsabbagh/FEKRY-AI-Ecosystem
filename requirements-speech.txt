@@ -1,0 +1,4 @@
+librosa
+soundfile
+jiwer
+sounddevice>=0.5,<0.6

@@ -1,0 +1,4 @@
+status: NOT RUN
+candidates: [deterministic_state_machine, decision_tree, logistic_regression]
+independent_unit: conversation
+approval_source: trusted_host

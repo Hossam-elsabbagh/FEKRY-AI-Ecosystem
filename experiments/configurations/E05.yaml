@@ -1,0 +1,19 @@
+{
+  "id": "E05",
+  "name": "Model routing",
+  "candidates": [
+    "specialized only",
+    "all LLM",
+    "rules",
+    "learned cascade"
+  ],
+  "metrics": [
+    "routing_accuracy",
+    "incorrect_routing_rate",
+    "unnecessary_escalation_rate",
+    "llm_invocation_rate",
+    "workflow_success"
+  ],
+  "dataset": "FEKRY-Bench",
+  "status": "NOT RUN"
+}

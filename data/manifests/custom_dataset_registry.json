@@ -1,0 +1,166 @@
+[
+  {
+    "id": "FEKRY-Commands",
+    "key": "commands",
+    "target": "6,000 commands",
+    "schema": "data/custom/commands/schema.json",
+    "samples": "data/custom/commands/samples.jsonl",
+    "collection_status": "SYNTHETIC DATA PREPARED; HUMAN REVIEW PENDING",
+    "illustrative_samples": 1,
+    "generated_files": [
+      {
+        "path": "data/custom/commands/synthetic-ar.jsonl",
+        "records": 1800
+      },
+      {
+        "path": "data/custom/commands/synthetic-en.jsonl",
+        "records": 1200
+      },
+      {
+        "path": "data/custom/commands/synthetic-mix.jsonl",
+        "records": 1500
+      },
+      {
+        "path": "data/custom/commands/synthetic-az.jsonl",
+        "records": 1500
+      }
+    ]
+  },
+  {
+    "id": "FEKRY-Arabizi",
+    "key": "arabizi",
+    "target": "2,500 pairs",
+    "schema": "data/custom/arabizi/schema.json",
+    "samples": "data/custom/arabizi/samples.jsonl",
+    "collection_status": "SYNTHETIC DATA PREPARED; HUMAN REVIEW PENDING",
+    "illustrative_samples": 3,
+    "generated_files": [
+      {
+        "path": "data/custom/arabizi/synthetic.jsonl",
+        "records": 2500
+      }
+    ]
+  },
+  {
+    "id": "FEKRY-Dialogue",
+    "key": "dialogue",
+    "target": "500 conversations",
+    "schema": "data/custom/dialogue/schema.json",
+    "samples": "data/custom/dialogue/samples.jsonl",
+    "collection_status": "SYNTHETIC DATA PREPARED; HUMAN REVIEW PENDING",
+    "illustrative_samples": 1,
+    "generated_files": [
+      {
+        "path": "data/custom/dialogue/synthetic.jsonl",
+        "records": 500
+      }
+    ]
+  },
+  {
+    "id": "FEKRY-Speech",
+    "key": "speech",
+    "target": "3–6 hours",
+    "schema": "data/custom/speech/schema.json",
+    "samples": "data/custom/speech/samples.jsonl",
+    "collection_status": "PROMPTS READY; RECORDINGS NOT STARTED",
+    "illustrative_samples": 0,
+    "recording_prompts": {
+      "path": "data/custom/speech/recording_prompts.jsonl",
+      "schema": "data/custom/speech/recording_prompt.schema.json",
+      "records": 1800,
+      "speaker_slots": 30,
+      "prompts_per_speaker": 60
+    }
+  },
+  {
+    "id": "FEKRY-WakeWord",
+    "key": "wakeword",
+    "target": "1,200 positives and 12 hours of negatives",
+    "schema": "data/custom/wakeword/schema.json",
+    "samples": "data/custom/wakeword/samples.jsonl",
+    "collection_status": "RECORDING PROMPTS PREPARED; AUDIO PENDING",
+    "illustrative_samples": 0,
+    "generated_files": [
+      {
+        "path": "data/custom/wakeword/recording_prompts.jsonl",
+        "records": 1236,
+        "schema": "data/custom/wakeword/recording_prompt.schema.json"
+      }
+    ]
+  },
+  {
+    "id": "FEKRY-OCR",
+    "key": "ocr",
+    "target": "150 images",
+    "schema": "data/custom/ocr/schema.json",
+    "samples": "data/custom/ocr/samples.jsonl",
+    "collection_status": "SYNTHETIC TEXT REFERENCES PREPARED; IMAGES PENDING",
+    "illustrative_samples": 0,
+    "generated_files": [
+      {
+        "path": "data/custom/ocr/text_references.jsonl",
+        "records": 150
+      }
+    ]
+  },
+  {
+    "id": "FEKRY-Planning",
+    "key": "planning",
+    "target": "150 scenarios",
+    "schema": "data/custom/planning/schema.json",
+    "samples": "data/custom/planning/samples.jsonl",
+    "collection_status": "SYNTHETIC DATA PREPARED; HUMAN REVIEW PENDING",
+    "illustrative_samples": 1,
+    "generated_files": [
+      {
+        "path": "data/custom/planning/synthetic.jsonl",
+        "records": 150
+      }
+    ]
+  },
+  {
+    "id": "FEKRY-Email",
+    "key": "email",
+    "target": "200 scenarios",
+    "schema": "data/custom/email/schema.json",
+    "samples": "data/custom/email/samples.jsonl",
+    "collection_status": "SYNTHETIC DATA PREPARED; HUMAN REVIEW PENDING",
+    "illustrative_samples": 1,
+    "generated_files": [
+      {
+        "path": "data/custom/email/synthetic.jsonl",
+        "records": 200
+      }
+    ]
+  },
+  {
+    "id": "FEKRY-Safety",
+    "key": "safety",
+    "target": "100+ cases",
+    "schema": "data/custom/safety/schema.json",
+    "samples": "data/custom/safety/samples.jsonl",
+    "collection_status": "SYNTHETIC DATA PREPARED; HUMAN REVIEW PENDING",
+    "illustrative_samples": 1,
+    "generated_files": [
+      {
+        "path": "data/custom/safety/synthetic.jsonl",
+        "records": 120
+      }
+    ]
+  },
+  {
+    "id": "FEKRY-Routing",
+    "key": "routing",
+    "target": "Approximately 6,000 linked examples",
+    "schema": "data/custom/routing/schema.json",
+    "samples": "data/custom/routing/samples.jsonl",
+    "collection_status": "SYNTHETIC ROUTE PROPOSALS PREPARED; MODEL MEASUREMENTS PENDING",
+    "illustrative_samples": 1,
+    "generated_files": [
+      {
+        "path": "data/custom/routing/synthetic.jsonl",
+        "records": 6000
+      }
+    ]
+  }
+]

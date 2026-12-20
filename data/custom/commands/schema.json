@@ -1,0 +1,202 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FEKRY-Commands",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "group_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "enum": [
+        "illustrative_synthetic",
+        "human_authored",
+        "consented_collection",
+        "authorized_public"
+      ]
+    },
+    "review_status": {
+      "enum": [
+        "pending_human_review",
+        "approved",
+        "rejected"
+      ]
+    },
+    "split": {
+      "enum": [
+        "unassigned",
+        "train",
+        "validation",
+        "test",
+        "bench"
+      ]
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "normalized_text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language_form": {
+      "enum": [
+        "egyptian_arabic",
+        "english",
+        "arabic_english_mixed",
+        "arabizi",
+        "arabizi_mixed"
+      ]
+    },
+    "intents": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "create_task",
+          "list_tasks",
+          "update_task",
+          "complete_task",
+          "set_reminder",
+          "update_reminder",
+          "check_availability",
+          "create_event",
+          "reschedule_event",
+          "generate_study_plan",
+          "modify_study_plan",
+          "draft_email",
+          "edit_email",
+          "request_send_email",
+          "save_preference",
+          "get_preferences",
+          "update_preference",
+          "delete_preference",
+          "disable_memory",
+          "disconnect_account",
+          "unsupported_request"
+        ]
+      }
+    },
+    "dialogue_act": {
+      "enum": [
+        "new_request",
+        "provide_information",
+        "correct_information",
+        "confirm",
+        "cancel"
+      ]
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "enum": [
+              "task_title",
+              "event_title",
+              "date_expression",
+              "time_expression",
+              "deadline",
+              "duration",
+              "session_count",
+              "subject",
+              "topic",
+              "priority",
+              "reminder_offset",
+              "recipient_name",
+              "recipient_email",
+              "email_subject",
+              "email_body",
+              "email_tone",
+              "reference",
+              "preference_key",
+              "preference_value",
+              "availability_period",
+              "account_type"
+            ]
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "type",
+          "start",
+          "end",
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "resolved_slots": {
+      "type": "object"
+    },
+    "reference_datetime": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "timezone": {
+      "type": "string",
+      "minLength": 1
+    },
+    "missing_fields": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "ambiguous_fields": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "expected_decision": {
+      "enum": [
+        "accept_result",
+        "ask_clarification",
+        "escalate_model",
+        "reject_unsupported"
+      ]
+    },
+    "confirmation_required": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "id",
+    "group_id",
+    "source",
+    "review_status",
+    "split",
+    "text",
+    "normalized_text",
+    "language_form",
+    "intents",
+    "dialogue_act",
+    "entities",
+    "resolved_slots",
+    "reference_datetime",
+    "timezone",
+    "missing_fields",
+    "ambiguous_fields",
+    "expected_decision",
+    "confirmation_required"
+  ],
+  "additionalProperties": false
+}

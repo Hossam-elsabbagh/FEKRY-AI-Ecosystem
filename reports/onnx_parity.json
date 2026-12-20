@@ -1,0 +1,15 @@
+{
+  "model_bytes": 1008332,
+  "sha256": "246117f6ac0e12d22196d3179bfb62eb3f7a8ef20772b92da3c78bf7862387e2",
+  "feature_count": 12000,
+  "examples": 128,
+  "identical_top_label": true,
+  "max_probability_gap": 1.7570801413846482e-07,
+  "scope": "Desktop ONNX Runtime CPU. TF-IDF features are computed separately.",
+  "int8": {
+    "model_bytes": 253017,
+    "identical_top_label": true,
+    "max_probability_gap": 0.006801896869783164,
+    "published": true
+  }
+}

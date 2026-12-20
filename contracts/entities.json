@@ -1,0 +1,23 @@
+[
+  "task_title",
+  "event_title",
+  "date_expression",
+  "time_expression",
+  "deadline",
+  "duration",
+  "session_count",
+  "subject",
+  "topic",
+  "priority",
+  "reminder_offset",
+  "recipient_name",
+  "recipient_email",
+  "email_subject",
+  "email_body",
+  "email_tone",
+  "reference",
+  "preference_key",
+  "preference_value",
+  "availability_period",
+  "account_type"
+]

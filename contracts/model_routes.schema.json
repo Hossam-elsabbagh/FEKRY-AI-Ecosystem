@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "model_routes",
+  "type": "array",
+  "items": {
+    "enum": [
+      "rule_based",
+      "lightweight_ml",
+      "specialized_nlu",
+      "small_llm",
+      "advanced_llm",
+      "hybrid_pipeline"
+    ]
+  },
+  "uniqueItems": true,
+  "minItems": 6
+}

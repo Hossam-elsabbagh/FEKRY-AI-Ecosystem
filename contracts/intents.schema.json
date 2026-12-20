@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "intents",
+  "type": "array",
+  "items": {
+    "enum": [
+      "create_task",
+      "list_tasks",
+      "update_task",
+      "complete_task",
+      "set_reminder",
+      "update_reminder",
+      "check_availability",
+      "create_event",
+      "reschedule_event",
+      "generate_study_plan",
+      "modify_study_plan",
+      "draft_email",
+      "edit_email",
+      "request_send_email",
+      "save_preference",
+      "get_preferences",
+      "update_preference",
+      "delete_preference",
+      "disable_memory",
+      "disconnect_account",
+      "unsupported_request"
+    ]
+  },
+  "uniqueItems": true,
+  "minItems": 21
+}
