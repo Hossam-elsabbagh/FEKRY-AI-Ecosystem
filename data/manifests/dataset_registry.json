@@ -329,14 +329,38 @@
     "local_path": "data/raw/nilechat",
     "redistribution": "Keep publisher files local. Review the applicable license before sharing.",
     "hf_dataset": "UBC-NLP/nilechat-arabizi-egy",
-    "files": [],
-    "download_status": "BLOCKED",
-    "downloaded_at": null,
-    "bytes": 0,
-    "actual_record_count": null,
-    "splits": null,
-    "validation_status": "NOT RUN",
-    "detail": "Hugging Face gated, requires personally authorized access"
+    "files": [
+      {
+        "path": "data/raw/nilechat/data/train-00000-of-00003.parquet",
+        "bytes": 297834117,
+        "sha256": "a1f022fd817aa2b5d63838f10593b989a6da4b3fc1e4ca686d7c2a4c42384db0",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "a1f022fd817aa2b5d63838f10593b989a6da4b3fc1e4ca686d7c2a4c42384db0"
+      },
+      {
+        "path": "data/raw/nilechat/data/train-00001-of-00003.parquet",
+        "bytes": 297998398,
+        "sha256": "6ed4e6db7752dddf395cf61bfbefaafcf04ebc843f01916dbe3a0e24a1ac8552",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "6ed4e6db7752dddf395cf61bfbefaafcf04ebc843f01916dbe3a0e24a1ac8552"
+      },
+      {
+        "path": "data/raw/nilechat/data/train-00002-of-00003.parquet",
+        "bytes": 298587084,
+        "sha256": "bd18f0e353eabfde8823f254c6b723008e6690be68901f323979e13e128c4a4d",
+        "integrity": "publisher_sha256",
+        "publisher_sha256": "bd18f0e353eabfde8823f254c6b723008e6690be68901f323979e13e128c4a4d"
+      }
+    ],
+    "download_status": "DOWNLOADED",
+    "downloaded_at": "2026-12-05T14:49:57.636770+00:00",
+    "bytes": 894419599,
+    "actual_record_count": 571510,
+    "splits": {
+      "train": 571510
+    },
+    "validation_status": "PASSED",
+    "detail": null
   },
   {
     "key": "zaebuc",

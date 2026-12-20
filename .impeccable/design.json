@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T00:00:00+02:00",
+  "title": "Design System: FEKRY Cosmic Crystal",
+  "extensions": {
+    "platform": "android",
+    "motion": [
+      {
+        "name": "destination-change",
+        "value": "220ms ease-out dissolve",
+        "purpose": "Figma navigation transition; reduced-motion implementation should use immediate state changes."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone-reference",
+        "value": "393 × 852 dp"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Documentation preview of the native Figma component; original crystal artwork remains in Figma.",
+      "html": "<button class=\"ds-primary\">New conversation</button>",
+      "css": ".ds-primary{background:#633CE8;color:#fff;border:0;border-radius:18px;padding:18px 24px;font:600 14px Inter,sans-serif}.ds-primary:focus-visible{outline:2px solid #54DDEB;outline-offset:3px}.ds-primary:hover{filter:brightness(1.08)}.ds-primary:active{filter:brightness(.92)}"
+    },
+    {
+      "name": "Secondary button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Documentation preview of the native Figma component; original crystal artwork remains in Figma.",
+      "html": "<button class=\"ds-secondary\">Privacy & data</button>",
+      "css": ".ds-secondary{background:#223052;color:#DBFAFF;border:0;border-radius:18px;padding:18px 24px;font:600 14px Inter,sans-serif}.ds-secondary:focus-visible{outline:2px solid #54DDEB;outline-offset:3px}.ds-secondary:hover{filter:brightness(1.08)}.ds-secondary:active{filter:brightness(.92)}"
+    },
+    {
+      "name": "Composer",
+      "kind": "input",
+      "description": "Documentation preview of the native Figma component; original crystal artwork remains in Figma.",
+      "html": "<input class=\"ds-composer\" aria-label=\"Ask FEKRY\" placeholder=\"Ask anything…\">",
+      "css": ".ds-composer{box-sizing:border-box;width:345px;max-width:100%;height:60px;border:1px solid #304465;border-radius:30px;background:#223052;color:#DBFAFF;padding:20px;font:14px Inter,sans-serif}.ds-composer::placeholder{color:#B4BED8}.ds-composer:focus-visible{outline:2px solid #54DDEB;outline-offset:3px}.ds-composer:hover{filter:brightness(1.08)}.ds-composer:active{filter:brightness(.92)}"
+    },
+    {
+      "name": "Navigation labels",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Documentation preview of the native Figma component; original crystal artwork remains in Figma.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Primary\"><button>Home</button><button>Chats</button><button>FEKRY</button><button>History</button><button>Profile</button></nav>",
+      "css": ".ds-nav{display:flex;width:369px;max-width:100%;background:#111A35;border:1px solid #304465;border-radius:30px;padding:12px 6px;box-sizing:border-box}.ds-nav button{flex:1;min-height:48px;background:transparent;border:0;color:#DBFAFF;font:11px Inter,sans-serif}.ds-nav button:focus-visible{outline:2px solid #54DDEB;outline-offset:3px}.ds-nav button:hover{filter:brightness(1.08)}.ds-nav button:active{filter:brightness(.92)}"
+    },
+    {
+      "name": "Content row",
+      "kind": "card",
+      "description": "Documentation preview of the native Figma component; original crystal artwork remains in Figma.",
+      "html": "<button class=\"ds-row\"><strong>Memory</strong><span>Review what FEKRY remembers</span></button>",
+      "css": ".ds-row{display:flex;flex-direction:column;text-align:left;gap:8px;min-height:82px;background:#080D22;color:#DBFAFF;border:0;border-bottom:1px solid #304465;padding:16px;font:16px Inter,sans-serif}.ds-row span{color:#B4BED8;font-size:13px}.ds-row:focus-visible{outline:2px solid #54DDEB;outline-offset:3px}.ds-row:hover{filter:brightness(1.08)}.ds-row:active{filter:brightness(.92)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Cosmic Crystal",
+    "overview": "The Figma Android prototype is the authority for this redesign. The user requested the same palette and glass-orb avatar, with a more expressive visual presentation. Existing Inter and Alexandria typography, native component instances, screen identities and prototype routes remain the foundation.",
+    "keyCharacteristics": [
+      "Original glass-orb avatar",
+      "Electric violet and ice cyan",
+      "Five clear destinations"
+    ],
+    "rules": [],
+    "dos": [
+      "Do preserve the Cosmic Crystal palette and original avatar.",
+      "Do keep task completion clear.",
+      "Do label prototype examples honestly."
+    ],
+    "donts": [
+      "Do not replace the five requested destinations."
+    ]
+  }
+}

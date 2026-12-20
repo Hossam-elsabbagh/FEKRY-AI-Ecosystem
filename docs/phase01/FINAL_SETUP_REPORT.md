@@ -75,7 +75,7 @@ The Python prototype routes by modality, capabilities and memory, checks candida
 | DS-01 | MASSIVE | DOWNLOADED | 1.0 | CC BY 4.0 | 37.7 MiB | 33042 | INSPECTED | PASSED |
 | DS-02 | ArzEn / ArzEn-ST | BLOCKED | ArzEn Speech (2020) / ArzEn-ST (2022) | CC BY-SA 4.0 | 0.0 MiB | — | NOT INSPECTED | NOT RUN |
 | DS-03 | ArzEn-MultiGenre | DOWNLOADED | 4 | CC BY 4.0 | 2.1 MiB | 25556 | INSPECTED WITH FLAGS | PASSED |
-| DS-04 | NileChat Arabizi-Egypt | BLOCKED | 6d32974953e55eacc3f010b19533f01b9aa0ce50 | CC BY-NC 4.0 | 0.0 MiB | — | NOT INSPECTED | NOT RUN |
+| DS-04 | NileChat Arabizi-Egypt | DOWNLOADED | 6d32974953e55eacc3f010b19533f01b9aa0ce50 | CC BY-NC 4.0 | 853.0 MiB | 571510 | INSPECTED WITH FLAGS | PASSED |
 | DS-05 | ZAEBUC-Spoken | BLOCKED | ZAEBUC-Spoken (2024) | CC BY-NC-SA 4.0 | 0.0 MiB | — | NOT INSPECTED | NOT RUN |
 | DS-06 | BOLT Egyptian Arabic SMS/Chat and Transliteration | BLOCKED | LDC2017T07 | LDC User Agreement | 0.0 MiB | — | NOT INSPECTED | NOT RUN |
 
@@ -84,7 +84,7 @@ The Python prototype routes by modality, capabilities and memory, checks candida
 | DS-01 | 4 | 33042 | 0 |
 | DS-02 | 0 | — | — |
 | DS-03 | 28 | 25556 | 517 |
-| DS-04 | 0 | — | — |
+| DS-04 | 3 | 571510 | 14 |
 | DS-05 | 0 | — | — |
 | DS-06 | 0 | — | — |
 
@@ -143,22 +143,22 @@ Model integrity records and smoke checks are available in the [registry](../../m
 
 Automated tests: 46 passed, 0 failed, 0 errors, 0 skipped. [Test results](../../experiments/results/test_results.json). The eight [research experiment definitions](08_experimentation_setup.md) are configured with NOT RUN results.
 
-The workspace contained 5,686.1 MiB of logical file contents with 782.4 MiB free on D: at verification.
+The workspace contained 6,541.8 MiB of logical file contents with 127,833.5 MiB free on D: at verification.
 
 | Directory | Logical contents |
 | --- | --- |
 | ml | 0.0 MiB |
-| data | 62.7 MiB |
+| data | 915.7 MiB |
 | models | 3,524.7 MiB |
 | contracts | 0.0 MiB |
 | configs | 0.0 MiB |
-| scripts | 0.1 MiB |
+| scripts | 0.2 MiB |
 | experiments | 0.0 MiB |
-| docs | 0.1 MiB |
+| docs | 0.0 MiB |
 | tests | 0.1 MiB |
 | .venv | 1,842.5 MiB |
-| .cache | 249.8 MiB |
-| .git | 0.9 MiB |
+| .cache | 252.5 MiB |
+| .git | 1.0 MiB |
 | .github | 0.0 MiB |
 | .vscode | 0.0 MiB |
 
@@ -169,7 +169,6 @@ The public bulk ZIP for ArzEn-MultiGenre returned HTTP 403. The individual publi
 ## Remaining dependencies and limitations
 
 - **DS-02** · Publisher registration forms require personal details and license acceptance
-- **DS-04** · Hugging Face gated, requires personally authorized access
 - **DS-05** · Publisher registration and agreement
 - **DS-06** · Authorized institutional LDC access required
 - **M10** · Hugging Face gated, review publisher terms and request approved access
@@ -183,271 +182,19 @@ Review status PASSED. Checked changed and untracked file scope, size, credential
 <details>
 <summary>Files prepared for review</summary>
 
-- `.env.example`
-- `.github/workflows/ai-tests.yml`
-- `.gitignore`
-- `.vscode/extensions.json`
-- `.vscode/settings.json`
-- `.vscode/tasks.json`
-- `README.md`
-- `configs/datasets.yaml`
-- `configs/environment.yaml`
-- `configs/evaluation.yaml`
-- `configs/massive_intent_mapping.json`
-- `configs/models.yaml`
-- `configs/native_smoke.yaml`
-- `configs/routing.yaml`
-- `contracts/.gitkeep`
-- `contracts/action_plan.schema.json`
-- `contracts/action_requirements.json`
-- `contracts/action_requirements.schema.json`
-- `contracts/dialogue_acts.json`
-- `contracts/dialogue_acts.schema.json`
-- `contracts/dialogue_state.schema.json`
-- `contracts/entities.json`
-- `contracts/entities.schema.json`
-- `contracts/entity_annotation.schema.json`
-- `contracts/examples/action_plan.invalid.json`
-- `contracts/examples/action_plan.valid.json`
-- `contracts/examples/routing_input.invalid.json`
-- `contracts/examples/routing_input.valid.json`
-- `contracts/examples/routing_output.invalid.json`
-- `contracts/examples/routing_output.valid.json`
-- `contracts/intents.json`
-- `contracts/intents.schema.json`
-- `contracts/missing_information.schema.json`
-- `contracts/model_metadata.schema.json`
-- `contracts/model_routes.json`
-- `contracts/model_routes.schema.json`
-- `contracts/nlu_input.schema.json`
-- `contracts/nlu_output.schema.json`
-- `contracts/routing_input.schema.json`
-- `contracts/routing_output.schema.json`
-- `data/README.md`
-- `data/annotations/.gitkeep`
-- `data/custom/arabizi/README.md`
-- `data/custom/arabizi/annotation_guidelines.md`
-- `data/custom/arabizi/collection_plan.md`
-- `data/custom/arabizi/dataset_card.md`
-- `data/custom/arabizi/samples.jsonl`
-- `data/custom/arabizi/schema.json`
-- `data/custom/commands/README.md`
-- `data/custom/commands/annotation_guidelines.md`
-- `data/custom/commands/collection_plan.md`
-- `data/custom/commands/dataset_card.md`
-- `data/custom/commands/samples.jsonl`
-- `data/custom/commands/schema.json`
-- `data/custom/dialogue/README.md`
-- `data/custom/dialogue/annotation_guidelines.md`
-- `data/custom/dialogue/collection_plan.md`
-- `data/custom/dialogue/dataset_card.md`
-- `data/custom/dialogue/samples.jsonl`
-- `data/custom/dialogue/schema.json`
-- `data/custom/email/README.md`
-- `data/custom/email/annotation_guidelines.md`
-- `data/custom/email/collection_plan.md`
-- `data/custom/email/dataset_card.md`
-- `data/custom/email/samples.jsonl`
-- `data/custom/email/schema.json`
-- `data/custom/ocr/README.md`
-- `data/custom/ocr/annotation_guidelines.md`
-- `data/custom/ocr/collection_plan.md`
-- `data/custom/ocr/dataset_card.md`
-- `data/custom/ocr/samples.jsonl`
-- `data/custom/ocr/schema.json`
-- `data/custom/planning/README.md`
-- `data/custom/planning/annotation_guidelines.md`
-- `data/custom/planning/collection_plan.md`
-- `data/custom/planning/dataset_card.md`
-- `data/custom/planning/samples.jsonl`
-- `data/custom/planning/schema.json`
-- `data/custom/routing/README.md`
-- `data/custom/routing/annotation_guidelines.md`
-- `data/custom/routing/collection_plan.md`
-- `data/custom/routing/dataset_card.md`
-- `data/custom/routing/samples.jsonl`
-- `data/custom/routing/schema.json`
-- `data/custom/safety/README.md`
-- `data/custom/safety/annotation_guidelines.md`
-- `data/custom/safety/collection_plan.md`
-- `data/custom/safety/dataset_card.md`
-- `data/custom/safety/samples.jsonl`
-- `data/custom/safety/schema.json`
-- `data/custom/speech/README.md`
-- `data/custom/speech/annotation_guidelines.md`
-- `data/custom/speech/collection_plan.md`
-- `data/custom/speech/dataset_card.md`
-- `data/custom/speech/samples.jsonl`
-- `data/custom/speech/schema.json`
-- `data/custom/wakeword/README.md`
-- `data/custom/wakeword/annotation_guidelines.md`
-- `data/custom/wakeword/collection_plan.md`
-- `data/custom/wakeword/dataset_card.md`
-- `data/custom/wakeword/samples.jsonl`
-- `data/custom/wakeword/schema.json`
-- `data/manifests/.gitkeep`
-- `data/manifests/audio_manifest.schema.json`
-- `data/manifests/custom_dataset_registry.json`
 - `data/manifests/dataset_registry.json`
 - `data/manifests/dataset_statistics.json`
 - `data/manifests/download_status.json`
-- `data/manifests/parallel_manifest.schema.json`
-- `data/processed/.gitkeep`
-- `data/raw/arzen/.gitkeep`
-- `data/raw/arzen_multigenre/.gitkeep`
-- `data/raw/bolt/.gitkeep`
-- `data/raw/massive/.gitkeep`
-- `data/raw/nilechat/.gitkeep`
-- `data/raw/zaebuc/.gitkeep`
-- `data/splits/.gitkeep`
-- `docs/annotation_guidelines/.gitkeep`
-- `docs/annotation_guidelines/splitting.md`
-- `docs/architecture/.gitkeep`
-- `docs/architecture/intelligent_model_routing.md`
-- `docs/architecture/local_first_ai_architecture.md`
-- `docs/architecture/model_selection_strategy.md`
-- `docs/dataset_documentation/.gitkeep`
-- `docs/dataset_documentation/arzen_multigenre.md`
-- `docs/dataset_documentation/arzen_speech.md`
-- `docs/dataset_documentation/massive.md`
-- `docs/model_documentation/.gitkeep`
-- `docs/model_documentation/smoke_tests.md`
-- `docs/phase01/00_environment_inspection.md`
-- `docs/phase01/01_repository_setup.md`
-- `docs/phase01/02_python_environment.md`
-- `docs/phase01/03_ai_architecture.md`
 - `docs/phase01/04_external_datasets.md`
-- `docs/phase01/05_custom_datasets.md`
-- `docs/phase01/06_pretrained_models.md`
-- `docs/phase01/07_ai_contracts.md`
-- `docs/phase01/08_experimentation_setup.md`
-- `docs/phase01/09_git_and_security.md`
-- `docs/phase01/10_testing_and_verification.md`
-- `docs/phase01/11_git_review.md`
 - `docs/phase01/FINAL_SETUP_REPORT.md`
-- `docs/phase01/PROGRESS.md`
 - `docs/phase01/dashboard.html`
-- `experiments/README.md`
-- `experiments/configurations/.gitkeep`
-- `experiments/configurations/E01.yaml`
-- `experiments/configurations/E02.yaml`
-- `experiments/configurations/E03.yaml`
-- `experiments/configurations/E04.yaml`
-- `experiments/configurations/E05.yaml`
-- `experiments/configurations/E06.yaml`
-- `experiments/configurations/E07.yaml`
-- `experiments/configurations/E08.yaml`
-- `experiments/configurations/dialogue_policy.yaml`
-- `experiments/configurations/intent_baselines.yaml`
-- `experiments/configurations/routing_baselines.yaml`
-- `experiments/logs/.gitkeep`
-- `experiments/model_routing/.gitkeep`
-- `experiments/notebooks/.gitkeep`
-- `experiments/reports/.gitkeep`
-- `experiments/results/E01.json`
-- `experiments/results/E02.json`
-- `experiments/results/E03.json`
-- `experiments/results/E04.json`
-- `experiments/results/E05.json`
-- `experiments/results/E06.json`
-- `experiments/results/E07.json`
-- `experiments/results/E08.json`
-- `experiments/results/contract_validation.json`
-- `experiments/results/environment_validation.json`
 - `experiments/results/git_review.json`
-- `experiments/results/hardware_profile.json`
-- `experiments/results/massive_statistics.json`
-- `experiments/results/model_validation.json`
-- `experiments/results/requirements-windows-cpu.lock.txt`
 - `experiments/results/setup_validation.json`
-- `experiments/results/stage_progress.json`
 - `experiments/results/test_results.json`
-- `ml/README.md`
-- `ml/__init__.py`
-- `ml/context_management/__init__.py`
-- `ml/decision_models/README.md`
-- `ml/decision_models/__init__.py`
-- `ml/decision_models/dialogue_policy/__init__.py`
-- `ml/decision_models/escalation_policy/__init__.py`
-- `ml/decision_models/model_router/__init__.py`
-- `ml/decision_models/result_evaluator/__init__.py`
-- `ml/evaluation/__init__.py`
-- `ml/export/__init__.py`
-- `ml/llm/README.md`
-- `ml/llm/__init__.py`
-- `ml/llm/complex_requests/__init__.py`
-- `ml/llm/email_generation/__init__.py`
-- `ml/llm/structured_extraction/__init__.py`
-- `ml/main_models/README.md`
-- `ml/main_models/__init__.py`
-- `ml/main_models/arabizi_normalization/__init__.py`
-- `ml/main_models/asr/__init__.py`
-- `ml/main_models/intent_classification/__init__.py`
-- `ml/main_models/ocr/__init__.py`
-- `ml/main_models/slot_extraction/__init__.py`
-- `ml/main_models/tts/__init__.py`
-- `ml/main_models/wakeword/__init__.py`
-- `ml/orchestration/__init__.py`
-- `ml/orchestration/model_manager.py`
-- `ml/orchestration/pipeline_router.py`
-- `ml/orchestration/resource_manager.py`
-- `ml/planning/__init__.py`
-- `ml/planning/action_validation.py`
-- `ml/preprocessing/__init__.py`
-- `ml/preprocessing/arabizi/__init__.py`
-- `ml/preprocessing/audio/__init__.py`
-- `ml/preprocessing/images/__init__.py`
-- `ml/preprocessing/text/__init__.py`
-- `models/README.md`
-- `models/decision_models/.gitkeep`
-- `models/exported/gguf/.gitkeep`
-- `models/exported/onnx/.gitkeep`
-- `models/manifests/.gitkeep`
-- `models/manifests/download_status.json`
-- `models/manifests/model_registry.json`
-- `models/model_cards/.gitkeep`
-- `models/model_cards/README.md`
-- `models/pretrained/asr/.gitkeep`
-- `models/pretrained/llm/.gitkeep`
-- `models/pretrained/nlu/.gitkeep`
-- `models/pretrained/ocr/.gitkeep`
-- `models/quantized/asr/.gitkeep`
-- `models/quantized/llm/.gitkeep`
-- `models/trained/.gitkeep`
-- `pyproject.toml`
-- `requirements-ci.txt`
-- `requirements-dev.txt`
-- `requirements-ml.txt`
-- `requirements-speech.txt`
-- `requirements.txt`
-- `scripts/__init__.py`
 - `scripts/acquisition.py`
-- `scripts/check_environment.py`
-- `scripts/common.py`
-- `scripts/dataset_statistics.py`
-- `scripts/download_datasets.py`
-- `scripts/download_models.py`
-- `scripts/generate_setup_report.py`
 - `scripts/inspect_datasets.py`
-- `scripts/report_style.css`
-- `scripts/review_git.py`
-- `scripts/setup_environment.ps1`
-- `scripts/setup_native_smoke.py`
-- `scripts/validate_contracts.py`
 - `scripts/validate_datasets.py`
-- `scripts/validate_models.py`
 - `scripts/verify_setup.py`
-- `tests/README.md`
-- `tests/contracts/.gitkeep`
-- `tests/contracts/test_contracts.py`
-- `tests/data/.gitkeep`
-- `tests/data/test_acquisition.py`
-- `tests/data/test_dataset_validation.py`
-- `tests/models/.gitkeep`
-- `tests/models/test_registry.py`
-- `tests/routing/.gitkeep`
-- `tests/routing/test_pipeline.py`
-- `tests/unit/.gitkeep`
 
 </details>
 

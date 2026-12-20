@@ -26,10 +26,10 @@
   {
     "id": "DS-04",
     "key": "nilechat",
-    "download_status": "BLOCKED",
-    "detail": "Hugging Face gated, requires personally authorized access",
-    "bytes": 0,
-    "downloaded_at": null
+    "download_status": "DOWNLOADED",
+    "detail": null,
+    "bytes": 894419599,
+    "downloaded_at": "2026-12-05T14:49:57.636770+00:00"
   },
   {
     "id": "DS-05",

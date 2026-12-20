@@ -85,10 +85,11 @@ def validate_custom():
             *dataset.get("generated_files", []),
         ]
         for file in files:
+            file_check = validator(read(ROOT / file["schema"])) if "schema" in file else check
             count = 0
             for number, sample in jsonl(file["path"]):
                 count += 1
-                error = next(check.iter_errors(sample), None)
+                error = next(file_check.iter_errors(sample), None)
                 label = f"{file['path']} line {number}"
                 if error:
                     issues.append(f"{label}: {error.message}")
@@ -117,10 +118,10 @@ def validate_custom():
                     issues.append(f"{sample['id']}: invalid {field}")
                 elif (
                     field == "linked_command_id"
-                    and sample["id"].startswith("SYN-PAIR-")
+                    and sample["id"].startswith(("SYN-PAIR-", "SYN-ROUTE-"))
                     and any(sample[k] != linked[k] for k in ("text", "normalized_text"))
                 ):
-                    issues.append(f"{sample['id']}: paired texts differ from linked command")
+                    issues.append(f"{sample['id']}: texts differ from linked command")
     prompt_count = sum(
         validate_recording_prompts(dataset["recording_prompts"], all_samples, issues)
         for dataset in registry

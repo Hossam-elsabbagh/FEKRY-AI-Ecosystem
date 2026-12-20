@@ -5,3 +5,12 @@ jsonschema
 PyYAML
 requests
 filelock
+numpy
+scikit-learn
+joblib
+threadpoolctl
+scipy
+soundfile
+psutil
+pyarrow
+openpyxl

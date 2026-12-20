@@ -5,6 +5,7 @@ if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import csv
+import hashlib
 import json
 import re
 import wave
@@ -21,7 +22,8 @@ ARABIC = re.compile(r"[\u0600-\u06ff]")
 def aggregate(records):
     valid = invalid = duplicates = 0
     columns = set()
-    missing, intents, slots, languages, splits, vocabulary = (Counter() for _ in range(6))
+    missing, intents, slots, languages, splits = (Counter() for _ in range(5))
+    vocabulary = set()
     seen = set()
     lengths = []
     english_lengths = []
@@ -39,7 +41,7 @@ def aggregate(records):
         slots.update(SLOT.findall(row.get("annot_utt", "")))
         text = row.get("text", row.get("utt", row.get("arabic_text", "")))
         normalized = text.casefold().strip()
-        key = (row.get("locale"), normalized)
+        key = (row.get("locale"), hashlib.sha256(normalized.encode("utf-8")).digest())
         duplicates += bool(normalized and key in seen)
         seen.add(key)
         lengths.append(len(text))
@@ -128,7 +130,7 @@ def parallel_rows(path):
 def nilechat_rows(path):
     import pyarrow.parquet as pq
 
-    for batch in pq.ParquetFile(path).iter_batches(columns=["id", "text"]):
+    for batch in pq.ParquetFile(path).iter_batches(batch_size=2048, columns=["id", "text"]):
         for row in batch.to_pylist():
             if not isinstance(row["text"], str) or not row["text"].strip():
                 yield None
@@ -183,7 +185,7 @@ def inspect():
             "invalid_records": None,
         }
         output.append(row)
-        if entry["download_status"] != "DOWNLOADED":
+        if entry["download_status"] not in {"DOWNLOADED", "PARTIALLY DOWNLOADED"}:
             if key in {"arzen", "zaebuc"}:
                 row.update(speech_inventory(base))
             continue
@@ -251,6 +253,8 @@ def inspect():
             if complete
             else "REVIEW REQUIRED"
         )
+        if complete and entry["download_status"] == "PARTIALLY DOWNLOADED":
+            row["record_count_note"] = "Counts cover the locally verified shards only."
         if complete:
             splits = Counter()
             for item in inspected.values():

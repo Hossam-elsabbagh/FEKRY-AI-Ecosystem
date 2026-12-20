@@ -317,7 +317,7 @@
   {
     "id": "DS-02",
     "key": "arzen",
-    "files": 0,
+    "files": 17,
     "status": "NOT INSPECTED",
     "valid_records": null,
     "invalid_records": null,
@@ -1218,15 +1218,111 @@
   {
     "id": "DS-04",
     "key": "nilechat",
-    "files": 0,
-    "status": "NOT INSPECTED",
-    "valid_records": null,
-    "invalid_records": null
+    "files": 3,
+    "status": "INSPECTED WITH FLAGS",
+    "valid_records": 571510,
+    "invalid_records": 14,
+    "per_file": {
+      "data/train-00000-of-00003.parquet": {
+        "valid_records": 190505,
+        "invalid_records": 3,
+        "columns": [
+          "id",
+          "locale",
+          "partition",
+          "text"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 3
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-Latn": 158182,
+          "arz-Arab-detected": 32323
+        },
+        "splits": {
+          "train": 190505
+        },
+        "duplicate_texts": 2,
+        "character_lengths": {
+          "min": 4,
+          "median": 1988,
+          "max": 6509
+        },
+        "vocabulary_size": 2547084,
+        "english_character_lengths": null,
+        "bytes": 297834117
+      },
+      "data/train-00001-of-00003.parquet": {
+        "valid_records": 190502,
+        "invalid_records": 6,
+        "columns": [
+          "id",
+          "locale",
+          "partition",
+          "text"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 6
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-Arab-detected": 32531,
+          "arz-Latn": 157971
+        },
+        "splits": {
+          "train": 190502
+        },
+        "duplicate_texts": 1,
+        "character_lengths": {
+          "min": 4,
+          "median": 1994.0,
+          "max": 6805
+        },
+        "vocabulary_size": 2551534,
+        "english_character_lengths": null,
+        "bytes": 297998398
+      },
+      "data/train-00002-of-00003.parquet": {
+        "valid_records": 190503,
+        "invalid_records": 5,
+        "columns": [
+          "id",
+          "locale",
+          "partition",
+          "text"
+        ],
+        "missing": {
+          "incomplete_or_invalid_row": 5
+        },
+        "intents": {},
+        "slots": {},
+        "languages": {
+          "arz-Latn": 157770,
+          "arz-Arab-detected": 32733
+        },
+        "splits": {
+          "train": 190503
+        },
+        "duplicate_texts": 3,
+        "character_lengths": {
+          "min": 5,
+          "median": 1996,
+          "max": 6783
+        },
+        "vocabulary_size": 2555356,
+        "english_character_lengths": null,
+        "bytes": 298587084
+      }
+    },
+    "errors": {}
   },
   {
     "id": "DS-05",
     "key": "zaebuc",
-    "files": 0,
+    "files": 11,
     "status": "NOT INSPECTED",
     "valid_records": null,
     "invalid_records": null,
@@ -1239,7 +1335,7 @@
   {
     "id": "DS-06",
     "key": "bolt",
-    "files": 0,
+    "files": 2,
     "status": "NOT INSPECTED",
     "valid_records": null,
     "invalid_records": null

@@ -1,0 +1,161 @@
+@startuml
+skinparam dpi 192
+hide empty members
+hide circle
+hide stereotype
+skinparam shadowing false
+skinparam backgroundColor white
+skinparam defaultFontName SansSerif
+skinparam defaultFontColor #193149
+skinparam classAttributeIconSize 0
+skinparam roundCorner 10
+skinparam nodesep 62
+skinparam ranksep 46
+skinparam padding 2
+skinparam ArrowColor #506780
+skinparam ArrowThickness 1.3
+skinparam class {
+  FontStyle bold
+  FontSize 15
+  AttributeFontSize 13
+  BackgroundColor white
+  BorderColor #5085B9
+  HeaderBackgroundColor #DFEFFF
+  BorderColor<<Planning>> #7665AE
+  HeaderBackgroundColor<<Planning>> #EDE8FC
+  BorderColor<<Service>> #168377
+  HeaderBackgroundColor<<Service>> #D8F5EE
+  BorderColor<<Storage>> #B5802E
+  HeaderBackgroundColor<<Storage>> #FFF0CC
+  BorderColor<<Entity>> #758CA6
+  HeaderBackgroundColor<<Entity>> #E6EDF6
+}
+title <size:21>Personal Assistant</size>\n<size:13><color:#506780>Class diagram</color></size>\n
+
+' Interface and input
+class AssistantUI {
+  - state: UiState
+  + submit(input)
+  + approve(version)
+}
+class InputProcessor {
+  + transcribe(audio)
+  + extractText(image)
+}
+
+' Routing and planning
+class DecisionRouter <<Planning>> {
+  - threshold: float
+  + route(text, context)
+}
+class ModelRuntime <<Planning>> {
+  + infer(text)
+  + generatePlan(context)
+}
+class Planner <<Planning>> {
+  - context: SessionState
+  + plan(result)
+  + revise(text)
+}
+
+' Actions and integrations
+class ActionGateway <<Service>> {
+  + preview(plan)
+  + execute(approval)
+}
+class TaskService <<Service>> {
+  + save(task)
+  + schedule(reminder)
+}
+class GoogleAdapter <<Service>> {
+  + freeBusy(range)
+  + execute(draft)
+}
+class MediaAdapter <<Service>> {
+  + openSpotify()
+  + searchVideos(query)
+  + openVideo(id)
+}
+
+' Persistence
+class LocalRepository <<Storage>> {
+  + save(entity)
+  + load(id)
+  + delete(id)
+}
+
+' Domain entities
+class Profile <<Entity>> {
+  - id: UUID PK
+  - memory_enabled: bool
+}
+class Task <<Entity>> {
+  - id: UUID PK
+  - profile_id: UUID FK
+  - title: text
+  - due_at: instant?
+  - status: enum
+}
+class Reminder <<Entity>> {
+  - id: UUID PK
+  - task_id: UUID FK
+  - fire_at: instant
+  - status: enum
+}
+class Preference <<Entity>> {
+  - id: UUID PK
+  - profile_id: UUID FK
+  - key: text
+  - value: text
+}
+class ActionDraft <<Entity>> {
+  - id: UUID PK
+  - profile_id: UUID FK
+  - kind: enum
+  - payload: JSON
+  - version: int
+  - status: enum
+}
+class ActionReceipt <<Entity>> {
+  - id: UUID PK
+  - draft_id: UUID FK
+  - step_key: text
+  - status: enum
+  - provider_id: text?
+}
+class Connection <<Entity>> {
+  - id: UUID PK
+  - profile_id: UUID FK
+  - provider: text
+  - scopes: text
+  - credential_ref: text
+}
+
+' Application dependencies
+AssistantUI .right.> InputProcessor
+InputProcessor .right.> DecisionRouter
+DecisionRouter .right.> ModelRuntime
+DecisionRouter ..> Planner
+ModelRuntime ..> Planner
+Planner ..> ActionGateway
+ActionGateway ..> TaskService
+ActionGateway ..> GoogleAdapter
+ActionGateway ..> MediaAdapter
+
+' Persistence dependencies
+Planner ..> LocalRepository
+ActionGateway ..> LocalRepository
+TaskService ..> LocalRepository
+GoogleAdapter ..> LocalRepository
+MediaAdapter ..> LocalRepository
+LocalRepository ..> Profile
+LocalRepository ..> ActionDraft
+
+' One-to-many associations
+Profile "<back:white>1</back>" -- "<back:white>0..*</back>" Task
+Task "<back:white>1</back>" -- "<back:white>0..*</back>" Reminder
+Profile "<back:white>1</back>" -- "<back:white>0..*</back>" Preference
+Profile "<back:white>1</back>" -- "<back:white>0..*</back>" Connection
+Profile "<back:white>1</back>" -right- "<back:white>0..*</back>" ActionDraft
+ActionDraft "<back:white>1</back>" -- "<back:white>0..*</back>" ActionReceipt
+@enduml

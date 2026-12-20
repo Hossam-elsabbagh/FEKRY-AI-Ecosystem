@@ -38,8 +38,16 @@ __pycache__/
 !/data/custom/commands/synthetic-*.jsonl
 !/data/custom/arabizi/synthetic.jsonl
 !/data/custom/dialogue/synthetic.jsonl
+!/data/custom/planning/synthetic.jsonl
+!/data/custom/email/synthetic.jsonl
+!/data/custom/safety/synthetic.jsonl
+!/data/custom/routing/synthetic.jsonl
+!/data/custom/ocr/text_references.jsonl
+!/data/custom/wakeword/recording_prompts.jsonl
+!/data/custom/wakeword/recording_prompt.schema.json
 !/data/custom/speech/recording_prompts.jsonl
 !/data/custom/speech/recording_prompt.schema.json
+!/data/custom/speech/recording_guide.md
 /models/pretrained/**
 !/models/pretrained/*/
 !/models/pretrained/*/.gitkeep
@@ -61,5 +69,9 @@ __pycache__/
 /User story and Diagram/
 **/consent/
 **/private/
+# Local voice pilot recordings and speaker metadata
+/datasets/voice_pilot/
+FEKRY_Voice_Metadata.xlsx
 *.pem
 *.key
+*.zip

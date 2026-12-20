@@ -78,8 +78,15 @@
     "target": "1,200 positives and 12 hours of negatives",
     "schema": "data/custom/wakeword/schema.json",
     "samples": "data/custom/wakeword/samples.jsonl",
-    "collection_status": "NOT STARTED",
-    "illustrative_samples": 0
+    "collection_status": "RECORDING PROMPTS PREPARED; AUDIO PENDING",
+    "illustrative_samples": 0,
+    "generated_files": [
+      {
+        "path": "data/custom/wakeword/recording_prompts.jsonl",
+        "records": 1236,
+        "schema": "data/custom/wakeword/recording_prompt.schema.json"
+      }
+    ]
   },
   {
     "id": "FEKRY-OCR",
@@ -87,8 +94,14 @@
     "target": "150 images",
     "schema": "data/custom/ocr/schema.json",
     "samples": "data/custom/ocr/samples.jsonl",
-    "collection_status": "NOT STARTED",
-    "illustrative_samples": 0
+    "collection_status": "SYNTHETIC TEXT REFERENCES PREPARED; IMAGES PENDING",
+    "illustrative_samples": 0,
+    "generated_files": [
+      {
+        "path": "data/custom/ocr/text_references.jsonl",
+        "records": 150
+      }
+    ]
   },
   {
     "id": "FEKRY-Planning",
@@ -96,8 +109,14 @@
     "target": "150 scenarios",
     "schema": "data/custom/planning/schema.json",
     "samples": "data/custom/planning/samples.jsonl",
-    "collection_status": "NOT STARTED",
-    "illustrative_samples": 1
+    "collection_status": "SYNTHETIC DATA PREPARED; HUMAN REVIEW PENDING",
+    "illustrative_samples": 1,
+    "generated_files": [
+      {
+        "path": "data/custom/planning/synthetic.jsonl",
+        "records": 150
+      }
+    ]
   },
   {
     "id": "FEKRY-Email",
@@ -105,8 +124,14 @@
     "target": "200 scenarios",
     "schema": "data/custom/email/schema.json",
     "samples": "data/custom/email/samples.jsonl",
-    "collection_status": "NOT STARTED",
-    "illustrative_samples": 1
+    "collection_status": "SYNTHETIC DATA PREPARED; HUMAN REVIEW PENDING",
+    "illustrative_samples": 1,
+    "generated_files": [
+      {
+        "path": "data/custom/email/synthetic.jsonl",
+        "records": 200
+      }
+    ]
   },
   {
     "id": "FEKRY-Safety",
@@ -114,8 +139,14 @@
     "target": "100+ cases",
     "schema": "data/custom/safety/schema.json",
     "samples": "data/custom/safety/samples.jsonl",
-    "collection_status": "NOT STARTED",
-    "illustrative_samples": 1
+    "collection_status": "SYNTHETIC DATA PREPARED; HUMAN REVIEW PENDING",
+    "illustrative_samples": 1,
+    "generated_files": [
+      {
+        "path": "data/custom/safety/synthetic.jsonl",
+        "records": 120
+      }
+    ]
   },
   {
     "id": "FEKRY-Routing",
@@ -123,7 +154,13 @@
     "target": "Approximately 6,000 linked examples",
     "schema": "data/custom/routing/schema.json",
     "samples": "data/custom/routing/samples.jsonl",
-    "collection_status": "NOT STARTED",
-    "illustrative_samples": 1
+    "collection_status": "SYNTHETIC ROUTE PROPOSALS PREPARED; MODEL MEASUREMENTS PENDING",
+    "illustrative_samples": 1,
+    "generated_files": [
+      {
+        "path": "data/custom/routing/synthetic.jsonl",
+        "records": 6000
+      }
+    ]
   }
 ]
