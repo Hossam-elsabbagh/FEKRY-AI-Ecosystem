@@ -1,0 +1,13 @@
+{
+  "profile": "separate Python processes over one disk-backed SQLite database",
+  "language": "typed Arabizi and English",
+  "proposal": "proposed",
+  "offline": "succeeded",
+  "reopen": [
+    {
+      "id": 1,
+      "title": "final evidence",
+      "completed": 1
+    }
+  ]
+}

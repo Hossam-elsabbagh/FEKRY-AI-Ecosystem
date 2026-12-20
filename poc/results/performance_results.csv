@@ -1,0 +1,13 @@
+case,iterations,median_ms,p95_ms
+English task,100,0.0023,0.0028
+Egyptian task,100,0.0022,0.0023
+Mixed task,100,0.0023,0.0024
+Arabizi task,100,0.0023,0.0023
+Arabizi reminder,100,0.0063,0.0068
+Calendar read,100,0.009,0.0099
+Calendar event,100,0.0138,0.0354
+Study plan,100,0.009,0.0118
+Email draft,100,0.0099,0.0101
+Email send,100,0.0109,0.0111
+Preference,100,0.01145,0.0116
+Unsupported,100,0.012,0.0126

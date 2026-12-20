@@ -2,6 +2,8 @@
 
 **FEKRY** is an ongoing graduation project to build an AI-powered Android personal assistant for Egyptian Arabic and Arabizi speakers.
 
+The [desktop proof of concept](poc/README.md) runs text commands through SQLite and a confirmation gateway with simulated Gmail and Calendar. The [academic results](poc/reports/PoC_Results_Table.md) document the executed checks and desktop AI measurements.
+
 ## Project Status
 🚧 **Under development** (2026–2027). Features and implementation details will be added.
 stay tuned.

@@ -1,0 +1,13 @@
+id,text,intent,language,actual_intent,route,passed
+English task,add task inspect tests,create_task,English,create_task,rule_based,True
+Egyptian task,ضيف مهمة مراجعة,create_task,Egyptian Arabic,create_task,rule_based,True
+Mixed task,ضيف task review,create_task,Mixed,create_task,rule_based,True
+Arabizi task,deef mohema review,create_task,Arabizi,create_task,rule_based,True
+Arabizi reminder,fakarny study 2026-12-19 elsa3a 07:30,set_reminder,Arabizi,set_reminder,rule_based,True
+Calendar read,check calendar tomorrow,check_availability,English,check_availability,rule_based,True
+Calendar event,اعمل meeting Review 2026-12-20 16:00,create_event,Mixed,create_event,rule_based,True
+Study plan,study plan for signals,generate_study_plan,English,generate_study_plan,specialized_planner,True
+Email draft,draft email Review | Hello,draft_email,English,draft_email,specialized_drafter,True
+Email send,send email to qa@example.invalid | Review | Hello,request_send_email,English,request_send_email,rule_based,True
+Preference,افتكر language=ar,save_preference,Egyptian Arabic,save_preference,rule_based,True
+Unsupported,launch a rocket,,English,,unsupported,True

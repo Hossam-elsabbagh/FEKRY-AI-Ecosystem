@@ -1,0 +1,42 @@
+{
+  "desktop_pipeline": {
+    "status": "executed",
+    "evidence": "results.json"
+  },
+  "sqlite": {
+    "status": "executed",
+    "evidence": "cli_smoke.json"
+  },
+  "mock_google": {
+    "status": "executed",
+    "evidence": "safety_results.csv"
+  },
+  "intent": {
+    "status": "measured",
+    "scope": "group-held-out synthetic corpus"
+  },
+  "arabizi": {
+    "status": "measured",
+    "scope": "lexical baseline on grouped synthetic pairs"
+  },
+  "speech_to_text": {
+    "status": "measured",
+    "scope": "desktop speech pilot"
+  },
+  "llm": {
+    "status": "measured",
+    "scope": "desktop suggestion only"
+  },
+  "android": {
+    "status": "not_assessed",
+    "reason": "No Android app or available device or emulator identified"
+  },
+  "gmail_calendar_live": {
+    "status": "not_assessed",
+    "reason": "Simulation and local fixtures used for this delivery"
+  },
+  "tts_wake_word": {
+    "status": "not_assessed",
+    "reason": "No integrated TTS or trained FEKRY wake-word detector"
+  }
+}

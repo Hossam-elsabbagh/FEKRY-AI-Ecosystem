@@ -40,9 +40,10 @@ def select_cases(rows, seed, count):
     return cases
 
 
-def llm_decision(text, labels, seed):
-    executable = CACHE / "smoke/llama-cpp/llama-completion.exe"
-    weights = ROOT / "models/quantized/llm/Qwen3-0.6B-Q4_0.gguf"
+def llm_decision(text, labels, seed, *, workspace=ROOT):
+    cache = CACHE if workspace == ROOT else workspace / ".cache"
+    executable = cache / "smoke/llama-cpp/llama-completion.exe"
+    weights = workspace / "models/quantized/llm/Qwen3-0.6B-Q4_0.gguf"
     if not executable.is_file() or not weights.is_file():
         raise ValueError("Pinned llama.cpp executable and Qwen3 GGUF are required")
     quoted = lambda value: json.dumps(json.dumps(value))
